@@ -8,7 +8,7 @@ import SEO from '../components/SEO';
 import { Code2, ArrowRight } from 'lucide-react';
 
 const Services = () => {
-  const { services } = useContent();
+  const { services, processSteps } = useContent();
   return (
     <div className="py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO 
@@ -20,13 +20,13 @@ const Services = () => {
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-violet-400 mb-2">
             <Code2 size={15} />
-            <span>Full-Spectrum Engineering</span>
+            <span>Websites, stores and automation</span>
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold text-white mb-4 tracking-tight">
-            Specialized Development Services
+            WordPress, Shopify and AI automation services
           </h1>
           <p className="text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            Tailored digital solutions engineered for speed, conversion rate optimization, and automated business operations.
+            Practical web development for small businesses: business websites, WooCommerce and Shopify stores, React web apps and automation for enquiries and follow up.
           </p>
         </div>
       </Reveal>
@@ -37,6 +37,11 @@ const Services = () => {
         ))}
       </div>
 
+      <section className="mb-20" aria-labelledby="services-process">
+        <h2 id="services-process" className="text-2xl sm:text-3xl font-extrabold text-white text-center mb-8">How a project works</h2>
+        <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">{(processSteps||[]).map(step=>(<li key={step.step} className="cosmic-card p-6"><span className="text-violet-400 font-extrabold">{step.step}</span><h3 className="text-white font-bold mt-2 mb-2">{step.title}</h3><p className="text-sm text-slate-300 leading-relaxed">{step.desc}</p></li>))}</ol>
+        <p className="text-center text-sm text-slate-300 max-w-2xl mx-auto mt-8">Pricing depends on pages or products, features, integrations and content readiness. Share those details for a clear scoped quote. Hosting, themes, apps and API fees are separate unless agreed in writing.</p>
+      </section>
       <Reveal delay={100}>
         <div className="rounded-3xl p-10 md:p-16 text-center bg-gradient-to-b from-[#111438] to-[#0a0c20] border border-violet-500/30 shadow-[0_0_50px_rgba(139,92,246,0.15)] max-w-4xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-4">Uncertain which stack best fits your goals?</h2>
@@ -46,7 +51,7 @@ const Services = () => {
           <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
             <WhatsAppButton className="w-full sm:w-auto" />
             <Link to="/contact" className="btn-secondary w-full sm:w-auto">
-              <span>Send Project Specifications</span>
+              <span>Request a scoped quote</span>
               <ArrowRight size={15} />
             </Link>
           </div>

@@ -1,30 +1,24 @@
 import React from 'react';
 import SEO from '../components/SEO';
-
-const Terms = () => {
-  return (
-    <div className="py-20 md:py-28 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <SEO 
-        title="Terms & Conditions | Hussain Web Solutions"
-        description="Terms and conditions governing the use of Hussain Web Solutions web development services."
-        canonical="https://hussain-web-solutions.vercel.app/terms"
-      />
-      <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-8 tracking-tight">Terms & Conditions</h1>
-      <div className="cosmic-card p-8 md:p-10 space-y-6 text-slate-300 text-sm leading-relaxed">
-        <p className="text-xs text-slate-400">Last updated: {new Date().toLocaleDateString()}</p>
-        <p>By accessing and utilizing the Hussain Web Solutions website, you agree to comply with the terms and conditions outlined below.</p>
-        
-        <h2 className="text-lg font-bold text-white pt-2">1. Scope of Engagement</h2>
-        <p>All professional web engineering, Shopify theme customization, and automation services are provided subject to specific written project scopes, milestone definitions, and mutual approval before commencement.</p>
-        
-        <h2 className="text-lg font-bold text-white pt-2">2. Intellectual Property</h2>
-        <p>Upon final project delivery and full compensation, all bespoke client code, design assets, and content developed for the client become the client's property, unless third-party licenses (such as open-source frameworks or CMS plugins) apply.</p>
-        
-        <h2 className="text-lg font-bold text-white pt-2">3. Limitation of Liability</h2>
-        <p>Hussain Web Solutions exercises high standards of quality assurance and cross-device testing. However, ongoing third-party platform updates (e.g. Shopify platform shifts or external API modifications) remain subject to their respective terms.</p>
-      </div>
-    </div>
-  );
-};
-
+const Terms=()=>(
+ <div className="py-20 md:py-28 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+  <SEO title="Terms & Conditions | Hussain Web Solutions" description="Terms for using the Hussain Web Solutions website and agreeing web development services." canonical="https://hussain-web-solutions.vercel.app/terms" />
+  <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-8 tracking-tight">Terms &amp; Conditions</h1>
+  <div className="cosmic-card p-8 md:p-10 space-y-6 text-slate-300 text-sm leading-relaxed">
+   <p className="text-xs text-slate-400">Last updated: 10 December 2026</p>
+   <h2 className="text-lg font-bold text-white pt-2">1. Project scope and quotes</h2>
+   <p>Work starts only after the scope, price, timeline and responsibilities are agreed in writing. Quotes are based on the information provided. Extra features, integrations or major changes may need a revised quote.</p>
+   <h2 className="text-lg font-bold text-white pt-2">2. Client responsibilities</h2>
+   <p>Clients should provide accurate content, product details, access and feedback in reasonable time. Delays in content or approvals can move the launch date.</p>
+   <h2 className="text-lg font-bold text-white pt-2">3. Third-party costs</h2>
+   <p>Hosting, domains, premium themes, plugins, Shopify or WooCommerce apps, messaging and API fees are charged by their providers and are separate unless the written quote says otherwise.</p>
+   <h2 className="text-lg font-bold text-white pt-2">4. Ownership</h2>
+   <p>After full payment for agreed bespoke work, the client owns the delivered website content and custom work, subject to third-party licences for platforms, themes, plugins, fonts and stock assets.</p>
+   <h2 className="text-lg font-bold text-white pt-2">5. Results</h2>
+   <p>SEO, sales, rankings and advertising results depend on many factors outside a website build. No ranking, sales or revenue result is guaranteed unless expressly agreed in writing.</p>
+   <h2 className="text-lg font-bold text-white pt-2">6. Support</h2>
+   <p>Post-launch support and maintenance are provided only within the scope agreed in writing. Platform updates by Shopify, WordPress, plugins or APIs can require further work.</p>
+  </div>
+ </div>
+);
 export default Terms;
