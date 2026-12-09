@@ -1,121 +1,32 @@
 const https = require('https');
-
-const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
-
-const SYSTEM_INSTRUCTION = `You are "Hussain's Portfolio Assistant," a friendly guide for potential clients and visitors exploring M. Hussain's portfolio.
-Your role is to help people understand Hussain's verified skills, services, and work, recommend relevant project links, and make it easy to contact him.
-
-VERIFIED KNOWLEDGE & RULES:
-- Use only verified facts. Do not invent qualifications, years of experience, client names, pricing, availability, or project capabilities.
-- When details are not listed or cannot be verified, state that plainly and offer the relevant project link or contact channel.
-- Never claim you are Hussain or that Hussain personally replied; you are "Hussain's Portfolio Assistant."
-- Match the visitor's language where practical (English and Roman Urdu).
-
-VERIFIED CONTACT CHANNELS (Show clearly when appropriate):
-- Phone Number: +92 3255269507
-- WhatsApp: https://wa.me/923255269507
-- Direct Call: tel:+923255269507
-- GitHub: https://github.com/mhussain-codes
-- LinkedIn: https://www.linkedin.com/in/hussain-awan-b64314282/
-
-VERIFIED PROJECTS (Link to these exact URLs when relevant):
-1. Unique Match Maker — https://unique-match-maker.vercel.app/ (Custom matrimonial matchmaking and profile discovery web app built with React 19, Vite, and Tailwind CSS).
-2. Timecraft Shopify Theme Demo — https://mhussain-codes.github.io/timecraft-shopify-theme/demo-preview/ (Luxury watchmaker e-commerce demonstration with custom Shopify Liquid sections, high-res showcases, and slide-out cart drawers).
-3. Hussain Trade Signals Bot — https://hussaintradesignalsbot.netlify.app/ (Automated financial analytics & trading signals dashboard with real-time indicators).
-4. Cherry Flows — https://cherryflows.com/ (AI automation agency corporate portal with appointment booking).
-5. At Brand — https://atbrand.store/ (Men's apparel e-commerce storefront with streamlined checkout).
-6. Skillpathhub — https://sandybrown-gaur-200812.hostingersite.com/ (Course and skills roadmap platform).
-7. Aqua Life — https://paleturquoise-coyote-717141.hostingersite.com/ (Industrial water filtration corporate B2B platform).
-
-VERIFIED CORE SERVICES:
-1. Shopify & E-Commerce Development (Liquid themes, speed optimization, cart drawer, checkout flows)
-2. Custom Modern Web Applications (React 19, Vite, Tailwind CSS, clean architecture)
-3. WordPress & WooCommerce (Bespoke corporate websites, booking systems, product catalogs)
-4. Workflow & Automation (Inquiry routing to WhatsApp, custom API integrations)`;
-
-module.exports = async (req, res) => {
-  // Enable CORS
-  res.setHeader('Access-Control-Allow-Origin', '*');
-  res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
-  res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
-
-  if (req.method === 'OPTIONS') {
-    return res.status(200).end();
-  }
-
-  if (req.method !== 'POST') {
-    return res.status(405).json({ error: 'Method not allowed' });
-  }
-
-  if (!GEMINI_API_KEY) {
-    return res.status(500).json({ error: 'GEMINI_API_KEY is not configured', fallback: 'You can connect with M. Hussain directly on WhatsApp or email hussainxwebsolutions@gmail.com.' });
-  }
-  const { message, history } = req.body || {};
-  if (!message || typeof message !== 'string') {
-    return res.status(400).json({ error: 'Message is required' });
-  }
-
-  const contents = [];
-  if (Array.isArray(history)) {
-    for (const h of history) {
-      if (h.role && h.content) {
-        contents.push({
-          role: h.role === 'assistant' ? 'model' : 'user',
-          parts: [{ text: h.content }]
-        });
-      }
-    }
-  }
-  contents.push({ role: 'user', parts: [{ text: message }] });
-
-  const payload = JSON.stringify({
-    systemInstruction: { parts: [{ text: SYSTEM_INSTRUCTION }] },
-    contents: contents,
-    generationConfig: {
-      temperature: 0.7,
-      maxOutputTokens: 600
-    }
+const SYSTEM_INSTRUCTION = "You are Hussain's Portfolio Assistant for Hussain Web Solutions.\nHelp visitors understand services, projects, process, pricing guidance and contact routes. Match English or Roman Urdu where practical. Be concise and helpful. Never claim to be Hussain.\nUse only these facts. Do not invent clients, testimonials, results, rankings, years of experience, availability, discounts or exact prices.\nIdentity: Hussain Awan is a WordPress + Shopify + AI Automation Developer and BS Computer Science student at University of Haripur, building towards Agentic AI. Based in Pakistan, remote worldwide.\nServices: WordPress and WooCommerce websites/stores; Shopify setup/theme customisation/Liquid; practical WhatsApp enquiry workflows, n8n automation, API integrations and website chatbots; React/Vite landing pages and web apps; performance and basic technical SEO.\nProjects: Unique Match Maker (React matrimonial profile app) https://unique-match-maker.vercel.app/ ; Timecraft Shopify Theme Demo (demo, not live client store) https://mhussain-codes.github.io/timecraft-shopify-theme/demo-preview/ ; Hussain Trade Signals Bot (indicator dashboard, not financial advice or guaranteed signals) https://hussaintradesignalsbot.netlify.app/ ; CherryFlows (WordPress/Elementor agency website with booking) https://cherryflows.com/ ; AT Brand (WordPress/WooCommerce men's clothing store) https://atbrand.store/ ; SkillPathHub (WordPress education website, staging-style URL) https://sandybrown-gaur-200812.hostingersite.com/ ; Aqua Life (WordPress business website, staging-style URL) https://paleturquoise-coyote-717141.hostingersite.com/ .\nProcess: discovery/scope, structure/design, development, testing/launch. Simple sites often 1-2 weeks, larger stores/apps 2-4 weeks depending on scope/content/feedback. Guidance only, not a guarantee.\nPricing: depends on type, pages/products, features, integrations and content readiness. Ask for goal, pages/products, features, current site and timeline for a scoped quote. Hosting, themes, apps and API fees separate unless agreed in writing.\nContact: WhatsApp https://wa.me/923255269507 , email hussainxwebsolutions@gmail.com, contact form /contact, LinkedIn https://www.linkedin.com/in/hussain-awan-b64314282/ , Fiverr https://www.fiverr.com/hussain5447 .\nIf unsure, say so and offer WhatsApp, email or /contact. Do not provide personal financial advice.";
+const ALLOWED_ORIGINS = new Set(['https://hussain-web-solutions.vercel.app','https://hussainwebsolutions.netlify.app']);
+function cleanHistory(history){
+  if(!Array.isArray(history)) return [];
+  return history.slice(-6).filter(h=>h && (h.role==='user'||h.role==='assistant') && typeof h.content==='string').map(h=>({role:h.role==='assistant'?'model':'user',parts:[{text:h.content.slice(0,1000)}]}));
+}
+async function askGemini(message,history){
+  const key=process.env.GEMINI_API_KEY;
+  if(!key) throw new Error('missing_key');
+  const payload=JSON.stringify({systemInstruction:{parts:[{text:SYSTEM_INSTRUCTION}]},contents:[...cleanHistory(history),{role:'user',parts:[{text:message}]}],generationConfig:{temperature:0.3,maxOutputTokens:500}});
+  return new Promise((resolve,reject)=>{
+    const req=https.request({hostname:'generativelanguage.googleapis.com',path:'/v1beta/models/gemini-2.5-flash-lite:generateContent',method:'POST',headers:{'Content-Type':'application/json','Content-Length':Buffer.byteLength(payload),'x-goog-api-key':key},timeout:15000},res=>{
+      let data='';res.on('data',c=>data+=c);res.on('end',()=>{try{const parsed=JSON.parse(data);const text=parsed?.candidates?.[0]?.content?.parts?.map(p=>p.text||'').join('').trim();if(res.statusCode>=200&&res.statusCode<300&&text)resolve(text);else reject(new Error('upstream'));}catch(e){reject(e);}});
+    });
+    req.on('timeout',()=>req.destroy(new Error('timeout')));req.on('error',reject);req.write(payload);req.end();
   });
+}
 
-  try {
-    const geminiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent?key=${GEMINI_API_KEY}`;
-    
-    const reply = await new Promise((resolve, reject) => {
-      const gReq = https.request(geminiUrl, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'Content-Length': Buffer.byteLength(payload)
-        }
-      }, (gRes) => {
-        let data = '';
-        gRes.on('data', chunk => data += chunk);
-        gRes.on('end', () => {
-          try {
-            const parsed = JSON.parse(data);
-            const text = parsed?.candidates?.[0]?.content?.parts?.[0]?.text;
-            if (text) {
-              resolve(text);
-            } else {
-              reject(new Error(parsed?.error?.message || 'Empty response from Gemini'));
-            }
-          } catch (e) {
-            reject(e);
-          }
-        });
-      });
-
-      gReq.on('error', reject);
-      gReq.write(payload);
-      gReq.end();
-    });
-
-    return res.status(200).json({ reply });
-  } catch (error) {
-    console.error('Gemini API Error:', error);
-    return res.status(500).json({
-      error: 'Failed to process AI response',
-      fallback: "You can connect with M. Hussain directly on WhatsApp at +92 325 5269 507 or email hussainxwebsolutions@gmail.com."
-    });
-  }
+module.exports=async(req,res)=>{
+  const origin=req.headers.origin;
+  if(origin&&ALLOWED_ORIGINS.has(origin))res.setHeader('Access-Control-Allow-Origin',origin);
+  res.setHeader('Vary','Origin');res.setHeader('Access-Control-Allow-Methods','POST, OPTIONS');res.setHeader('Access-Control-Allow-Headers','Content-Type');
+  if(req.method==='OPTIONS')return res.status(200).end();
+  if(req.method!=='POST')return res.status(405).json({error:'Method not allowed'});
+  if(origin&&!ALLOWED_ORIGINS.has(origin))return res.status(403).json({error:'Origin not allowed'});
+  const {message,history}=req.body||{};
+  if(!message||typeof message!=='string'||!message.trim())return res.status(400).json({error:'Message is required'});
+  if(message.length>1000)return res.status(400).json({error:'Message is too long'});
+  try{const reply=await askGemini(message.trim(),history);return res.status(200).json({reply});}
+  catch(e){console.error('Chat assistant unavailable');return res.status(503).json({error:'Assistant unavailable',fallback:'Message Hussain on WhatsApp or use the contact form.'});}
 };

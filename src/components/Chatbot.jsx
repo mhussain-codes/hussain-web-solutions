@@ -1,5 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { MessageSquare, X, Send, Trash2, Bot, User, Sparkles, ExternalLink, PhoneCall } from 'lucide-react';
+import { MessageSquare, X, Send, Trash2, Bot, User, ExternalLink, PhoneCall } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { getFastInstantAnswer, VERIFIED_CONTACTS, VERIFIED_PROJECTS } from '../data/chatbotKnowledge';
 
 // Helper to render markdown links and bold formatting safely
@@ -16,18 +17,14 @@ const renderFormattedContent = (content) => {
       parts.push(content.substring(lastIdx, match.index));
     }
     const [, label, url] = match;
-    parts.push(
-      <a
-        key={match.index}
-        href={url}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="text-cyan-400 hover:text-cyan-300 underline font-semibold transition-colors inline-flex items-center gap-0.5"
-      >
-        <span>{label}</span>
-        <ExternalLink size={10} className="inline opacity-80 ml-0.5" />
-      </a>
-    );
+    const safe = url.startsWith('/') || url.startsWith('https://') || url.startsWith('mailto:') || url.startsWith('tel:');
+    if (!safe) { parts.push(label); }
+    else if (url.startsWith('/')) {
+      parts.push(<Link key={match.index} to={url} className="text-cyan-400 hover:text-cyan-300 underline font-semibold">{label}</Link>);
+    } else {
+      const external = url.startsWith('https://');
+      parts.push(<a key={match.index} href={url} {...(external ? {target:'_blank',rel:'noopener noreferrer'} : {})} className="text-cyan-400 hover:text-cyan-300 underline font-semibold transition-colors inline-flex items-center gap-0.5"><span>{label}</span>{external && <ExternalLink size={10} className="inline opacity-80 ml-0.5" aria-hidden="true" />}</a>);
+    }
     lastIdx = linkRegex.lastIndex;
   }
   if (lastIdx < content.length) {
@@ -59,33 +56,39 @@ const Chatbot = () => {
   const [messages, setMessages] = useState([
     {
       role: 'assistant',
-      content: "Hi! I'm Hussain's Portfolio Assistant. How can I help you explore Hussain's web development, Shopify projects, or get in touch today?"
+      content: "Hi, I am Hussain's portfolio assistant. Ask about WordPress, WooCommerce, Shopify, AI automation, projects, pricing guidance or starting a project."
     }
   ]);
   const [input, setInput] = useState('');
   const [isLoading, setIsLoading] = useState(false);
   const messagesEndRef = useRef(null);
+  const inputRef = useRef(null);
+  const toggleRef = useRef(null);
+  const abortRef = useRef(null);
+  const requestRef = useRef(0);
 
   const quickQuestions = [
-    "What services do you offer?",
-    "Show me your Shopify work",
-    "How can I contact Hussain?",
-    "Tell me about Unique Match Maker",
-    "Show all 7 projects"
+    "Which service fits my project?",
+    "Show Hussain's Shopify and WooCommerce work",
+    "How does pricing work?",
+    "What is Hussain's process and timeline?",
+    "Roman Urdu mein services bata dein"
   ];
 
   const scrollToBottom = () => {
     messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
   };
 
+  useEffect(() => { if (isOpen) { scrollToBottom(); inputRef.current?.focus(); } }, [messages, isOpen]);
   useEffect(() => {
-    if (isOpen) {
-      scrollToBottom();
-    }
-  }, [messages, isOpen]);
+    const onKey = (e) => { if (e.key === 'Escape' && isOpen) { setIsOpen(false); toggleRef.current?.focus(); } };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [isOpen]);
 
   const handleSend = async (text) => {
-    if (!text.trim()) return;
+    if (!text.trim() || isLoading) return;
+    const requestId = ++requestRef.current;
 
     const trimmed = text.trim();
     const userMessage = { role: 'user', content: trimmed };
@@ -107,54 +110,53 @@ const Chatbot = () => {
             whatsapp: instant.whatsapp
           }
         ]);
-        setIsLoading(false);
+        if (requestRef.current === requestId) setIsLoading(false);
       }, 40);
       return;
     }
 
     // 2. Fall back to Gemini 2.5 Flash Lite serverless endpoint
     try {
-      let res = await fetch('/api/chat', {
+      abortRef.current = new AbortController();
+      const timeout = setTimeout(() => abortRef.current?.abort(), 20000);
+      const res = await fetch('/api/chat', { signal: abortRef.current.signal,
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ message: trimmed, history: messages.slice(-4) })
+        body: JSON.stringify({ message: trimmed.slice(0,1000), history: [...messages, userMessage].slice(-6).map(m=>({role:m.role,content:String(m.content).slice(0,1000)})) })
       });
 
-      if (!res.ok) {
-        // Fallback for Netlify
-        res = await fetch('/.netlify/functions/chat', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ message: trimmed, history: messages.slice(-4) })
-        });
-      }
 
       if (!res.ok) {
         throw new Error('Failed to fetch response');
       }
 
-      const data = await res.json();
-      setMessages(prev => [...prev, { role: 'assistant', content: data.reply }]);
+      clearTimeout(timeout);
+      const data = await res.json().catch(() => ({}));
+      if (!data.reply || typeof data.reply !== 'string') throw new Error('Empty reply');
+      if (requestRef.current === requestId) setMessages(prev => [...prev, { role: 'assistant', content: data.reply }]);
     } catch (err) {
       console.error('Chat error:', err);
       setMessages(prev => [
         ...prev,
         {
           role: 'assistant',
-          content: `I'm here to help! You can reach M. Hussain directly:\n\n• **WhatsApp:** [Chat on WhatsApp (${VERIFIED_CONTACTS.phone})](${VERIFIED_CONTACTS.whatsappUrl})\n• **Direct Call:** [${VERIFIED_CONTACTS.phone}](${VERIFIED_CONTACTS.callUrl})\n• **LinkedIn:** [Hussain Awan on LinkedIn](${VERIFIED_CONTACTS.linkedinUrl})\n• **Instagram:** [Instagram Profile](${VERIFIED_CONTACTS.instagramUrl})\n• **Twitter (X):** [Twitter / X](${VERIFIED_CONTACTS.twitterUrl})\n• **Facebook:** [Facebook Page](${VERIFIED_CONTACTS.facebookUrl})\n• **GitHub:** [mhussain-codes](${VERIFIED_CONTACTS.githubUrl})\n\nFeel free to send a message on WhatsApp anytime!`,
+          content: `I could not answer that just now. You can [message Hussain on WhatsApp](${VERIFIED_CONTACTS.whatsappUrl}), [email Hussain](mailto:${VERIFIED_CONTACTS.email}) or [open the contact form](/contact).`,
           isFallback: true
         }
       ]);
     } finally {
-      setIsLoading(false);
+      if (requestRef.current === requestId) setIsLoading(false);
     }
   };
 
   const handleClear = () => {
+    requestRef.current += 1;
+    abortRef.current?.abort();
+    setIsLoading(false);
     setMessages([
       {
         role: 'assistant',
-        content: "Hi! I'm Hussain's Portfolio Assistant. How can I help you explore Hussain's web development, Shopify projects, or get in touch today?"
+        content: "Hi, I am Hussain's portfolio assistant. Ask about WordPress, WooCommerce, Shopify, AI automation, projects, pricing guidance or starting a project."
       }
     ]);
   };
@@ -163,7 +165,10 @@ const Chatbot = () => {
     <>
       {/* Floating Toggle Button */}
       <button
+        ref={toggleRef}
         onClick={() => setIsOpen(true)}
+        aria-expanded={isOpen}
+        aria-controls="portfolio-assistant"
         className={`fixed bottom-6 right-6 w-14 h-14 rounded-2xl bg-gradient-to-r from-violet-600 via-purple-600 to-indigo-600 text-white shadow-[0_0_30px_rgba(139,92,246,0.55)] border border-violet-400/50 flex items-center justify-center hover:scale-105 active:scale-95 transition-all duration-200 z-50 cursor-pointer ${
           isOpen ? 'scale-0 opacity-0 pointer-events-none' : 'scale-100 opacity-100'
         }`}
@@ -174,6 +179,12 @@ const Chatbot = () => {
 
       {/* Chat Window Container */}
       <div
+        id="portfolio-assistant"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Hussain portfolio assistant"
+        aria-hidden={!isOpen}
+        inert={!isOpen ? true : undefined}
         className={`fixed bottom-0 right-0 sm:bottom-6 sm:right-6 w-full sm:w-[420px] h-full sm:h-[600px] max-h-[100dvh] bg-[#0c0f26] sm:rounded-2xl shadow-[0_15px_60px_rgba(0,0,0,0.85)] flex flex-col transition-all duration-300 ease-out z-50 border border-white/[0.12] ${
           isOpen ? 'scale-100 opacity-100 translate-y-0' : 'scale-95 opacity-0 translate-y-8 pointer-events-none'
         }`}
@@ -181,15 +192,15 @@ const Chatbot = () => {
         {/* Header */}
         <div className="bg-[#080a1c] border-b border-white/[0.08] text-white p-4 sm:rounded-t-2xl flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="w-9 h-9 bg-violet-600/20 border border-violet-500/40 rounded-xl flex items-center justify-center text-violet-400">
+            <div className="w-11 h-11 bg-violet-600/20 border border-violet-500/40 rounded-xl flex items-center justify-center text-violet-400">
               <Bot size={20} />
             </div>
             <div>
               <div className="flex items-center gap-1.5">
                 <h3 className="font-bold text-sm text-white">Hussain&apos;s Portfolio Assistant</h3>
-                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" title="Online" />
+                
               </div>
-              <p className="text-[11px] text-slate-400">Verified skills, projects & direct contact</p>
+              <p className="text-[11px] text-slate-400">AI assistant · services, projects and contact</p>
             </div>
           </div>
           <div className="flex items-center gap-1">
@@ -212,7 +223,7 @@ const Chatbot = () => {
         </div>
 
         {/* Message Log */}
-        <div className="flex-1 overflow-y-auto p-4 space-y-4 scrollbar-thin bg-[#070814]/75">
+        <div className="flex-1 overflow-y-auto overscroll-contain p-4 space-y-4 scrollbar-thin bg-[#070814]/75" role="log" aria-live="polite" aria-label="Chat messages">
           {messages.map((msg, index) => (
             <div key={index} className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}>
               <div className={`flex gap-2.5 max-w-[88%] ${msg.role === 'user' ? 'flex-row-reverse' : 'flex-row'}`}>
@@ -264,7 +275,7 @@ const Chatbot = () => {
                         rel="noopener noreferrer"
                         className="block text-center py-1.5 px-3 bg-emerald-600 text-white rounded-lg text-xs font-semibold hover:bg-emerald-500 transition-colors"
                       >
-                        Chat on WhatsApp (+92 3255269507)
+                        Chat on WhatsApp
                       </a>
                     </div>
                   )}
@@ -277,15 +288,15 @@ const Chatbot = () => {
                         rel="noopener noreferrer"
                         className="block text-center py-1.5 px-3 bg-emerald-600 text-white rounded-lg text-xs font-semibold hover:bg-emerald-500 transition-colors"
                       >
-                        Chat on WhatsApp (+92 3255269507)
+                        Chat on WhatsApp
                       </a>
-                      <a
-                        href="#contact"
+                      <Link
+                        to="/contact"
                         onClick={() => setIsOpen(false)}
                         className="block text-center py-1.5 px-3 bg-white/[0.06] border border-white/[0.08] text-violet-300 rounded-lg text-xs font-medium hover:bg-white/[0.1] transition-colors"
                       >
                         Open Contact Form
-                      </a>
+                      </Link>
                     </div>
                   )}
                 </div>
@@ -315,8 +326,8 @@ const Chatbot = () => {
           {quickQuestions.map((q, i) => (
             <button
               key={i}
-              onClick={() => handleSend(q)}
-              className="px-3 py-1 bg-white/[0.04] border border-white/[0.08] text-slate-300 text-xs rounded-full hover:border-violet-500/40 hover:text-white transition-colors shrink-0 cursor-pointer"
+              onClick={() => handleSend(q)} disabled={isLoading}
+              className="px-3 py-2 min-h-11 bg-white/[0.04] border border-white/[0.08] text-slate-300 text-xs rounded-full hover:border-violet-500/40 hover:text-white transition-colors shrink-0 cursor-pointer"
             >
               {q}
             </button>
@@ -325,6 +336,7 @@ const Chatbot = () => {
 
         {/* Text Input */}
         <div className="p-3.5 bg-[#080a1c] border-t border-white/[0.08] sm:rounded-b-2xl">
+          <p className="text-[11px] text-slate-400 mb-2">AI answers may be processed by Google Gemini. Do not share passwords or payment details.</p>
           <form
             onSubmit={(e) => {
               e.preventDefault();
@@ -332,18 +344,23 @@ const Chatbot = () => {
             }}
             className="flex items-center gap-2"
           >
+            <label htmlFor="portfolio-chat-input" className="sr-only">Ask Hussain portfolio assistant</label>
             <input
+              id="portfolio-chat-input"
+              ref={inputRef}
               type="text"
+              maxLength={1000}
+              autoComplete="off"
               value={input}
               onChange={(e) => setInput(e.target.value)}
               placeholder="Ask in English or Roman Urdu..."
-              className="flex-1 bg-white/[0.04] border border-white/[0.1] rounded-xl px-3.5 py-2 text-xs sm:text-sm text-white placeholder-slate-500 focus:outline-none focus:border-violet-400 transition-colors"
+              className="flex-1 bg-white/[0.04] border border-white/[0.1] rounded-xl px-3.5 py-2 text-base sm:text-sm text-white placeholder-slate-400 focus:outline-none focus:border-violet-400 transition-colors"
               disabled={isLoading}
             />
             <button
               type="submit"
               disabled={!input.trim() || isLoading}
-              className="w-9 h-9 bg-violet-600 text-white rounded-xl flex items-center justify-center hover:bg-violet-500 disabled:opacity-40 disabled:cursor-not-allowed transition-colors shrink-0 cursor-pointer shadow-sm"
+              className="w-11 h-11 bg-violet-600 text-white rounded-xl flex items-center justify-center hover:bg-violet-500 disabled:opacity-40 disabled:cursor-not-allowed transition-colors shrink-0 cursor-pointer shadow-sm"
               aria-label="Send message"
             >
               <Send size={15} />

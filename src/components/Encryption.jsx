@@ -1,72 +1,20 @@
 import React from 'react';
-import { motion } from 'framer-motion';
-import { slideInFromTop } from '../lib/motion';
-
-const Encryption = () => {
-  return (
-    <div className="flex flex-col relative items-center justify-center min-h-[70vh] sm:min-h-screen w-full h-full overflow-hidden my-10">
-      {/* Title */}
-      <div className="absolute w-auto h-auto top-6 sm:top-12 z-[5] px-4 text-center">
-        <motion.div
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true }}
-          variants={slideInFromTop}
-          className="text-3xl sm:text-5xl font-extrabold text-center text-gray-200 tracking-tight"
-        >
-          Performance{' '}
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 via-indigo-400 to-cyan-500">
-            &amp;
-          </span>{' '}
-          security.
-        </motion.div>
-      </div>
-
-      {/* Lock Graphic Container */}
-      <div className="flex flex-col items-center justify-center z-[20] w-auto h-auto mt-16 sm:mt-24">
-        <div className="flex flex-col items-center group cursor-pointer w-auto h-auto transition-transform hover:scale-105">
-          <img
-            src="/lock-top.png"
-            alt="Lock top"
-            width={50}
-            height={50}
-            className="translate-y-5 transition-all duration-300 group-hover:translate-y-10 filter drop-shadow-[0_0_15px_rgba(168,85,247,0.7)]"
-          />
-          <img
-            src="/lock-main.png"
-            alt="Lock main"
-            width={72}
-            height={72}
-            className="z-10 filter drop-shadow-[0_0_20px_rgba(112,66,248,0.8)]"
-          />
-        </div>
-
-        <div className="Welcome-box px-[18px] py-[5px] z-[20] border my-[20px] border-[#7042F88B] opacity-[0.95]">
-          <h2 className="Welcome-text text-[13px] font-semibold">Encryption &amp; Reliability</h2>
-        </div>
-      </div>
-
-      {/* Cursive Tagline */}
-      <div className="absolute z-[20] bottom-8 sm:bottom-16 px-4 text-center">
-        <div className="cursive text-xl sm:text-3xl font-medium text-center text-purple-200/90 tracking-wide drop-shadow-[0_0_12px_rgba(192,132,252,0.5)]">
-          Secure your data with end-to-end encryption.
-        </div>
-      </div>
-
-      {/* Background Cyber Waves Video */}
-      <div className="w-full flex items-start justify-center absolute inset-0 -z-10 pointer-events-none opacity-80">
-        <video
-          loop
-          muted
-          autoPlay
-          playsInline
-          className="w-full h-full object-cover"
-        >
-          <source src="/videos/encryption-bg.webm" type="video/webm" />
-        </video>
-      </div>
-    </div>
-  );
-};
-
+import { Gauge, MonitorSmartphone, SearchCheck, ShieldCheck } from 'lucide-react';
+const ITEMS=[
+ {icon:MonitorSmartphone,title:'Mobile first',text:'Layouts are checked on small screens first, where most visitors browse and buy.'},
+ {icon:Gauge,title:'Practical performance',text:'Images, scripts and page structure are kept lean so pages load without unnecessary bloat.'},
+ {icon:SearchCheck,title:'Basic technical SEO',text:'Clear headings, titles, descriptions, internal links and structured data help search engines understand each page.'},
+ {icon:ShieldCheck,title:'Sensible security basics',text:'Updates, strong passwords, backups and careful plugin choices reduce common website risks.'},
+];
+const Encryption=()=>(
+ <section className="py-20 px-4 sm:px-8 max-w-7xl mx-auto" aria-labelledby="quality-heading">
+  <div className="text-center mb-12">
+   <h2 id="quality-heading" className="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">Built to be clear, fast and easy to use</h2>
+   <p className="text-slate-300 max-w-2xl mx-auto mt-4 text-sm sm:text-base">Good design is not only how a website looks. Visitors should understand the offer quickly, trust the business and know the next step.</p>
+  </div>
+  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+   {ITEMS.map(({icon:Icon,title,text})=>(<article key={title} className="cosmic-card p-6"><Icon className="text-violet-400 mb-4" size={26} aria-hidden="true"/><h3 className="text-white font-bold mb-2">{title}</h3><p className="text-sm text-slate-300 leading-relaxed">{text}</p></article>))}
+  </div>
+ </section>
+);
 export default Encryption;
