@@ -60,7 +60,7 @@ export const VERIFIED_PROJECTS = [
 export const VERIFIED_SERVICES = [
   {
     title: "Shopify & E-Commerce Development",
-    desc: "Custom Liquid theme design, conversion-rate optimization, variant pickers, speed optimization, and multi-currency checkout."
+    desc: "Custom Liquid theme design, conversion-rate optimization, variant pickers, speed optimization, and mobile-friendly product pages."
   },
   {
     title: "React & Modern Web Applications",
@@ -119,7 +119,7 @@ export function getFastInstantAnswer(query) {
   // Projects / Portfolio queries (English & Roman Urdu)
   if (q.includes('project') || q.includes('portfolio') || q.includes('work') || q.includes('kaam dikhao') || q.includes('dikha')) {
     return {
-      text: `Here are Hussain's verified production projects:\n\n1. [Timecraft Shopify Theme Demo](https://mhussain-codes.github.io/timecraft-shopify-theme/demo-preview/) — Luxury watchmaker storefront\n2. [Unique Match Maker](https://unique-match-maker.vercel.app/) — Matrimonial web platform\n3. [Hussain Trade Signals Bot](https://hussaintradesignalsbot.netlify.app/) — Trading indicator dashboard\n4. [Cherry Flows](https://cherryflows.com/) — AI agency website\n5. [At Brand](https://atbrand.store/) — Men's apparel e-commerce\n6. [Skillpathhub](https://sandybrown-gaur-200812.hostingersite.com/) — Course roadmap portal\n7. [Aqua Life](https://paleturquoise-coyote-717141.hostingersite.com/) — Industrial water systems\n\nClick any project link above to explore!`,
+      text: `Here are selected Hussain projects:\n\n1. [Timecraft Shopify Theme Demo](https://mhussain-codes.github.io/timecraft-shopify-theme/demo-preview/) — Luxury watchmaker storefront\n2. [Unique Match Maker](https://unique-match-maker.vercel.app/) — Matrimonial web platform\n3. [Hussain Trade Signals Bot](https://hussaintradesignalsbot.netlify.app/) — Trading indicator dashboard\n4. [Cherry Flows](https://cherryflows.com/) — AI agency website\n5. [At Brand](https://atbrand.store/) — Men's apparel e-commerce\n6. [Skillpathhub](https://sandybrown-gaur-200812.hostingersite.com/) — Course roadmap portal\n7. [Aqua Life](https://paleturquoise-coyote-717141.hostingersite.com/) — Industrial water systems\n\nClick any project link above to explore!`,
       action: 'projects'
     };
   }
@@ -127,7 +127,7 @@ export function getFastInstantAnswer(query) {
   // Specific project queries: Match Maker
   if (q.includes('match') || q.includes('matrimonial') || q.includes('rishta')) {
     return {
-      text: `**Unique Match Maker** is a custom community matrimonial application built with React 19, Vite, and Tailwind CSS. It features verified candidate profiles, multi-criteria filtering, and secure bio-data handling.\n\n🔗 [Open Unique Match Maker](https://unique-match-maker.vercel.app/)`,
+      text: `**Unique Match Maker** is a custom community matrimonial application built with React 19, Vite, and Tailwind CSS. It features candidate profiles, multi-criteria filtering, and secure bio-data handling.\n\n🔗 [Open Unique Match Maker](https://unique-match-maker.vercel.app/)`,
       link: { text: "Open Unique Match Maker", url: "https://unique-match-maker.vercel.app/" }
     };
   }

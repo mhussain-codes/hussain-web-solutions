@@ -102,7 +102,7 @@ export const projects = [
     id: "at-brand",
     name: "AT Brand",
     metaTitle: "AT Brand Men's Fashion Store | WooCommerce & WordPress Development",
-    metaDescription: "Mobile-friendly, mobile-first e-commerce storefront developed by Hussain Awan for AT Brand men's apparel. Built with WordPress, WooCommerce, and multi-currency checkout.",
+    metaDescription: "Mobile-friendly, mobile-first e-commerce storefront developed by Hussain Awan for AT Brand men's apparel. Built with WordPress, WooCommerce, and mobile-friendly product pages.",
     alt: "AT Brand Men's Fashion E-Commerce Storefront - WooCommerce Development",
     url: "https://atbrand.store/",
     category: "E-Commerce / Fashion",
