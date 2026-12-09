@@ -1,5 +1,6 @@
 import React from 'react';
 import { Download, Mail, CheckCircle2, ShieldCheck } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { useContent } from '../context/ContentContext';
 import Reveal from '../components/Reveal';
 import SEO from '../components/SEO';
@@ -18,7 +19,7 @@ const About = () => {
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-violet-400 mb-2">
             <ShieldCheck size={15} />
-            <span>Profile & Engineering Philosophy</span>
+            <span>About Hussain Web Solutions</span>
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold text-white mb-4 tracking-tight">
             About Hussain Awan
@@ -42,7 +43,7 @@ const About = () => {
                 decoding="async"
               />
             </div>
-            <h3 className="text-xl font-bold text-white">{siteInfo.founder}</h3>
+            <h2 className="text-xl font-bold text-white">{siteInfo.founder}</h2>
             <p className="text-xs font-semibold text-violet-400 uppercase tracking-wider mt-1 mb-4">
               Hussain Web Solutions &bull; Build. Automate. Grow.
             </p>
@@ -51,9 +52,9 @@ const About = () => {
               <a href="/cv.pdf" download className="btn-primary w-full text-xs sm:text-sm py-2.5">
                 <Download size={16} /> Download CV
               </a>
-              <a href="/contact" className="btn-secondary w-full text-xs sm:text-sm py-2.5">
+              <Link to="/contact" className="btn-secondary w-full text-xs sm:text-sm py-2.5">
                 <Mail size={16} /> Get in Touch
-              </a>
+              </Link>
             </div>
           </div>
         </Reveal>
@@ -62,7 +63,7 @@ const About = () => {
         <div className="lg:col-span-8 space-y-8 text-slate-300 text-sm sm:text-base leading-relaxed">
           <Reveal delay={150}>
             <div className="cosmic-card p-8 space-y-5">
-              <h3 className="text-xl font-bold text-white">Background & Positioning</h3>
+              <h2 className="text-xl font-bold text-white">Background & Positioning</h2>
               {(aboutData?.paragraphs || [
                 "Hi, I'm M. Hussain. I am a professional remote web developer specializing in high-performance Shopify stores, custom WordPress solutions, and React-based web applications.",
                 "My focus is on creating websites that look exceptional and serve a clear, measurable business purpose. Whether it is a corporate platform, a bespoke WooCommerce setup, a tailored Shopify storefront, or a custom React application, I build solutions that are fast, accessible, and simple to maintain.",
@@ -75,12 +76,12 @@ const About = () => {
 
           <Reveal delay={200}>
             <div className="cosmic-card p-8">
-              <h3 className="text-xl font-bold text-white mb-6">Core Delivery Principles</h3>
+              <h2 className="text-xl font-bold text-white mb-6">Core Delivery Principles</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 {[
                   { title: "Business-First", desc: "Every line of code and design element serves your underlying conversion or operational goal." },
-                  { title: "Performance & SEO", desc: "Rigorous testing for Core Web Vitals, mobile-friendly loading, and structured JSON-LD schema." },
-                  { title: "Clean Architecture", desc: "Maintainable, modern code with zero unnecessary dependencies, bloat, or brittle setups." },
+                  { title: "Performance & SEO", desc: "Checks for mobile layout, performance basics, mobile-friendly loading, and structured JSON-LD schema." },
+                  { title: "Clean Architecture", desc: "Maintainable, modern code with careful dependencies and maintainable setup." },
                   { title: "Clear Communication", desc: "Transparent milestone updates across global time zones (UAE, UK, Australia, Worldwide)." }
                 ].map((item, idx) => (
                   <div key={idx} className="flex items-start gap-3">
@@ -100,7 +101,7 @@ const About = () => {
       {/* Technical Skills Categorized */}
       <Reveal delay={100}>
         <div className="cosmic-card p-8 md:p-12">
-          <h2 className="text-2xl font-bold text-white mb-8 text-center">Comprehensive Technical Stack</h2>
+          <h2 className="text-2xl font-bold text-white mb-8 text-center">Technical skills</h2>
           
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             <div>

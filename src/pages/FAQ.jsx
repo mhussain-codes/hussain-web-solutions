@@ -14,13 +14,13 @@ const FAQ = () => {
       <SEO 
         title="Frequently Asked Questions | Hiring Web Developer Hussain Awan"
         description="Common questions answered about hiring WordPress + Shopify + AI Automation Developer Hussain Awan: Development timelines, pricing, Shopify setups, and automation."
-        canonical="https://hussain-web-solutions.vercel.app/faq"
+        canonical="https://hussain-web-solutions.vercel.app/faq" jsonLd={{ "@context":"https://schema.org", "@type":"FAQPage", mainEntity: faq.map(item=>({ "@type":"Question", name:item.question, acceptedAnswer:{ "@type":"Answer", text:item.answer } })) }}
       />
       <Reveal>
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-violet-400 mb-2">
             <Sparkles size={15} />
-            <span>Clarity & Transparancy</span>
+            <span>Clear answers before you start</span>
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold text-white mb-4 tracking-tight">
             Frequently Asked Questions
@@ -38,9 +38,9 @@ const FAQ = () => {
             <Reveal key={index} delay={index * 50}>
               <div className="cosmic-card overflow-hidden">
                 <button
-                  className="w-full px-6 py-4.5 text-left flex justify-between items-center gap-4 focus:outline-none cursor-pointer"
+                  className="w-full px-6 py-4.5 text-left flex justify-between items-center gap-4 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400 cursor-pointer"
                   onClick={() => setOpenIndex(isOpen ? -1 : index)}
-                  aria-expanded={isOpen}
+                  aria-expanded={isOpen} aria-controls={`faq-panel-${index}`} id={`faq-button-${index}`}
                 >
                   <span className="font-semibold text-white text-sm sm:text-base pr-4">
                     {item.question}
@@ -50,7 +50,7 @@ const FAQ = () => {
                   </span>
                 </button>
                 <div 
-                  className={`px-6 overflow-hidden transition-all duration-300 ease-in-out ${
+                  id={`faq-panel-${index}`} role="region" aria-labelledby={`faq-button-${index}`} hidden={!isOpen} className={`px-6 overflow-hidden transition-all duration-300 ease-in-out ${
                     isOpen ? 'max-h-96 pb-5 opacity-100' : 'max-h-0 opacity-0'
                   }`}
                 >

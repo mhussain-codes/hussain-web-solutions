@@ -4,7 +4,6 @@ import { FaInstagram, FaTwitter, FaFacebook } from 'react-icons/fa';
 import { useContent } from '../context/ContentContext';
 import Reveal from '../components/Reveal';
 import SEO from '../components/SEO';
-import { Link } from 'react-router-dom';
 
 const LinkedinIcon = ({ size }) => (
   <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
@@ -17,11 +16,12 @@ const Contact = () => {
     email: '',
     whatsapp: '',
     company: '',
-    service: 'Shopify Development',
+    service: '',
     description: '',
     features: '',
     timeline: '',
-    budget: ''
+    budget: '',
+    website: ''
   });
   
   const [status, setStatus] = useState('idle'); // idle, loading, success, error
@@ -34,7 +34,10 @@ const Contact = () => {
     e.preventDefault();
     setStatus('loading');
     
+    if (formData.website) { setStatus('success'); return; }
     try {
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 15000);
       const response = await fetch("https://formsubmit.co/ajax/hussainxwebsolutions@gmail.com", {
         method: "POST",
         headers: {
@@ -52,21 +55,24 @@ const Contact = () => {
           Features: formData.features,
           Timeline: formData.timeline,
           Budget: formData.budget
-        })
+        }),
+        signal: controller.signal
       });
-
-      if (response.ok) {
+      clearTimeout(timeout);
+      const result = await response.json().catch(() => ({}));
+      if (response.ok && result.success !== false) {
         setStatus('success');
         setFormData({
           name: '',
           email: '',
           whatsapp: '',
           company: '',
-          service: 'Shopify Development',
+          service: '',
           description: '',
           features: '',
           timeline: '',
-          budget: ''
+          budget: '',
+          website: ''
         });
       } else {
         setStatus('error');
@@ -94,7 +100,7 @@ const Contact = () => {
             Start Your Next Project
           </h1>
           <p className="text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            Fill out the brief below, book a meeting at a time that suits you, or reach out directly through WhatsApp.
+            Share your goal below, or message on WhatsApp. A few clear details help me reply with a sensible next step.
           </p>
         </div>
       </Reveal>
@@ -156,7 +162,7 @@ const Contact = () => {
               </a>
 
               {/* Social Channels */}
-              <div className="pt-2 grid grid-cols-3 gap-2.5">
+              <div className="pt-2 grid grid-cols-2 gap-2.5">
                 {siteInfo.contact.instagram && (
                   <a
                     href={siteInfo.contact.instagram}
@@ -166,17 +172,6 @@ const Contact = () => {
                   >
                     <FaInstagram className="text-pink-400 text-lg mb-1 group-hover:scale-110 transition-transform" />
                     <span className="text-[11px] font-medium text-slate-300 group-hover:text-pink-300">Instagram</span>
-                  </a>
-                )}
-                {siteInfo.contact.twitter && (
-                  <a
-                    href={siteInfo.contact.twitter}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex flex-col items-center justify-center py-2.5 px-2 rounded-xl bg-white/[0.04] border border-white/[0.08] hover:border-sky-500/40 hover:bg-sky-500/10 transition-all text-slate-200 group text-center"
-                  >
-                    <FaTwitter className="text-sky-400 text-lg mb-1 group-hover:scale-110 transition-transform" />
-                    <span className="text-[11px] font-medium text-slate-300 group-hover:text-sky-300">Twitter (X)</span>
                   </a>
                 )}
                 {siteInfo.contact.facebook && (
@@ -193,15 +188,14 @@ const Contact = () => {
               </div>
             </div>
 
-            <Link to="/book-meeting" className="btn-primary w-full justify-center py-3 text-sm font-semibold">Book a Meeting</Link>
             <div className="pt-4 border-t border-white/[0.06] space-y-2 text-xs text-slate-400">
               <div className="flex items-center gap-2">
                 <Clock size={14} className="text-emerald-400" />
-                <span>Typical response time: within 2 to 4 hours</span>
+                <span>Replies as soon as practical during working hours</span>
               </div>
               <div className="flex items-center gap-2">
                 <Globe2 size={14} className="text-violet-400" />
-                <span>Serving clients across UAE, Saudi Arabia, UK, AUS, and Worldwide</span>
+                <span>Remote work for clients in Pakistan and worldwide</span>
               </div>
             </div>
           </div>
@@ -211,7 +205,7 @@ const Contact = () => {
         <Reveal delay={200} className="lg:col-span-7">
           <div className="cosmic-card p-6 sm:p-10">
             {status === 'success' ? (
-              <div className="text-center py-12 space-y-4">
+              <div className="text-center py-12 space-y-4" role="status" aria-live="polite">
                 <div className="w-16 h-16 bg-emerald-500/20 text-emerald-400 rounded-full flex items-center justify-center mx-auto shadow-[0_0_20px_rgba(16,185,129,0.3)]">
                   <CheckCircle2 size={32} />
                 </div>
@@ -232,7 +226,7 @@ const Contact = () => {
                 <p className="text-xs text-slate-400 mb-4">Please fill in as much detail as you currently have available.</p>
 
                 {status === 'error' && (
-                  <div className="p-3 text-xs rounded-xl bg-rose-500/10 border border-rose-500/30 text-rose-300">
+                  <div role="alert" className="p-3 text-xs rounded-xl bg-rose-500/10 border border-rose-500/30 text-rose-300">
                     Submission failed. Please email directly to {siteInfo.contact.email} or connect on WhatsApp.
                   </div>
                 )}
@@ -245,7 +239,7 @@ const Contact = () => {
                     <input 
                       type="text" 
                       id="name" 
-                      name="name" 
+                      name="name" autoComplete="name" maxLength={120} 
                       required 
                       value={formData.name} 
                       onChange={handleChange} 
@@ -260,7 +254,7 @@ const Contact = () => {
                     <input 
                       type="email" 
                       id="email" 
-                      name="email" 
+                      name="email" autoComplete="email" maxLength={120} 
                       required 
                       value={formData.email} 
                       onChange={handleChange} 
@@ -278,7 +272,7 @@ const Contact = () => {
                     <input 
                       type="tel" 
                       id="whatsapp" 
-                      name="whatsapp" 
+                      name="whatsapp" autoComplete="tel" maxLength={120} 
                       value={formData.whatsapp} 
                       onChange={handleChange} 
                       className="w-full px-4 py-2.5 rounded-xl bg-white/[0.04] border border-white/[0.1] text-white text-sm focus:outline-none focus:border-violet-400 transition-colors" 
@@ -292,7 +286,7 @@ const Contact = () => {
                     <input 
                       type="text" 
                       id="company" 
-                      name="company" 
+                      name="company" autoComplete="organization" maxLength={120} 
                       value={formData.company} 
                       onChange={handleChange} 
                       className="w-full px-4 py-2.5 rounded-xl bg-white/[0.04] border border-white/[0.1] text-white text-sm focus:outline-none focus:border-violet-400 transition-colors" 
@@ -307,16 +301,18 @@ const Contact = () => {
                   </label>
                   <select
                     id="service"
-                    name="service"
+                    name="service" required
                     value={formData.service}
                     onChange={handleChange}
                     className="w-full px-4 py-2.5 rounded-xl bg-[#0c0f24] border border-white/[0.1] text-white text-sm focus:outline-none focus:border-violet-400 transition-colors"
                   >
-                    <option value="Shopify Development">Shopify Storefront / Theme Development</option>
-                    <option value="Custom Web Application">Custom React Web Application</option>
+                    <option value="" disabled>Select a service</option>
                     <option value="WordPress & WooCommerce">WordPress / WooCommerce Website</option>
-                    <option value="Workflow & WhatsApp Automation">Workflow & WhatsApp Bot Automation</option>
-                    <option value="Performance & Speed Optimization">Performance & Speed Optimization</option>
+                    <option value="Shopify Development">Shopify Store / Theme Development</option>
+                    <option value="Custom Web Application">Custom React Web Application</option>
+                    <option value="AI & WhatsApp Automation">AI / WhatsApp / n8n Automation</option>
+                    <option value="Performance & SEO">Performance & Technical SEO</option>
+                    <option value="Other / Not sure">Other / Not sure yet</option>
                   </select>
                 </div>
 
@@ -326,7 +322,7 @@ const Contact = () => {
                   </label>
                   <textarea 
                     id="description" 
-                    name="description" 
+                    name="description" maxLength={4000} 
                     rows={4} 
                     required 
                     value={formData.description} 
@@ -336,6 +332,13 @@ const Contact = () => {
                   />
                 </div>
 
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                  <div><label htmlFor="features" className="block text-xs font-semibold text-slate-300 mb-1.5">Key features</label><input type="text" id="features" name="features" maxLength={500} value={formData.features} onChange={handleChange} className="w-full px-4 py-2.5 rounded-xl bg-white/[0.04] border border-white/[0.1] text-white text-sm focus:outline-none focus:border-violet-400" placeholder="Booking, payments, chat..." /></div>
+                  <div><label htmlFor="timeline" className="block text-xs font-semibold text-slate-300 mb-1.5">Ideal timeline</label><input type="text" id="timeline" name="timeline" maxLength={120} value={formData.timeline} onChange={handleChange} className="w-full px-4 py-2.5 rounded-xl bg-white/[0.04] border border-white/[0.1] text-white text-sm focus:outline-none focus:border-violet-400" placeholder="e.g. 2 to 4 weeks" /></div>
+                  <div><label htmlFor="budget" className="block text-xs font-semibold text-slate-300 mb-1.5">Budget range (optional)</label><input type="text" id="budget" name="budget" maxLength={120} value={formData.budget} onChange={handleChange} className="w-full px-4 py-2.5 rounded-xl bg-white/[0.04] border border-white/[0.1] text-white text-sm focus:outline-none focus:border-violet-400" placeholder="Not sure yet is fine" /></div>
+                </div>
+                <div className="hidden" aria-hidden="true"><label>Website<input type="text" name="website" tabIndex={-1} autoComplete="off" value={formData.website} onChange={handleChange} /></label></div>
+                <p className="text-xs text-slate-400">Your details are used only to reply to this enquiry. See the <a href="/privacy-policy" className="text-violet-300 underline">Privacy Policy</a>.</p>
                 <button 
                   type="submit" 
                   disabled={status === 'loading'} 
