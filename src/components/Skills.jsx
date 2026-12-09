@@ -15,6 +15,9 @@ const SKILLS = [
   { name: 'n8n Automation', image: 'n8n.svg' },
   { name: 'AI Automation', image: 'ai-automation.svg' },
   { name: 'Node.js Basics', image: 'node.png' },
+  { name: 'Java', image: 'java.svg' },
+  { name: 'Python', image: 'python.svg' },
+  { name: 'C++', image: 'cpp.svg' },
   { name: 'Hosting & Deployment', image: 'hostinger.svg' },
 ];
 
@@ -30,11 +33,11 @@ const Skills = () => (
       </motion.h2>
       <p className="text-slate-300 max-w-2xl mx-auto mt-3 text-sm sm:text-base">The right platform depends on your goal, budget and how easily you want to update the site yourself. I explain the options before building.</p>
     </div>
-    <ul className="relative z-10 mt-10 flex flex-wrap justify-center gap-3 max-w-4xl mx-auto" aria-label="Technical skills">
+    <ul className="relative z-10 mt-10 grid grid-cols-2 sm:flex sm:flex-wrap justify-center gap-2.5 sm:gap-3 max-w-4xl mx-auto" aria-label="Technical skills">
       {SKILLS.map((skill, i) => (
-        <motion.li key={skill.name} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.04, duration: 0.35 }} className="flex items-center gap-2.5 rounded-xl border border-white/[0.08] bg-white/[0.04] px-3.5 py-2.5">
+        <motion.li key={skill.name} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.04, duration: 0.35 }} className="flex items-center justify-center sm:justify-start gap-2 sm:gap-2.5 rounded-xl border border-white/[0.08] bg-white/[0.04] px-2.5 sm:px-3.5 py-2.5 min-w-0">
           <img src={`/skills/${skill.image}`} width={28} height={28} alt="" aria-hidden="true" className="h-7 w-7 object-contain" loading="lazy" decoding="async" />
-          <span className="text-sm font-medium text-slate-200">{skill.name}</span>
+          <span className="text-xs sm:text-sm font-medium text-slate-200 truncate">{skill.name}</span>
         </motion.li>
       ))}
     </ul>
