@@ -7,6 +7,7 @@ import Services from './pages/Services';
 import About from './pages/About';
 import FAQ from './pages/FAQ';
 import Contact from './pages/Contact';
+import Booking from './pages/Booking';
 import ProjectDetails from './pages/ProjectDetails';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import Terms from './pages/Terms';
@@ -28,6 +29,8 @@ function App() {
             <Route path="about" element={<About />} />
             <Route path="faq" element={<FAQ />} />
             <Route path="contact" element={<Contact />} />
+            <Route path="book-meeting" element={<Booking />} />
+            <Route path="booking" element={<Booking />} />
             <Route path="privacy-policy" element={<PrivacyPolicy />} />
             <Route path="terms" element={<Terms />} />
             <Route path="*" element={<NotFound />} />
