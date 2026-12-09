@@ -96,7 +96,7 @@ const Hero = () => {
         {/* Right Column: Exact Tech Constellation / Orbital SVG */}
         <motion.div
           variants={slideInFromRight(0.8)}
-          className="w-full lg:w-auto h-full flex justify-center items-center mt-12 lg:mt-0 select-none pointer-events-none"
+          className="w-full lg:w-auto h-full flex justify-center items-center mt-12 lg:mt-0 select-none pointer-events-none px-2 sm:px-4"
         >
           <img
             src="/hero-bg.svg"
@@ -104,7 +104,7 @@ const Hero = () => {
             width={620}
             height={620}
             draggable={false}
-            className="select-none max-w-[360px] sm:max-w-[500px] lg:max-w-[620px] w-full h-auto drop-shadow-[0_0_35px_rgba(112,66,248,0.3)] animate-pulse"
+            className="hero-tech-panel select-none max-w-[340px] sm:max-w-[480px] lg:max-w-[600px] w-full h-auto p-3 sm:p-5 rounded-[2rem] drop-shadow-[0_0_35px_rgba(112,66,248,0.3)] motion-reduce:animate-none"
             style={{ animationDuration: '6s' }}
           />
         </motion.div>

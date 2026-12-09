@@ -258,3 +258,8 @@
 @media (hover: none) {
   .fullpage-scroll-box:hover img.scrollable-img { transform: none; }
 }
+
+/* Hero tech icons: gentle contained float, never clipped by panel edges */
+@keyframes hero-tech-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+.hero-tech-panel { animation: hero-tech-float 7s ease-in-out infinite; box-sizing: border-box; }
+@media (prefers-reduced-motion: reduce) { .hero-tech-panel { animation: none !important; transform: none !important; } }
