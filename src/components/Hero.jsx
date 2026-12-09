@@ -42,8 +42,8 @@ const Hero = () => {
             variants={slideInFromTop}
             className="Welcome-box py-[8px] px-[14px] border border-cyan-200/70 bg-gradient-to-r from-violet-700/90 via-fuchsia-600/85 to-cyan-600/90 backdrop-blur-md shadow-[0_6px_30px_rgba(168,85,247,0.55)]"
           >
-            <Sparkles className="text-amber-200 mr-[10px] h-4 w-4 shrink-0 drop-shadow-[0_1px_4px_rgba(0,0,0,0.8)]" />
-            <span className="Welcome-text text-[13px] font-bold tracking-wide text-white [text-shadow:0_1px_8px_rgba(0,0,0,0.9)]">
+            <Sparkles className="text-[#E5E0F0] mr-[10px] h-4 w-4 shrink-0" />
+            <span className="Welcome-text text-[13px] font-bold tracking-wide">
               WordPress + Shopify + AI Automation Developer
             </span>
           </motion.div>
@@ -51,11 +51,11 @@ const Hero = () => {
           {/* Primary Semantic H1 Headline */}
           <motion.h1
             variants={slideInFromLeft(0.5)}
-            className="flex flex-col gap-3 mt-4 text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.15] [text-shadow:0_2px_18px_rgba(0,0,0,0.95),0_1px_3px_rgba(0,0,0,1)]"
+            className="flex flex-col gap-3 mt-4 text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#F8F7FF] tracking-tight leading-[1.15]"
           >
             <span>
               Websites and online stores that help{' '}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#7dd3fc] via-[#f0abfc] to-[#fde68a] brightness-125 saturate-150 drop-shadow-[0_2px_10px_rgba(0,0,0,1)]">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#C084FC] to-[#67E8F9]">
                 small businesses grow
               </span>{' '}
               online.
@@ -65,7 +65,7 @@ const Hero = () => {
           {/* Subtitle Bio */}
           <motion.p
             variants={slideInFromLeft(0.8)}
-            className="text-base sm:text-lg text-slate-100 my-4 max-w-[580px] leading-relaxed font-medium [text-shadow:0_1px_12px_rgba(0,0,0,0.95)]"
+            className="text-base sm:text-lg text-[#D6D1E2] my-4 max-w-[580px] leading-relaxed font-medium"
           >
             I build WordPress and WooCommerce websites, Shopify stores and practical AI automation for enquiries, orders and everyday business workflows.
           </motion.p>
@@ -88,8 +88,8 @@ const Hero = () => {
               Start a project
             </a>
           </motion.div>
-          <motion.ul variants={slideInFromLeft(1.1)} className="flex flex-wrap gap-2 pt-2 text-xs text-slate-300" aria-label="Core services">
-            {['WordPress & WooCommerce','Shopify stores','WhatsApp & n8n automation','React web apps'].map(s => <li key={s} className="rounded-full border border-white/20 bg-black/55 backdrop-blur-md px-3 py-1.5 text-slate-100">{s}</li>)}
+          <motion.ul variants={slideInFromLeft(1.1)} className="flex flex-wrap gap-2 pt-2 text-xs text-[#E5E0F0]" aria-label="Core services">
+            {['WordPress & WooCommerce','Shopify stores','WhatsApp & n8n automation','React web apps'].map(s => <li key={s} className="rounded-full border border-white/20 bg-black/55 backdrop-blur-md px-3 py-1.5 text-[#E5E0F0]">{s}</li>)}
           </motion.ul>
         </div>
 

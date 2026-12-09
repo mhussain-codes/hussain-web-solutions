@@ -170,7 +170,7 @@ const Projects = () => {
           <Sparkles className="text-[#b49bff] mr-[8px] h-4 w-4" />
           <span className="Welcome-text text-[12px] font-semibold">Featured Work &amp; Case Studies</span>
         </div>
-        <h2 className="text-4xl sm:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-purple-500 via-indigo-400 to-cyan-500 tracking-tight">
+        <h2 className="text-4xl sm:text-5xl font-extrabold text-[#F8F7FF] tracking-tight">
           My Projects
         </h2>
         <p className="text-sm sm:text-base text-gray-400 max-w-2xl mx-auto mt-3">

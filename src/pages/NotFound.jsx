@@ -7,7 +7,7 @@ const NotFound = () => {
   return (
     <div className="py-32 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center flex flex-col items-center justify-center min-h-[60vh]">
       <SEO title="Page not found | Hussain Web Solutions" description="The requested page could not be found." noindex />
-      <span className="text-8xl sm:text-9xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-violet-500 to-indigo-400 mb-4">
+      <span className="text-8xl sm:text-9xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-[#C084FC] to-[#67E8F9] mb-4">
         404
       </span>
       <h1 className="text-3xl md:text-4xl font-extrabold text-white mb-4">
