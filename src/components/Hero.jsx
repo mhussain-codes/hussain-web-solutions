@@ -85,6 +85,7 @@ const Hero = () => {
             >
               Start a project
             </a>
+          </motion.div>
           <motion.ul variants={slideInFromLeft(1.1)} className="flex flex-wrap gap-2 pt-2 text-xs text-slate-300" aria-label="Core services">
             {['WordPress & WooCommerce','Shopify stores','WhatsApp & n8n automation','React web apps'].map(s => <li key={s} className="rounded-full border border-white/10 bg-white/[0.04] px-3 py-1.5">{s}</li>)}
           </motion.ul>
