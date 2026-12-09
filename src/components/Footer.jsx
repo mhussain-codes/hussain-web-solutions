@@ -35,6 +35,7 @@ const Footer = () => {
         { name: 'Projects', icon: null, link: '/work' },
         { name: 'About Hussain', icon: null, link: '/about' },
         { name: 'Contact Me', icon: null, link: '/contact' },
+        { name: 'Book a Meeting', icon: null, link: '/book-meeting' },
       ],
     },
   ];

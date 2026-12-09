@@ -30,6 +30,7 @@ const Header = () => {
     { title: 'About', path: '/about' },
     { title: 'FAQ', path: '/faq' },
     { title: 'Contact', path: '/contact' },
+    { title: 'Book Meeting', path: '/book-meeting' },
   ];
 
   const isActive = (path) => {

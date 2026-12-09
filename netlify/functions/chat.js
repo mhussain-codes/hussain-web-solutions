@@ -63,6 +63,9 @@ exports.handler = async (event) => {
     };
   }
 
+  if (!GEMINI_API_KEY) {
+    return { statusCode: 500, headers, body: JSON.stringify({ error: 'GEMINI_API_KEY is not configured' }) };
+  }
   const { message, history } = body;
   if (!message || typeof message !== 'string') {
     return {

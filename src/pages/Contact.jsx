@@ -4,6 +4,7 @@ import { FaInstagram, FaTwitter, FaFacebook } from 'react-icons/fa';
 import { useContent } from '../context/ContentContext';
 import Reveal from '../components/Reveal';
 import SEO from '../components/SEO';
+import { Link } from 'react-router-dom';
 
 const LinkedinIcon = ({ size }) => (
   <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
@@ -93,7 +94,7 @@ const Contact = () => {
             Start Your Next Project
           </h1>
           <p className="text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            Fill out the brief below to share your specifications, or reach out directly through WhatsApp for immediate discussion.
+            Fill out the brief below, book a meeting at a time that suits you, or reach out directly through WhatsApp.
           </p>
         </div>
       </Reveal>
@@ -192,6 +193,7 @@ const Contact = () => {
               </div>
             </div>
 
+            <Link to="/book-meeting" className="btn-primary w-full justify-center py-3 text-sm font-semibold">Book a Meeting</Link>
             <div className="pt-4 border-t border-white/[0.06] space-y-2 text-xs text-slate-400">
               <div className="flex items-center gap-2">
                 <Clock size={14} className="text-emerald-400" />
