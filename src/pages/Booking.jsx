@@ -4,6 +4,7 @@ import { CalendarCheck, CheckCircle2, Clock, Mail, MessageCircle, Send } from 'l
 import Reveal from '../components/Reveal';
 import SEO from '../components/SEO';
 import { siteInfo } from '../data/site';
+import { submitFormSubmit } from '../lib/formSubmit';
 
 const services = [
   'WordPress Development',
@@ -83,18 +84,13 @@ const Booking = () => {
         setStatus('error');
         return;
       }
-      // Notification is sent from the browser (same route as contact form);
-      // FormSubmit blocks server-side signatures, which caused the old error.
+      // Notification is sent from the browser with its own signature.
+      // FormSubmit blocks many server-side signatures, and its AJAX route
+      // needs a longer timeout than the booking validation request.
       if (!data.notification && !data.calendar) {
-        const notifyResponse = await fetch(data.notificationEndpoint, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify(data.notificationPayload),
-          signal: controller.signal,
-        });
-        const notifyResult = await notifyResponse.json().catch(() => ({}));
-        if (!notifyResponse.ok || !(notifyResult.success === true || notifyResult.success === 'true')) {
-          clearTimeout(timeout);
+        clearTimeout(timeout);
+        const { ok } = await submitFormSubmit(data.notificationPayload || {});
+        if (!ok) {
           setResult({ ...data, error: 'Online notification could not be sent. Please use WhatsApp or email below so your request reaches Hussain.' });
           setStatus('error');
           return;

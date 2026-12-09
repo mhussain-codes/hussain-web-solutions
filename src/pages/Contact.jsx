@@ -4,6 +4,7 @@ import { FaInstagram, FaTwitter, FaFacebook } from 'react-icons/fa';
 import { useContent } from '../context/ContentContext';
 import Reveal from '../components/Reveal';
 import SEO from '../components/SEO';
+import { submitFormSubmit } from '../lib/formSubmit';
 
 const LinkedinIcon = ({ size }) => (
   <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
@@ -40,31 +41,21 @@ const Contact = () => {
     
     if (formData.website) { setStatus('success'); return; }
     try {
-      const controller = new AbortController();
-      const timeout = setTimeout(() => controller.abort(), 15000);
-      const response = await fetch("https://formsubmit.co/ajax/hussainxwebsolutions@gmail.com", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json"
-        },
-        body: JSON.stringify({
-          _subject: `New Project Inquiry from ${formData.name}`,
-          Name: formData.name,
-          Email: formData.email,
-          WhatsApp: formData.whatsapp,
-          Company: formData.company,
-          Service: formData.service,
-          Description: formData.description,
-          Features: formData.features,
-          Timeline: formData.timeline,
-          Budget: formData.budget
-        }),
-        signal: controller.signal
+      const { ok } = await submitFormSubmit({
+        _subject: `New Project Inquiry from ${formData.name}`,
+        _replyto: formData.email,
+        Name: formData.name,
+        Email: formData.email,
+        WhatsApp: formData.whatsapp || '-',
+        Company: formData.company || '-',
+        Service: formData.service,
+        Description: formData.description,
+        Features: formData.features || '-',
+        Timeline: formData.timeline || '-',
+        Budget: formData.budget || '-',
+        Source: 'Portfolio contact form',
       });
-      clearTimeout(timeout);
-      const result = await response.json().catch(() => ({}));
-      if (response.ok && (result.success === true || result.success === 'true')) {
+      if (ok) {
         setStatus('success');
         setFormData({
           name: '',

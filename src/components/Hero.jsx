@@ -55,7 +55,7 @@ const Hero = () => {
           >
             <span>
               Websites and online stores that help{' '}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-fuchsia-300 to-amber-200 drop-shadow-[0_2px_12px_rgba(0,0,0,0.95)]">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#7dd3fc] via-[#f0abfc] to-[#fde68a] brightness-125 saturate-150 drop-shadow-[0_2px_10px_rgba(0,0,0,1)]">
                 small businesses grow
               </span>{' '}
               online.

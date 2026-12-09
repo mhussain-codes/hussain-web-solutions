@@ -79,9 +79,32 @@ const Chatbot = () => {
     messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
   };
 
-  useEffect(() => { if (isOpen) { scrollToBottom(); inputRef.current?.focus(); } }, [messages, isOpen]);
+  const canAutoFocusInput = () => (
+    typeof window !== 'undefined' &&
+    window.matchMedia('(min-width: 640px) and (hover: hover) and (pointer: fine)').matches
+  );
+
+  const closeChat = () => {
+    inputRef.current?.blur();
+    setIsOpen(false);
+  };
+
+  useEffect(() => { if (isOpen) scrollToBottom(); }, [messages, isOpen]);
+
+  // Only autofocus when the chat first opens on a desktop-style device.
+  // Never refocus after messages, sends or suggestion taps, because that
+  // reopens the on-screen keyboard on mobile.
   useEffect(() => {
-    const onKey = (e) => { if (e.key === 'Escape' && isOpen) { setIsOpen(false); toggleRef.current?.focus(); } };
+    if (isOpen && canAutoFocusInput()) inputRef.current?.focus();
+  }, [isOpen]);
+
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.key === 'Escape' && isOpen) {
+        closeChat();
+        toggleRef.current?.focus();
+      }
+    };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [isOpen]);
@@ -213,7 +236,7 @@ const Chatbot = () => {
               <Trash2 size={16} />
             </button>
             <button
-              onClick={() => setIsOpen(false)}
+              onClick={closeChat}
               className="p-1.5 text-slate-400 hover:text-white rounded-lg hover:bg-white/[0.06] transition-colors cursor-pointer"
               aria-label="Close chat"
             >
@@ -292,7 +315,7 @@ const Chatbot = () => {
                       </a>
                       <Link
                         to="/contact"
-                        onClick={() => setIsOpen(false)}
+                        onClick={closeChat}
                         className="block text-center py-1.5 px-3 bg-white/[0.06] border border-white/[0.08] text-violet-300 rounded-lg text-xs font-medium hover:bg-white/[0.1] transition-colors"
                       >
                         Open Contact Form
@@ -355,7 +378,6 @@ const Chatbot = () => {
               onChange={(e) => setInput(e.target.value)}
               placeholder="Ask in English or Roman Urdu..."
               className="flex-1 bg-white/[0.04] border border-white/[0.1] rounded-xl px-3.5 py-2 text-base sm:text-sm text-white placeholder-slate-400 focus:outline-none focus:border-violet-400 transition-colors"
-              disabled={isLoading}
             />
             <button
               type="submit"

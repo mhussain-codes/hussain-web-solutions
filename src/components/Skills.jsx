@@ -35,7 +35,7 @@ const Skills = () => (
     </div>
     <ul className="relative z-10 mt-10 grid grid-cols-2 sm:flex sm:flex-wrap justify-center gap-2.5 sm:gap-3 max-w-4xl mx-auto" aria-label="Technical skills">
       {SKILLS.map((skill, i) => (
-        <motion.li key={skill.name} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.04, duration: 0.35 }} className={`flex items-center justify-center sm:justify-start gap-2 sm:gap-2.5 rounded-xl border border-white/[0.08] bg-white/[0.04] px-2.5 sm:px-3.5 py-2.5 min-w-0 ${i===SKILLS.length-1?'col-span-2 justify-self-center w-full max-w-[240px] sm:w-auto sm:max-w-none':''}`}>
+        <motion.li key={skill.name} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.04, duration: 0.35 }} className={`flex items-center justify-center sm:justify-start gap-2 sm:gap-2.5 rounded-xl border border-white/[0.08] bg-white/[0.04] px-2.5 sm:px-3.5 py-2.5 min-w-0 ${i===SKILLS.length-1?'col-span-2 justify-self-center w-fit max-w-full px-4 sm:w-auto sm:max-w-none':''}`}>
           <img src={`/skills/${skill.image}`} width={28} height={28} alt="" aria-hidden="true" className="h-7 w-7 object-contain" loading="lazy" decoding="async" />
           <span className="text-xs sm:text-sm font-medium text-slate-200 whitespace-normal text-center sm:text-left">{skill.name}</span>
         </motion.li>
