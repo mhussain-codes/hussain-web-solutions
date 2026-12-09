@@ -12,8 +12,8 @@ const Work = () => {
   return (
     <div className="py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO 
-        title="Portfolio & Case Studies | Hussain Awan | Full Stack Web Developer"
-        description="Explore verified projects engineered by Full Stack Web Developer Hussain Awan: Custom Shopify storefronts, React web platforms, and automated business systems."
+        title="Projects | Hussain Awan | WordPress + Shopify + AI Automation Developer"
+        description="Explore projects by Hussain Awan, WordPress + Shopify + AI Automation Developer: Custom Shopify storefronts, React web platforms, and automated business systems."
         canonical="https://hussain-web-solutions.vercel.app/work"
       />
       
@@ -27,7 +27,7 @@ const Work = () => {
             Selected Work & Live Case Studies
           </h1>
           <p className="text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            A comprehensive showcase of custom web applications, high-converting Shopify storefronts, and automated platforms engineered for real-world reliability.
+            Selected WordPress, Shopify, React and automation projects by Hussain Awan.
           </p>
         </div>
       </Reveal>

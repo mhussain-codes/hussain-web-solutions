@@ -79,8 +79,8 @@ const Contact = () => {
   return (
     <div className="py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO 
-        title="Contact Hussain Awan | Hire Web Developer & Shopify Expert"
-        description="Get in touch with Hussain Awan for high-performance Shopify development, custom React web applications, or business automation. Available globally via WhatsApp."
+        title="Contact Hussain Awan | Hire WordPress + Shopify + AI Automation Developer"
+        description="Contact Hussain Awan for WordPress, WooCommerce, Shopify or practical AI automation work."
         canonical="https://hussain-web-solutions.vercel.app/contact"
       />
       <Reveal>

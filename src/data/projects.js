@@ -43,11 +43,11 @@ export const projects = [
     image: timecraftImg,
     description: "A luxury timepiece e-commerce showcase featuring custom storefront engineering and conversion-optimized checkout journeys.",
     overview: "Timecraft is a bespoke Shopify storefront demonstration crafted for high-end watchmakers and luxury lifestyle retailers.",
-    purpose: "To demonstrate enterprise-grade e-commerce capabilities, high-speed product rendering, and conversion-focused customer experiences.",
+    purpose: "To demonstrate practical e-commerce capabilities, high-speed product rendering, and conversion-focused customer experiences.",
     solution: "Engineered modular Shopify Liquid sections, high-resolution product showcases, interactive cart drawers, and responsive typography tailored for luxury brand storytelling.",
     features: [
       "Modular Shopify sections & dynamic theme customization",
-      "High-converting product detail pages (PDP) with variant switching",
+      "Mobile-friendly product detail pages (PDP) with variant switching",
       "Speed-optimized image loading and asset bundling",
       "Seamless mobile checkout & shopping experience"
     ],
@@ -102,7 +102,7 @@ export const projects = [
     id: "at-brand",
     name: "AT Brand",
     metaTitle: "AT Brand Men's Fashion Store | WooCommerce & WordPress Development",
-    metaDescription: "High-converting, mobile-first e-commerce storefront developed by Hussain Awan for AT Brand men's apparel. Built with WordPress, WooCommerce, and multi-currency checkout.",
+    metaDescription: "Mobile-friendly, mobile-first e-commerce storefront developed by Hussain Awan for AT Brand men's apparel. Built with WordPress, WooCommerce, and multi-currency checkout.",
     alt: "AT Brand Men's Fashion E-Commerce Storefront - WooCommerce Development",
     url: "https://atbrand.store/",
     category: "E-Commerce / Fashion",

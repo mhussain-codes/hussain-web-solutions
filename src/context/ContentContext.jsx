@@ -10,11 +10,11 @@ const PASS_KEY = 'hws_admin_pass_v1';
 const DEFAULT_PASSWORD = 'hussain@admin2026';
 
 const defaultHeroData = {
-  statusBadge: "Available for Select Contracts & Q4 Projects",
-  headlinePart1: "Premium Web Development &",
-  headlineGradient: "E-Commerce Solutions.",
-  subheading: "I build fast, conversion-optimized corporate websites, digital storefronts, and custom web applications.",
-  description: "I am a remote web developer specializing in WordPress, Shopify, React, and seamless business automation. From professional company websites and appointment booking platforms to complex WooCommerce stores, I help businesses in the UAE, Saudi Arabia, the UK, and Australia scale their digital presence.",
+  statusBadge: "WordPress + Shopify + AI Automation Developer",
+  headlinePart1: "WordPress Shopify and",
+  headlineGradient: "AI Automation.",
+  subheading: "I build business websites, WooCommerce and Shopify stores, and practical automation workflows.",
+  description: "I am a BS Computer Science student building towards Agentic AI. Through Hussain Web Solutions I help small businesses with WordPress, WooCommerce, Shopify, React and practical AI automation.",
   locationText: "Remote Worldwide (UAE, UK, AUS, PK)",
   quickContactText: "Direct WhatsApp Communication"
 };
@@ -49,9 +49,9 @@ const defaultProcessSteps = [
 const defaultAboutData = {
   tagline: "Pragmatic Web Engineering & Conversion Focus",
   paragraphs: [
-    "I am a professional web developer with deep practical experience in WordPress, Elementor, WooCommerce, Shopify, modern web technologies, and business automation. My focus is on creating premium e-commerce experiences and digital storefronts that serve a clear business purpose.",
+    "I am Hussain Awan, a WordPress + Shopify + AI Automation Developer and BS Computer Science student at University of Haripur. I am building towards Agentic AI while delivering practical websites, online stores and automation workflows.",
     "I believe in practical solutions, performance optimization, and clear communication across global time zones. Whether crafting custom Shopify themes from Liquid code or building interactive React dashboards, I prioritize code cleanliness, maintainability, and real business value.",
-    "Beyond standard website builds, I integrate practical AI and WhatsApp automation to handle incoming inquiries, route leads, and automate operational workflows for client organizations."
+    "Beyond website builds, I am learning and building practical AI, WhatsApp and n8n automation for enquiries, lead follow up and everyday business workflows."
   ],
   skills: [
     'React.js',
@@ -69,7 +69,7 @@ const defaultAboutData = {
   ],
   principles: [
     { title: "Business-First", desc: "Every line of code and design element serves your underlying conversion or operational goal." },
-    { title: "Performance & SEO", desc: "Rigorous testing for Core Web Vitals, sub-second load times, and structured JSON-LD schema." },
+    { title: "Performance & SEO", desc: "Rigorous testing for Core Web Vitals, mobile-friendly loading, and structured JSON-LD schema." },
     { title: "Clean Architecture", desc: "Maintainable, modern code with zero unnecessary dependencies, bloat, or brittle setups." },
     { title: "Clear Communication", desc: "Transparent milestone updates across global time zones (UAE, UK, Australia, Worldwide)." }
   ]

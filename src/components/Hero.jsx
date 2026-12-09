@@ -41,7 +41,7 @@ const Hero = () => {
           >
             <Sparkles className="text-[#b49bff] mr-[10px] h-4 w-4 shrink-0" />
             <span className="Welcome-text text-[13px] font-semibold tracking-wide">
-              Full Stack Web Developer &amp; Automation Specialist
+              WordPress + Shopify + AI Automation Developer
             </span>
           </motion.div>
 
@@ -65,7 +65,7 @@ const Hero = () => {
             className="text-base sm:text-lg text-gray-300 my-4 max-w-[580px] leading-relaxed"
           >
             {heroData?.subheadline ||
-              "I'm a Web Developer & Automation Specialist with experience in Website, E-Commerce, Shopify, and Software development. Check out my projects and skills."}
+              "I'm a Web Developer & AI Automation Developer with experience in Website, E-Commerce, Shopify, and Software development. Check out my projects and skills."}
           </motion.p>
 
           {/* CTA Button */}
@@ -95,7 +95,7 @@ const Hero = () => {
         >
           <img
             src="/hero-bg.svg"
-            alt="Technologies Orbit"
+            alt="WordPress Shopify WooCommerce React and AI automation technologies"
             width={620}
             height={620}
             draggable={false}

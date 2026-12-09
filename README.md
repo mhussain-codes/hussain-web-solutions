@@ -1,6 +1,6 @@
 # Hussain Web Solutions — Portfolio & Engineering Platform
 
-Modern, high-performance portfolio for **M. Hussain** (Web Developer, Shopify & WordPress Developer, AI Automation Specialist).
+Modern, high-performance portfolio for **M. Hussain** (Web Developer, Shopify & WordPress Developer, AI AI Automation Developer).
 
 ## 🚀 Built With
 - **Framework:** React 19 + Vite 8

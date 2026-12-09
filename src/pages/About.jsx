@@ -10,8 +10,8 @@ const About = () => {
   return (
     <div className="py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO 
-        title="About Hussain Awan | Full Stack Web Developer & Shopify Expert"
-        description="Learn about Hussain Awan (M. Hussain), founder of Hussain Web Solutions. Delivering modern web development, custom Shopify storefronts, and digital workflow automation worldwide."
+        title="About Hussain Awan | WordPress + Shopify + AI Automation Developer"
+        description="About Hussain Awan, WordPress + Shopify + AI Automation Developer and BS Computer Science student building towards Agentic AI."
         canonical="https://hussain-web-solutions.vercel.app/about"
       />
       <Reveal>
@@ -24,7 +24,7 @@ const About = () => {
             About Hussain Awan
           </h1>
           <p className="text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            Remote web developer, Shopify storefront engineer, and digital automation specialist building high-performance web solutions for global businesses.
+            WordPress + Shopify + AI Automation Developer and BS Computer Science student building towards Agentic AI.
           </p>
         </div>
       </Reveal>
@@ -36,7 +36,7 @@ const About = () => {
             <div className="relative w-48 h-48 sm:w-56 sm:h-56 rounded-3xl p-1 bg-gradient-to-tr from-violet-600/40 via-white/10 to-cyan-500/30 shadow-[0_0_35px_rgba(139,92,246,0.3)] mb-6">
               <img 
                 src={portraitImg} 
-                alt="Hussain Awan - Full Stack Web Developer & Shopify Specialist" 
+                alt="Hussain Awan WordPress Shopify and AI Automation Developer" 
                 className="w-full h-full rounded-[22px] object-cover object-top"
                 loading="lazy"
                 decoding="async"
@@ -44,7 +44,7 @@ const About = () => {
             </div>
             <h3 className="text-xl font-bold text-white">{siteInfo.founder}</h3>
             <p className="text-xs font-semibold text-violet-400 uppercase tracking-wider mt-1 mb-4">
-              Founder &bull; Hussain Web Solutions
+              Hussain Web Solutions &bull; Build. Automate. Grow.
             </p>
             
             <div className="w-full space-y-3 pt-2">
@@ -79,7 +79,7 @@ const About = () => {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 {[
                   { title: "Business-First", desc: "Every line of code and design element serves your underlying conversion or operational goal." },
-                  { title: "Performance & SEO", desc: "Rigorous testing for Core Web Vitals, sub-second load times, and structured JSON-LD schema." },
+                  { title: "Performance & SEO", desc: "Rigorous testing for Core Web Vitals, mobile-friendly loading, and structured JSON-LD schema." },
                   { title: "Clean Architecture", desc: "Maintainable, modern code with zero unnecessary dependencies, bloat, or brittle setups." },
                   { title: "Clear Communication", desc: "Transparent milestone updates across global time zones (UAE, UK, Australia, Worldwide)." }
                 ].map((item, idx) => (

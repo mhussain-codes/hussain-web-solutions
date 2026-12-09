@@ -9,8 +9,8 @@ const Home = () => {
   return (
     <div className="h-full w-full flex flex-col">
       <SEO 
-        title="Hussain Awan | Full Stack Web Developer, Shopify Expert & Automation Specialist"
-        description="Official portfolio of Hussain Awan (Hussain Web Solutions). Full Stack Web Developer & Shopify Expert engineering high-converting e-commerce storefronts, React web apps, and automated workflows."
+        title="Hussain Awan | WordPress + Shopify + AI Automation Developer"
+        description="Official portfolio of Hussain Awan (Hussain Web Solutions). WordPress + Shopify + AI Automation Developer engineering mobile-friendly e-commerce storefronts, React web apps, and automated workflows."
         canonical="https://hussain-web-solutions.vercel.app/"
       />
       

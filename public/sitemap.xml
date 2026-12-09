@@ -52,4 +52,6 @@
     <loc>https://hussain-web-solutions.vercel.app/work/aqua-life</loc>
     <priority>0.7</priority>
   </url>
+  <url><loc>https://hussain-web-solutions.vercel.app/privacy-policy</loc><priority>0.3</priority></url>
+  <url><loc>https://hussain-web-solutions.vercel.app/terms</loc><priority>0.3</priority></url>
 </urlset>

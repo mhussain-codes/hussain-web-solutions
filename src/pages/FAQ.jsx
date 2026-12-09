@@ -13,7 +13,7 @@ const FAQ = () => {
     <div className="py-20 md:py-28 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO 
         title="Frequently Asked Questions | Hiring Web Developer Hussain Awan"
-        description="Common questions answered about hiring Full Stack Web Developer & Shopify Expert Hussain Awan: Development timelines, pricing, Shopify setups, and automation."
+        description="Common questions answered about hiring WordPress + Shopify + AI Automation Developer Hussain Awan: Development timelines, pricing, Shopify setups, and automation."
         canonical="https://hussain-web-solutions.vercel.app/faq"
       />
       <Reveal>

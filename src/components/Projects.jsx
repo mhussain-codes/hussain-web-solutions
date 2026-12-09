@@ -37,10 +37,10 @@ const Projects = () => {
 
   // Predefined high-fidelity outlines matching the style in the user's sample image
   const projectOutlines = {
-    'at-brand': "A conversion-engineered, mobile-first e-commerce storefront developed for AT Brand, an international men's fashion label. Built with custom WordPress, Elementor, and WooCommerce architecture, it features seamless multi-currency checkout, responsive product variant selectors, and sub-second catalog navigation. The platform elevates their digital retail experience, providing global shoppers with a frictionless, premium shopping journey across all devices.",
+    'at-brand': "A conversion-engineered, mobile-first e-commerce storefront developed for AT Brand, an international men's fashion label. Built with custom WordPress, Elementor, and WooCommerce architecture, it features seamless multi-currency checkout, responsive product variant selectors, and mobile-friendly catalog navigation. The platform elevates their digital retail experience, providing global shoppers with a frictionless, premium shopping journey across all devices.",
     'unique-match-maker': "A modern community matrimonial and candidate profile discovery web application built with clean frontend architecture. Engineered using React 19, Vite, and Tailwind CSS, it features dynamic multi-criteria matchmaking filters, structured bio-data cards, and accessible zero-layout-shift UI. The application provides families and candidates with an intuitive, private, and secure platform for verified matchmaking discovery.",
     'hussain-trade-signals-bot': "An automated financial analytics and trading signal platform integrating live crypto and market data feeds. Engineered with real-time technical indicator calculation algorithms, automated alert routing to Telegram and WhatsApp, and interactive risk-to-reward ratio calculators. The dashboard delivers instant, data-driven market intelligence to traders without visual bloat or execution delay.",
-    'timecraft-shopify-theme': "A bespoke Shopify storefront demonstration crafted for luxury watchmakers and heritage lifestyle retailers. Built with custom Shopify Liquid sections, high-resolution product showcase zooms, dynamic slide-out cart drawers, and conversion-focused customer journeys. Tailored to demonstrate enterprise-grade speed optimization, variant switching, and luxury brand storytelling.",
+    'timecraft-shopify-theme': "A bespoke Shopify storefront demonstration crafted for luxury watchmakers and heritage lifestyle retailers. Built with custom Shopify Liquid sections, high-resolution product showcase zooms, dynamic slide-out cart drawers, and conversion-focused customer journeys. Tailored to demonstrate practical speed optimization, variant switching, and luxury brand storytelling.",
     'cherryflows': "A responsive business website built for CherryFlows, an AI Automation agency helping organizations streamline workflows. Built with customized WordPress and Elementor architectures, it integrates appointment booking engines, interactive service tiers, and automated lead capture pipelines to drive qualified client conversions.",
     'skillpathhub': "An interactive course and skills roadmap web portal designed for digital learners and educators. Built with responsive layout structures, organized curriculum roadmaps, and frictionless navigation to help students track skill progression and career milestones with clarity.",
     'aqua-life': "A sustainable industrial water filtration corporate platform engineered for B2B inquiry generation and technical equipment showcasing. Features structured engineering specifications, responsive product galleries, and streamlined inquiry routing for international commercial clients."
@@ -61,7 +61,7 @@ const Projects = () => {
     {
       id: 'unique-match-maker',
       name: 'Unique Match Maker – Interactive Web Application',
-      badge: 'Full Stack React App',
+      badge: 'React Web App',
       category: 'Web Applications',
       description: projectOutlines['unique-match-maker'],
       image: '/images/unique-match-maker-full.png',
@@ -174,7 +174,7 @@ const Projects = () => {
           My Projects
         </h2>
         <p className="text-sm sm:text-base text-gray-400 max-w-2xl mx-auto mt-3">
-          Bespoke e-commerce storefronts, high-converting digital products, and custom web applications.
+          WordPress, WooCommerce, Shopify, React and practical automation projects.
         </p>
       </motion.div>
 

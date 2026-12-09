@@ -7,9 +7,9 @@ export const VERIFIED_CONTACTS = {
   callUrl: "tel:+923255269507",
   githubUrl: "https://github.com/mhussain-codes",
   linkedinUrl: "https://www.linkedin.com/in/hussain-awan-b64314282/",
-  instagramUrl: "https://www.instagram.com/hussainxwebsolutions?cplk=MWs1MGpkaTh5MTllMA==",
+  instagramUrl: "https://www.instagram.com/hussainxwebsolutions/",
   twitterUrl: "https://x.com/hussainawann",
-  facebookUrl: "https://www.facebook.com/share/19fZxJZbJv/"
+  facebookUrl: "https://www.facebook.com/hussainwebsolutions"
 };
 
 export const VERIFIED_PROJECTS = [
@@ -41,7 +41,7 @@ export const VERIFIED_PROJECTS = [
     name: "At Brand",
     url: "https://atbrand.store/",
     type: "E-Commerce",
-    desc: "A high-converting men's fashion e-commerce storefront with streamlined checkout and product variant selectors."
+    desc: "A mobile-friendly men's fashion e-commerce storefront with streamlined checkout and product variant selectors."
   },
   {
     name: "Skillpathhub",
@@ -102,7 +102,7 @@ export function getFastInstantAnswer(query) {
   // Shopify queries
   if (q.includes('shopify') || q.includes('store') || q.includes('ecommerce') || q.includes('e-commerce') || q.includes('dukaan')) {
     return {
-      text: `M. Hussain specializes in high-converting **Shopify & WooCommerce storefronts**, including custom Liquid development, speed optimization, and mobile-friendly checkouts.\n\n✨ **Featured E-Commerce Work:**\n• [Timecraft Luxury Watch Theme Demo](https://mhussain-codes.github.io/timecraft-shopify-theme/demo-preview/)\n• [At Brand Men's Fashion Store](https://atbrand.store/)\n\nWould you like to discuss your store requirements on WhatsApp?`,
+      text: `M. Hussain specializes in mobile-friendly **Shopify & WooCommerce storefronts**, including custom Liquid development, speed optimization, and mobile-friendly checkouts.\n\n✨ **Featured E-Commerce Work:**\n• [Timecraft Luxury Watch Theme Demo](https://mhussain-codes.github.io/timecraft-shopify-theme/demo-preview/)\n• [At Brand Men's Fashion Store](https://atbrand.store/)\n\nWould you like to discuss your store requirements on WhatsApp?`,
       link: { text: "View Timecraft Demo", url: "https://mhussain-codes.github.io/timecraft-shopify-theme/demo-preview/" },
       whatsapp: true
     };

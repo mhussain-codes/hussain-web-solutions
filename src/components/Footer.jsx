@@ -1,13 +1,11 @@
 import React from 'react';
 import { useContent } from '../context/ContentContext';
 import {
-  RxDiscordLogo,
   RxGithubLogo,
   RxInstagramLogo,
-  RxTwitterLogo,
   RxLinkedinLogo,
 } from 'react-icons/rx';
-import { FaYoutube, FaFacebook } from 'react-icons/fa';
+import { FaFacebook } from 'react-icons/fa';
 
 const Footer = () => {
   const { siteInfo } = useContent();
@@ -15,68 +13,28 @@ const Footer = () => {
 
   const footerData = [
     {
-      title: 'Community',
+      title: 'Official Profiles',
       data: [
-        {
-          name: 'YouTube',
-          icon: FaYoutube,
-          link: 'https://youtube.com',
-        },
-        {
-          name: 'GitHub',
-          icon: RxGithubLogo,
-          link: 'https://github.com/mhussain-codes',
-        },
-        {
-          name: 'Discord',
-          icon: RxDiscordLogo,
-          link: 'https://discord.com',
-        },
+        { name: 'GitHub', icon: RxGithubLogo, link: siteInfo?.contact?.github || 'https://github.com/mhussain-codes' },
+        { name: 'Fiverr', icon: null, link: siteInfo?.contact?.fiverr || 'https://www.fiverr.com/hussain5447' },
+        { name: 'LinkedIn', icon: RxLinkedinLogo, link: siteInfo?.contact?.linkedin || 'https://www.linkedin.com/in/hussain-awan-b64314282/' },
       ],
     },
     {
       title: 'Social Media',
       data: [
-        {
-          name: 'Instagram',
-          icon: RxInstagramLogo,
-          link: siteInfo?.contact?.instagram || 'https://www.instagram.com/hussainxwebsolutions?cplk=MWs1MGpkaTh5MTllMA==',
-        },
-        {
-          name: 'Twitter (X)',
-          icon: RxTwitterLogo,
-          link: siteInfo?.contact?.twitter || 'https://x.com/hussainawann',
-        },
-        {
-          name: 'Facebook',
-          icon: FaFacebook,
-          link: siteInfo?.contact?.facebook || 'https://www.facebook.com/share/19fZxJZbJv/',
-        },
-        {
-          name: 'Linkedin',
-          icon: RxLinkedinLogo,
-          link: siteInfo?.contact?.linkedin || 'https://www.linkedin.com/in/hussain-awan-b64314282/',
-        },
+        { name: 'Instagram', icon: RxInstagramLogo, link: siteInfo?.contact?.instagram || 'https://www.instagram.com/hussainxwebsolutions/' },
+        { name: 'Facebook', icon: FaFacebook, link: siteInfo?.contact?.facebook || 'https://www.facebook.com/hussainwebsolutions' },
+        { name: 'LinkedIn', icon: RxLinkedinLogo, link: siteInfo?.contact?.linkedin || 'https://www.linkedin.com/in/hussain-awan-b64314282/' },
       ],
     },
     {
-      title: 'About',
+      title: 'Explore',
       data: [
-        {
-          name: 'Become Sponsor',
-          icon: null,
-          link: '#projects',
-        },
-        {
-          name: 'Learning about me',
-          icon: null,
-          link: '/about',
-        },
-        {
-          name: 'Contact Me',
-          icon: null,
-          link: `mailto:${siteInfo?.contact?.email || 'hussainxwebsolutions@gmail.com'}`,
-        },
+        { name: 'Services', icon: null, link: '/services' },
+        { name: 'Projects', icon: null, link: '/work' },
+        { name: 'About Hussain', icon: null, link: '/about' },
+        { name: 'Contact Me', icon: null, link: '/contact' },
       ],
     },
   ];
@@ -110,7 +68,7 @@ const Footer = () => {
         </div>
 
         <div className="text-sm text-gray-400 text-center border-t border-white/5 pt-6 w-full">
-          &copy; {siteInfo?.founder || 'M. Hussain'} {currentYear} Inc. All rights reserved.
+          &copy; {currentYear} Hussain Web Solutions. Build. Automate. Grow.
         </div>
       </div>
     </footer>

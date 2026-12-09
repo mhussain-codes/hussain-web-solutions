@@ -13,7 +13,7 @@ export const services = [
     id: "shopify-ecommerce",
     title: "Shopify & E-Commerce",
     category: "Storefront Engineering",
-    description: "High-converting Shopify and WooCommerce storefronts featuring bespoke product showcases, optimized cart experiences, and seamless checkout journeys.",
+    description: "Mobile-friendly Shopify and WooCommerce storefronts featuring bespoke product showcases, optimized cart experiences, and seamless checkout journeys.",
     icon: ShoppingBag,
     deliverables: ["Custom Shopify Liquid sections", "Conversion-focused PDP layouts", "Cart drawer & checkout optimization", "WooCommerce custom setups"]
   },
@@ -37,9 +37,9 @@ export const services = [
     id: "performance-optimization",
     title: "Performance & Technical SEO",
     category: "Speed & Visibility",
-    description: "Speed audits, image compression, script tree-shaking, and technical schema optimization targeting top-tier Google Lighthouse scores.",
+    description: "Speed audits, image compression, script tree-shaking, and technical schema optimization with basic technical SEO checks.",
     icon: Zap,
-    deliverables: ["Sub-second Core Web Vitals", "Lighthouse 90+ performance audit", "Structured JSON-LD schema", "Cross-browser regression testing"]
+    deliverables: ["Core Web Vitals checks", "Performance and accessibility checks", "Structured JSON-LD schema", "Cross-browser regression testing"]
   },
   {
     id: "digital-products",

@@ -12,8 +12,8 @@ const Services = () => {
   return (
     <div className="py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO 
-        title="Web Development & Shopify Services | Hussain Awan | Automation Specialist"
-        description="Specialized development services by Hussain Awan: Custom Shopify themes, high-performance WordPress & WooCommerce websites, React applications, and workflow automation."
+        title="WordPress Shopify and AI Automation Services | Hussain Web Solutions"
+        description="WordPress, WooCommerce, Shopify, React and practical AI automation services by Hussain Awan for small businesses."
         canonical="https://hussain-web-solutions.vercel.app/services"
       />
       <Reveal>

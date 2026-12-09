@@ -107,7 +107,7 @@ const Header = () => {
               <RxLinkedinLogo className="h-5 w-5" />
             </a>
             <a
-              href={siteInfo?.contact?.instagram || "https://www.instagram.com/hussainxwebsolutions?cplk=MWs1MGpkaTh5MTllMA=="}
+              href={siteInfo?.contact?.instagram || "https://www.instagram.com/hussainxwebsolutions/"}
               target="_blank"
               rel="noreferrer noopener"
               className="text-gray-400 hover:text-pink-400 hover:scale-110 transition-all p-1"
@@ -182,7 +182,7 @@ const Header = () => {
               <a href={siteInfo?.contact?.linkedin || "https://linkedin.com"} target="_blank" rel="noreferrer noopener" className="text-gray-300 hover:text-[#0077b5]" aria-label="LinkedIn">
                 <RxLinkedinLogo className="h-5 w-5" />
               </a>
-              <a href={siteInfo?.contact?.instagram || "https://www.instagram.com/hussainxwebsolutions?cplk=MWs1MGpkaTh5MTllMA=="} target="_blank" rel="noreferrer noopener" className="text-gray-300 hover:text-pink-400" aria-label="Instagram">
+              <a href={siteInfo?.contact?.instagram || "https://www.instagram.com/hussainxwebsolutions/"} target="_blank" rel="noreferrer noopener" className="text-gray-300 hover:text-pink-400" aria-label="Instagram">
                 <RxInstagramLogo className="h-5 w-5" />
               </a>
               <a href={siteInfo?.contact?.whatsappLink || "https://wa.me/923255269507"} target="_blank" rel="noreferrer noopener" className="text-gray-300 hover:text-emerald-400" aria-label="WhatsApp">

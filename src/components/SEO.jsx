@@ -11,7 +11,7 @@ const SEO = ({
   const location = useLocation();
 
   useEffect(() => {
-    const siteUrl = typeof window !== 'undefined' && window.location.origin ? window.location.origin : 'https://hussain-web-solutions.vercel.app';
+    const siteUrl = 'https://hussain-web-solutions.vercel.app';
     const finalCanonical = canonical || `${siteUrl}${location.pathname}`;
     const ogImage = image || `${siteUrl}/og-image.jpg`;
 
@@ -41,12 +41,16 @@ const SEO = ({
     setMetaTag('property', 'og:url', finalCanonical);
     setMetaTag('property', 'og:image', ogImage);
     setMetaTag('property', 'og:type', type);
+    setMetaTag('property', 'og:site_name', 'Hussain Web Solutions');
+    setMetaTag('property', 'og:locale', 'en_US');
+    setMetaTag('property', 'og:image:alt', title);
 
     // Twitter Card Metadata
     setMetaTag('name', 'twitter:card', 'summary_large_image');
     setMetaTag('name', 'twitter:title', title);
     setMetaTag('name', 'twitter:description', description);
     setMetaTag('name', 'twitter:image', ogImage);
+    setMetaTag('name', 'twitter:image:alt', title);
 
     // Canonical Tag
     let canonicalLink = document.querySelector('link[rel="canonical"]');
