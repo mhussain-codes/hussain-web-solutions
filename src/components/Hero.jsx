@@ -26,6 +26,8 @@ const Hero = () => {
       >
         <source src="/videos/blackhole.webm" type="video/webm" />
       </video>
+      {/* Readability overlay only: background unchanged, text stays readable over bright rings */}
+      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-b from-black/75 via-black/55 to-black/35 lg:bg-gradient-to-r lg:from-black/80 lg:via-black/55 lg:to-transparent pointer-events-none" />
 
       {/* Hero Content */}
       <motion.div
@@ -38,10 +40,10 @@ const Hero = () => {
           {/* Welcome Box */}
           <motion.div
             variants={slideInFromTop}
-            className="Welcome-box py-[8px] px-[12px] border border-[#7042f88b] opacity-[0.95]"
+            className="Welcome-box py-[8px] px-[12px] border border-violet-300/60 bg-black/65 backdrop-blur-md shadow-[0_4px_24px_rgba(0,0,0,0.55)]"
           >
             <Sparkles className="text-[#b49bff] mr-[10px] h-4 w-4 shrink-0" />
-            <span className="Welcome-text text-[13px] font-semibold tracking-wide">
+            <span className="Welcome-text text-[13px] font-bold tracking-wide text-white [text-shadow:0_1px_8px_rgba(0,0,0,0.9)]">
               WordPress + Shopify + AI Automation Developer
             </span>
           </motion.div>
@@ -49,11 +51,11 @@ const Hero = () => {
           {/* Primary Semantic H1 Headline */}
           <motion.h1
             variants={slideInFromLeft(0.5)}
-            className="flex flex-col gap-3 mt-4 text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.15]"
+            className="flex flex-col gap-3 mt-4 text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.15] [text-shadow:0_2px_18px_rgba(0,0,0,0.95),0_1px_3px_rgba(0,0,0,1)]"
           >
             <span>
               Websites and online stores that help{' '}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 via-indigo-400 to-cyan-500">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-violet-200 via-fuchsia-200 to-cyan-200 drop-shadow-[0_2px_10px_rgba(0,0,0,0.95)]">
                 small businesses grow
               </span>{' '}
               online.
@@ -63,7 +65,7 @@ const Hero = () => {
           {/* Subtitle Bio */}
           <motion.p
             variants={slideInFromLeft(0.8)}
-            className="text-base sm:text-lg text-gray-300 my-4 max-w-[580px] leading-relaxed"
+            className="text-base sm:text-lg text-slate-100 my-4 max-w-[580px] leading-relaxed font-medium [text-shadow:0_1px_12px_rgba(0,0,0,0.95)]"
           >
             I build WordPress and WooCommerce websites, Shopify stores and practical AI automation for enquiries, orders and everyday business workflows.
           </motion.p>
@@ -81,13 +83,13 @@ const Hero = () => {
               href={`${siteInfo?.contact?.whatsappLink || 'https://wa.me/923255269507'}?text=${encodeURIComponent(siteInfo?.contact?.defaultMessage || 'Hi Hussain')}`}
               target="_blank"
               rel="noreferrer noopener"
-              className="py-3 px-6 text-sm text-gray-300 hover:text-white border border-white/10 hover:border-purple-500/50 rounded-lg transition-all"
+              className="py-3 px-6 text-sm text-white bg-black/55 backdrop-blur-md hover:text-white border border-white/25 hover:border-purple-300/70 rounded-lg transition-all"
             >
               Start a project
             </a>
           </motion.div>
           <motion.ul variants={slideInFromLeft(1.1)} className="flex flex-wrap gap-2 pt-2 text-xs text-slate-300" aria-label="Core services">
-            {['WordPress & WooCommerce','Shopify stores','WhatsApp & n8n automation','React web apps'].map(s => <li key={s} className="rounded-full border border-white/10 bg-white/[0.04] px-3 py-1.5">{s}</li>)}
+            {['WordPress & WooCommerce','Shopify stores','WhatsApp & n8n automation','React web apps'].map(s => <li key={s} className="rounded-full border border-white/20 bg-black/55 backdrop-blur-md px-3 py-1.5 text-slate-100">{s}</li>)}
           </motion.ul>
         </div>
 

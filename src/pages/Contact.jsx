@@ -32,6 +32,10 @@ const Contact = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    if (!formData.name.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email.trim()) || !formData.service || !formData.description.trim()) {
+      setStatus('error');
+      return;
+    }
     setStatus('loading');
     
     if (formData.website) { setStatus('success'); return; }
@@ -60,7 +64,7 @@ const Contact = () => {
       });
       clearTimeout(timeout);
       const result = await response.json().catch(() => ({}));
-      if (response.ok && result.success !== false) {
+      if (response.ok && (result.success === true || result.success === 'true')) {
         setStatus('success');
         setFormData({
           name: '',

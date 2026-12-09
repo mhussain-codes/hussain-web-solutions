@@ -147,10 +147,29 @@ async function sendResend(booking, start, links) {
   return true;
 }
 
+function formSubmitPayload(booking, start) {
+  return {
+      _subject: `Meeting request: ${booking.service} - ${booking.date} ${booking.time} ${booking.timezone}`,
+      _replyto: booking.email,
+      _template: 'table',
+      _captcha: 'false',
+      Name: booking.name,
+      Email: booking.email,
+      WhatsApp: booking.whatsapp || '-',
+      Service: booking.service,
+      Date: booking.date,
+      Time: `${booking.time} ${booking.timezone}`,
+      Duration: `${booking.duration} minutes`,
+      UTC: start.toISOString(),
+      Message: booking.message || '-',
+  };
+}
+
 async function sendFormSubmit(booking, start) {
-  const response = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(OWNER_EMAIL)}`, {
+  const response = await fetch(`https://formsubmit.co/ajax/${OWNER_EMAIL}`, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+    headers: { 'Content-Type': 'application/json', Accept: 'application/json', Origin: 'https://hussain-web-solutions.vercel.app', Referer: 'https://hussain-web-solutions.vercel.app/book-meeting' },
+    signal: AbortSignal.timeout(15000),
     body: JSON.stringify({
       _subject: `Meeting request: ${booking.service} - ${booking.date} ${booking.time} ${booking.timezone}`,
       _replyto: booking.email,
@@ -169,7 +188,7 @@ async function sendFormSubmit(booking, start) {
   });
   if (!response.ok) throw new Error('FormSubmit notification failed');
   const data = await response.json().catch(() => ({}));
-  if (data.success === false || data.success === 'false') throw new Error('FormSubmit notification failed');
+  if (!(data.success === true || data.success === 'true')) throw new Error('FormSubmit notification failed');
   return true;
 }
 
@@ -211,6 +230,29 @@ export default async function handler(req, res) {
 
   if (process.env.BOOKING_DRY_RUN === 'true') {
     return res.status(200).json({ ok: true, status: 'dry_run', notification: 'dry_run', calendar: null, links, startUtc: start.toISOString(), endUtc: end.toISOString() });
+  }
+
+  if (body.prepare === true) {
+    // FormSubmit/Cloudflare blocks many server signatures (403 error 1010),
+    // so the browser sends the notification with its own signature, exactly
+    // like the working contact form. Server only validates and prepares.
+    let calendar = null;
+    let notification = null;
+    try { calendar = await createGoogleEvent(booking, start, end); } catch { /* browser route below */ }
+    if (!calendar) {
+      try { if (await sendResend(booking, start, links)) notification = 'resend'; } catch { /* browser route below */ }
+    }
+    return res.status(200).json({
+      ok: true,
+      status: calendar ? 'confirmed' : (notification ? 'request_sent' : 'prepared'),
+      notification,
+      calendar,
+      links,
+      notificationEndpoint: `https://formsubmit.co/ajax/${OWNER_EMAIL}`,
+      notificationPayload: formSubmitPayload(booking, start),
+      startUtc: start.toISOString(),
+      endUtc: end.toISOString(),
+    });
   }
 
   let calendar = null;

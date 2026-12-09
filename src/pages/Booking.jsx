@@ -67,19 +67,42 @@ const Booking = () => {
     setStatus('loading');
     setResult(null);
     try {
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 20000);
       const response = await fetch('/api/book-meeting', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...form, duration: Number(form.duration) }),
+        body: JSON.stringify({ ...form, duration: Number(form.duration), prepare: true }),
+        signal: controller.signal,
       });
       const data = await response.json().catch(() => ({}));
-      setResult(data);
-      if (response.ok && data.ok) {
-        setStatus('success');
-      } else {
+      if (!response.ok || !data.ok) {
+        clearTimeout(timeout);
+        setResult(data);
         setErrors(data.errors || {});
         setStatus('error');
+        return;
       }
+      // Notification is sent from the browser (same route as contact form);
+      // FormSubmit blocks server-side signatures, which caused the old error.
+      if (!data.notification && !data.calendar) {
+        const notifyResponse = await fetch(data.notificationEndpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify(data.notificationPayload),
+          signal: controller.signal,
+        });
+        const notifyResult = await notifyResponse.json().catch(() => ({}));
+        if (!notifyResponse.ok || !(notifyResult.success === true || notifyResult.success === 'true')) {
+          clearTimeout(timeout);
+          setResult({ ...data, error: 'Online notification could not be sent. Please use WhatsApp or email below so your request reaches Hussain.' });
+          setStatus('error');
+          return;
+        }
+      }
+      clearTimeout(timeout);
+      setResult(data);
+      setStatus('success');
     } catch {
       setStatus('error');
       setResult({ error: 'Network error. Please use WhatsApp or email below.' });
