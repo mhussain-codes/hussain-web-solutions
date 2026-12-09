@@ -5,7 +5,7 @@ export const services = [
     id: "web-development",
     title: "Custom Web Development",
     category: "Websites & Frontend",
-    description: "Responsive, responsive websites built with clean semantic code, clear page structure, and structured content tailored to business objectives.",
+    description: "Responsive websites built with clean semantic code, clear page structure, and structured content tailored to business objectives.",
     icon: Code,
     deliverables: ["Modern React & Vite architecture", "Mobile-first responsive design", "Custom interactive components", "Semantic HTML & accessible structure"]
   },
@@ -37,7 +37,7 @@ export const services = [
     id: "performance-optimization",
     title: "Performance & Technical SEO",
     category: "Speed & Visibility",
-    description: "Speed audits, image compression, script tree-shaking, and technical schema optimization with basic technical SEO checks.",
+    description: "Speed checks, image compression, script review and structured data setup with basic technical SEO checks.",
     icon: Zap,
     deliverables: ["Core Web Vitals checks", "Performance and accessibility checks", "Structured JSON-LD schema", "Cross-browser regression testing"]
   },
