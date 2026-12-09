@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { CalendarCheck, CheckCircle2, Clock, Mail, MessageCircle, Send } from 'lucide-react';
 import Reveal from '../components/Reveal';
@@ -35,11 +35,20 @@ const Booking = () => {
   const [status, setStatus] = useState('idle');
   const [errors, setErrors] = useState({});
   const [result, setResult] = useState(null);
+  const [submitted, setSubmitted] = useState(null);
+  const [loadingLabel, setLoadingLabel] = useState('Sending Meeting Request...');
+  const loadingTimers = useRef([]);
 
   const change = (event) => {
     setForm((current) => ({ ...current, [event.target.name]: event.target.value }));
     setErrors((current) => ({ ...current, [event.target.name]: undefined }));
   };
+
+  const clearLoadingTimers = () => {
+    loadingTimers.current.forEach(clearTimeout);
+    loadingTimers.current = [];
+  };
+  useEffect(() => clearLoadingTimers, []);
 
   const validate = () => {
     const next = {};
@@ -64,44 +73,58 @@ const Booking = () => {
 
   const submit = async (event) => {
     event.preventDefault();
-    if (!validate()) return;
+    if (status === 'loading' || !validate()) return;
+    const snapshot = { ...form };
+    setSubmitted(snapshot);
     setStatus('loading');
     setResult(null);
+    setLoadingLabel('Sending Meeting Request...');
+    clearLoadingTimers();
+    loadingTimers.current = [
+      setTimeout(() => setLoadingLabel('Sending your request to Hussain...'), 4000),
+      setTimeout(() => setLoadingLabel('Almost done. Please keep this page open...'), 12000),
+    ];
     try {
       const controller = new AbortController();
-      const timeout = setTimeout(() => controller.abort(), 20000);
-      const response = await fetch('/api/book-meeting', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...form, duration: Number(form.duration), prepare: true }),
-        signal: controller.signal,
-      });
+      const timeout = setTimeout(() => controller.abort(), 12000);
+      let response;
+      try {
+        response = await fetch('/api/book-meeting', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ ...snapshot, duration: Number(snapshot.duration), prepare: true }),
+          signal: controller.signal,
+        });
+      } finally {
+        clearTimeout(timeout);
+      }
       const data = await response.json().catch(() => ({}));
       if (!response.ok || !data.ok) {
-        clearTimeout(timeout);
         setResult(data);
         setErrors(data.errors || {});
         setStatus('error');
         return;
       }
-      // Notification is sent from the browser with its own signature.
-      // FormSubmit blocks many server-side signatures, and its AJAX route
-      // needs a longer timeout than the booking validation request.
       if (!data.notification && !data.calendar) {
-        clearTimeout(timeout);
-        const { ok } = await submitFormSubmit(data.notificationPayload || {});
+        // Bounded wait: two 12s attempts max, so Sending can never hang.
+        const { ok } = await submitFormSubmit(data.notificationPayload || {}, { timeoutMs: 12000, attempts: 2 });
         if (!ok) {
-          setResult({ ...data, error: 'Online notification could not be sent. Please use WhatsApp or email below so your request reaches Hussain.' });
+          setResult({ ...data, error: 'Your request could not be sent in time. Please tap Retry, or send it on WhatsApp or email below.' });
           setStatus('error');
           return;
         }
       }
-      clearTimeout(timeout);
       setResult(data);
       setStatus('success');
-    } catch {
+    } catch (error) {
       setStatus('error');
-      setResult({ error: 'Network error. Please use WhatsApp or email below.' });
+      setResult({
+        error: error?.name === 'AbortError'
+          ? 'Sending timed out. Please tap Retry, or send your request on WhatsApp or email below.'
+          : 'Network error. Please tap Retry, or send your request on WhatsApp or email below.',
+      });
+    } finally {
+      clearLoadingTimers();
     }
   };
 
@@ -157,23 +180,31 @@ const Booking = () => {
         <Reveal delay={200} className="lg:col-span-7">
           <div className="cosmic-card p-6 sm:p-10">
             {status === 'success' ? (
-              <div className="text-center py-10 space-y-4" role="status">
-                <CheckCircle2 size={48} className="text-emerald-400 mx-auto" />
-                <h2 className="text-2xl font-bold text-white">
-                  {result?.status === 'confirmed' ? 'Meeting Booked' : 'Meeting Request Sent'}
-                </h2>
-                <p className="text-slate-300 text-sm max-w-lg mx-auto">
-                  {result?.status === 'confirmed'
-                    ? 'Your calendar event has been created. Please check your email for the invite.'
-                    : `Thanks ${form.name}. Hussain has received your request for ${form.date} at ${form.time} (${form.timezone}) and will confirm the final meeting link by email or WhatsApp.`}
+              <div className="text-center py-10 space-y-5" role="status" aria-live="polite">
+                <CheckCircle2 size={52} className="text-emerald-400 mx-auto" />
+                <div>
+                  <h2 className="text-3xl font-extrabold text-white">Meeting Booked</h2>
+                  <p className="text-emerald-300 text-sm font-semibold mt-2">Your meeting request has been sent successfully.</p>
+                </div>
+                <div className="max-w-lg mx-auto text-left rounded-2xl border border-emerald-400/25 bg-emerald-400/[0.06] p-5 space-y-2 text-sm text-slate-200">
+                  <p><span className="text-slate-400">Name:</span> <strong className="text-white">{submitted?.name || form.name}</strong></p>
+                  <p><span className="text-slate-400">Service:</span> <strong className="text-white">{submitted?.service || form.service}</strong></p>
+                  <p><span className="text-slate-400">Date:</span> <strong className="text-white">{submitted?.date || form.date}</strong></p>
+                  <p><span className="text-slate-400">Time:</span> <strong className="text-white">{submitted?.time || form.time} ({submitted?.timezone || form.timezone})</strong></p>
+                  <p><span className="text-slate-400">Duration:</span> <strong className="text-white">{submitted?.duration || form.duration} minutes</strong></p>
+                  <p><span className="text-slate-400">Email:</span> <strong className="text-white break-all">{submitted?.email || form.email}</strong></p>
+                </div>
+                <p className="text-slate-300 text-sm max-w-lg mx-auto leading-relaxed">
+                  Hussain has been notified by email and will confirm the final meeting link to <strong className="text-white">{submitted?.email || form.email}</strong> by email or WhatsApp.
+                  Please add this meeting to your calendar below so you and Hussain both get a reminder before the meeting.
                 </p>
-                <div className="flex flex-wrap justify-center gap-3 pt-2">
+                <div className="flex flex-wrap justify-center gap-3 pt-1">
                   {result?.links?.googleCalendar && <a className="btn-secondary" href={result.links.googleCalendar} target="_blank" rel="noopener noreferrer">Add to Google Calendar</a>}
                   {result?.links?.outlookCalendar && <a className="btn-secondary" href={result.links.outlookCalendar} target="_blank" rel="noopener noreferrer">Add to Outlook</a>}
-                  {result?.links?.ics && <button type="button" className="btn-secondary cursor-pointer" onClick={downloadIcs}>Download Calendar File</button>}
+                  {result?.links?.ics && <button type="button" className="btn-secondary cursor-pointer" onClick={downloadIcs}>Download Calendar Reminder</button>}
                   {result?.calendar?.meetLink && <a className="btn-primary" href={result.calendar.meetLink} target="_blank" rel="noopener noreferrer">Open Google Meet</a>}
                 </div>
-                <button type="button" className="btn-secondary mt-4 cursor-pointer" onClick={() => { setStatus('idle'); setResult(null); }}>Book another meeting</button>
+                <button type="button" className="btn-secondary mt-2 cursor-pointer" onClick={() => { setStatus('idle'); setResult(null); setSubmitted(null); }}>Book another meeting</button>
               </div>
             ) : (
               <form onSubmit={submit} className="space-y-5" noValidate>
@@ -182,6 +213,7 @@ const Booking = () => {
                   <div className="p-4 text-sm rounded-xl bg-rose-500/10 border border-rose-500/30 text-rose-200" role="alert">
                     <p>{result?.error || 'Please check the highlighted fields and try again.'}</p>
                     <div className="flex flex-wrap gap-3 mt-3">
+                      <button type="button" className="underline font-semibold cursor-pointer" onClick={submit}>Retry</button>
                       <a className="underline font-semibold" href={result?.links?.whatsapp || `${siteInfo.contact.whatsappLink}?text=${fallbackText}`} target="_blank" rel="noopener noreferrer">Send on WhatsApp</a>
                       <a className="underline font-semibold" href={result?.links?.mailto || `mailto:${siteInfo.contact.email}?subject=Meeting%20request&body=${fallbackText}`}>Send by Email</a>
                     </div>
@@ -243,8 +275,8 @@ const Booking = () => {
                   <label htmlFor="booking-message" className={labelClass}>Message</label>
                   <textarea id="booking-message" name="message" rows={4} value={form.message} onChange={change} className={inputClass} placeholder="Tell Hussain about your project or what you want to discuss." />
                 </div>
-                <button type="submit" disabled={status === 'loading'} className="w-full btn-primary py-3 text-sm font-semibold justify-center cursor-pointer disabled:opacity-60">
-                  {status === 'loading' ? 'Sending Meeting Request...' : <><span>Book Meeting</span><Send size={16} /></>}
+                <button type="submit" disabled={status === 'loading'} aria-busy={status === 'loading'} className="w-full btn-primary py-3 text-sm font-semibold justify-center cursor-pointer disabled:opacity-60">
+                  {status === 'loading' ? loadingLabel : <><span>Book Meeting</span><Send size={16} /></>}
                 </button>
                 <p className="text-xs text-slate-400 text-center">Prefer a project brief instead? <Link to="/contact" className="text-violet-300 underline">Use the contact form</Link>.</p>
               </form>

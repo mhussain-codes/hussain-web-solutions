@@ -44,6 +44,7 @@ function buildLinks(booking, start, end) {
     `Requested time: ${booking.date} ${booking.time} ${booking.timezone}`,
     booking.message ? `Message: ${booking.message}` : '',
     'Hussain will confirm the final meeting link by email or WhatsApp.',
+    'Reminder: please be ready 5 minutes before the meeting.',
   ].filter(Boolean).join('\n');
   const google = new URL('https://calendar.google.com/calendar/render');
   google.searchParams.set('action', 'TEMPLATE');
@@ -66,7 +67,7 @@ function buildLinks(booking, start, end) {
     `SUMMARY:${icsEscape(title)}`, `DESCRIPTION:${icsEscape(details)}`,
     `ORGANIZER;CN=Hussain Web Solutions:mailto:${OWNER_EMAIL}`,
     `ATTENDEE;CN=${icsEscape(booking.name)};RSVP=TRUE:mailto:${booking.email}`,
-    'STATUS:TENTATIVE', 'END:VEVENT', 'END:VCALENDAR',
+    'STATUS:TENTATIVE', 'BEGIN:VALARM', 'TRIGGER:-PT30M', 'ACTION:DISPLAY', 'DESCRIPTION:Reminder: meeting with Hussain Web Solutions in 30 minutes', 'END:VALARM', 'BEGIN:VALARM', 'TRIGGER:-P1D', 'ACTION:DISPLAY', 'DESCRIPTION:Reminder: meeting with Hussain Web Solutions tomorrow', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR',
   ].join('\r\n');
   const fallbackText = `Hi Hussain, I would like to book a meeting.\nName: ${booking.name}\nEmail: ${booking.email}\nService: ${booking.service}\nDate and time: ${booking.date} ${booking.time} ${booking.timezone}\nDuration: ${booking.duration} minutes\nMessage: ${booking.message || '-'}`;
   return {
@@ -151,6 +152,8 @@ function formSubmitPayload(booking, start) {
   return {
       _subject: `Meeting request: ${booking.service} - ${booking.date} ${booking.time} ${booking.timezone}`,
       _replyto: booking.email,
+      _cc: booking.email,
+      _autoresponse: `Meeting booked: your request for ${booking.date} at ${booking.time} (${booking.timezone}) has been received. Hussain will confirm the final meeting link by email or WhatsApp. Reminder: please add the meeting to your calendar and be ready 5 minutes before.`,
       _template: 'table',
       _captcha: 'false',
       Name: booking.name,
@@ -162,6 +165,7 @@ function formSubmitPayload(booking, start) {
       Duration: `${booking.duration} minutes`,
       UTC: start.toISOString(),
       Message: booking.message || '-',
+      Reminder: 'Hussain: please confirm the meeting link and remind the visitor before the meeting. Visitor: please add the calendar reminder and be ready 5 minutes before.',
   };
 }
 
