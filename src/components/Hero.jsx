@@ -40,9 +40,9 @@ const Hero = () => {
           {/* Welcome Box */}
           <motion.div
             variants={slideInFromTop}
-            className="Welcome-box py-[8px] px-[12px] border border-violet-300/60 bg-black/65 backdrop-blur-md shadow-[0_4px_24px_rgba(0,0,0,0.55)]"
+            className="Welcome-box py-[8px] px-[14px] border border-cyan-200/70 bg-gradient-to-r from-violet-700/90 via-fuchsia-600/85 to-cyan-600/90 backdrop-blur-md shadow-[0_6px_30px_rgba(168,85,247,0.55)]"
           >
-            <Sparkles className="text-[#b49bff] mr-[10px] h-4 w-4 shrink-0" />
+            <Sparkles className="text-amber-200 mr-[10px] h-4 w-4 shrink-0 drop-shadow-[0_1px_4px_rgba(0,0,0,0.8)]" />
             <span className="Welcome-text text-[13px] font-bold tracking-wide text-white [text-shadow:0_1px_8px_rgba(0,0,0,0.9)]">
               WordPress + Shopify + AI Automation Developer
             </span>
@@ -55,7 +55,7 @@ const Hero = () => {
           >
             <span>
               Websites and online stores that help{' '}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-violet-200 via-fuchsia-200 to-cyan-200 drop-shadow-[0_2px_10px_rgba(0,0,0,0.95)]">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-fuchsia-300 to-amber-200 drop-shadow-[0_2px_12px_rgba(0,0,0,0.95)]">
                 small businesses grow
               </span>{' '}
               online.
