@@ -20,13 +20,13 @@ export const projects = [
     image: uniqueMatchImg,
     description: "A dignified matrimonial matchmaking and profile discovery web application built with modern frontend architecture.",
     overview: "Unique Match Maker is a custom matrimonial platform designed for dignified community matchmaking with structured candidate profiles and responsive discovery.",
-    purpose: "To provide a secure, intuitive, and modern web application where users and families can discover verified matrimonial matches with privacy and clarity.",
+    purpose: "To provide a secure, intuitive, and modern web application where users and families can discover matrimonial profiles with privacy and clarity.",
     solution: "Architected a responsive single-page application using React, Vite, and Tailwind CSS. Implemented advanced profile filtering, structured candidate views, and smooth interactive navigation.",
     features: [
-      "Verified candidate profiles & structured bio data",
+      "Structured candidate profiles & structured bio data",
       "Dynamic criteria filtering & matchmaking discovery",
       "Fast, mobile-first responsive architecture",
-      "Accessible design with zero layout shift"
+      "Accessible design with responsive layout"
     ],
     technologies: ["React", "Tailwind CSS", "Vite", "JavaScript", "Responsive Design"]
   },
@@ -34,21 +34,21 @@ export const projects = [
     id: "timecraft-shopify-theme",
     name: "Timecraft Shopify Theme Demo",
     metaTitle: "Timecraft Luxury Watchmaker Theme | Shopify Storefront by Hussain Awan",
-    metaDescription: "In-depth case study of Timecraft: A bespoke luxury watchmaker Shopify storefront engineered by Hussain Awan with custom Liquid sections, slide-out cart drawer, and high conversion speed.",
+    metaDescription: "In-depth case study of Timecraft: A bespoke luxury watchmaker Shopify storefront engineered by Hussain Awan with custom Liquid sections, slide-out cart drawer, and mobile-friendly product pages.",
     alt: "Timecraft Luxury Watchmaker Shopify Storefront Theme Demo by Hussain Awan",
     url: "https://mhussain-codes.github.io/timecraft-shopify-theme/demo-preview/",
     category: "E-Commerce / Shopify Storefront",
     badge: "Shopify Storefront",
     featured: true,
     image: timecraftImg,
-    description: "A luxury timepiece e-commerce showcase featuring custom storefront engineering and conversion-optimized checkout journeys.",
+    description: "A luxury timepiece e-commerce showcase featuring custom storefront engineering and clear checkout journeys.",
     overview: "Timecraft is a bespoke Shopify storefront demonstration crafted for high-end watchmakers and luxury lifestyle retailers.",
     purpose: "To demonstrate practical e-commerce capabilities, high-speed product rendering, and conversion-focused customer experiences.",
     solution: "Engineered modular Shopify Liquid sections, high-resolution product showcases, interactive cart drawers, and responsive typography tailored for luxury brand storytelling.",
     features: [
       "Modular Shopify sections & dynamic theme customization",
       "Mobile-friendly product detail pages (PDP) with variant switching",
-      "Speed-optimized image loading and asset bundling",
+      "Image loading checks and asset bundling",
       "Seamless mobile checkout & shopping experience"
     ],
     technologies: ["Shopify", "Liquid", "JavaScript", "E-Commerce", "Tailwind CSS"]
@@ -57,7 +57,7 @@ export const projects = [
     id: "hussain-trade-signals-bot",
     name: "Hussain Trade Signals Bot",
     metaTitle: "Hussain Trade Signals Bot | Automated Fintech Dashboard & Web App",
-    metaDescription: "Technical case study of Hussain Trade Signals Bot: Real-time technical indicators, algorithmic market analytics, and automated Telegram & WhatsApp signal routing by Hussain Awan.",
+    metaDescription: "Technical case study of Hussain Trade Signals Bot: Technical indicator views, algorithmic market analytics, and alert routing features by Hussain Awan.",
     alt: "Hussain Trade Signals Bot - Automated Trading Analytics Dashboard by Hussain Awan",
     url: "https://hussaintradesignalsbot.netlify.app/",
     category: "Trading Web App / Automation",
@@ -71,7 +71,7 @@ export const projects = [
     features: [
       "Automated market trend alerts & buy/sell indicator signals",
       "Risk-to-reward calculation & stop-loss guidance",
-      "Real-time technical indicators & charting interface",
+      "Technical indicator views & charting interface",
       "Fast, lightweight dashboard with zero unnecessary bloat"
     ],
     technologies: ["React", "Financial APIs", "Automation", "Technical Analysis", "JavaScript"]
@@ -90,7 +90,7 @@ export const projects = [
     description: "A responsive business website built for an AI Automation agency.",
     overview: "CherryFlows is an AI Automation agency helping businesses save time. I developed a responsive business website tailored to their brand requirements.",
     purpose: "To provide a professional online presence and allow visitors to book appointments and learn about AI automation services.",
-    solution: "Built a customized responsive website using WordPress and Elementor. Configured layouts, plugins, and integrated the required functionality to create a seamless user experience.",
+    solution: "Built a customized responsive website using WordPress and Elementor. Configured layouts, plugins, and integrated the required functionality to create a clear user experience.",
     features: [
       "Responsive design for all devices",
       "Custom page layouts",
@@ -124,7 +124,7 @@ export const projects = [
     id: "skillpathhub",
     name: "SkillPathHub",
     metaTitle: "SkillPathHub Online Learning Platform | Web Portal by Hussain Awan",
-    metaDescription: "Modern online education and skills roadmap portal developed by Hussain Awan for SkillPathHub, featuring structured course curriculum and frictionless student onboarding.",
+    metaDescription: "Modern online education and skills roadmap portal developed by Hussain Awan for SkillPathHub, featuring structured course curriculum and student onboarding pages.",
     alt: "SkillPathHub Online Course and Skills Roadmap Education Platform",
     url: "https://sandybrown-gaur-200812.hostingersite.com/",
     category: "Education / Courses",
@@ -146,7 +146,7 @@ export const projects = [
     id: "aqua-life",
     name: "Aqua Life",
     metaTitle: "Aqua Life Water & RO Plant Corporate Website | by Hussain Awan",
-    metaDescription: "B2B corporate website engineered by Hussain Awan for Aqua Life industrial water purification and RO plant, featuring equipment galleries and direct inquiry routing.",
+    metaDescription: "B2B corporate website engineered by Hussain Awan for Aqua Life industrial water purification and RO plant, featuring equipment galleries and contact routes.",
     alt: "Aqua Life Water and RO Purification Plant Corporate Website",
     url: "https://paleturquoise-coyote-717141.hostingersite.com/",
     category: "Business / Water & RO Plant",

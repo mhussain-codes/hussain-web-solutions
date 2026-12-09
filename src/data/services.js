@@ -4,8 +4,8 @@ export const services = [
   {
     id: "web-development",
     title: "Custom Web Development",
-    category: "Full-Stack & Frontend",
-    description: "Responsive, high-performance websites engineered with clean semantic code, fast load times, and structured content tailored to business objectives.",
+    category: "Websites & Frontend",
+    description: "Responsive, responsive websites built with clean semantic code, clear page structure, and structured content tailored to business objectives.",
     icon: Code,
     deliverables: ["Modern React & Vite architecture", "Mobile-first responsive design", "Custom interactive components", "Semantic HTML & accessible structure"]
   },
@@ -13,17 +13,17 @@ export const services = [
     id: "shopify-ecommerce",
     title: "Shopify & E-Commerce",
     category: "Storefront Engineering",
-    description: "Mobile-friendly Shopify and WooCommerce storefronts featuring bespoke product showcases, optimized cart experiences, and seamless checkout journeys.",
+    description: "Mobile-friendly Shopify and WooCommerce storefronts featuring clear product pages, cart setup and checkout configuration.",
     icon: ShoppingBag,
-    deliverables: ["Custom Shopify Liquid sections", "Conversion-focused PDP layouts", "Cart drawer & checkout optimization", "WooCommerce custom setups"]
+    deliverables: ["Custom Shopify Liquid sections", "Clear product page layouts", "Cart and checkout setup", "WooCommerce custom setups"]
   },
   {
     id: "wordpress-elementor",
     title: "WordPress & CMS Solutions",
     category: "Content Management",
-    description: "Tailored WordPress and Elementor development giving you complete content control with clean layouts, reliable plugin architecture, and zero bloat.",
+    description: "Tailored WordPress and Elementor development giving you content control with clean layouts, reliable plugin architecture, and careful plugin choices.",
     icon: Globe,
-    deliverables: ["Custom Elementor templates", "Lightweight plugin configuration", "Client-editable dynamic content", "Security & backup hardening"]
+    deliverables: ["Custom Elementor templates", "Lightweight plugin configuration", "Client-editable dynamic content", "Basic security and backup setup"]
   },
   {
     id: "automation-bots",
@@ -45,8 +45,8 @@ export const services = [
     id: "digital-products",
     title: "Custom Web Applications",
     category: "Product Engineering",
-    description: "Custom web tools, matrimonial matchmaking platforms, interactive calculators, and analytical signal dashboards engineered for reliability.",
+    description: "Custom web tools, profile platforms, calculators and dashboards built for clear everyday use.",
     icon: Cpu,
-    deliverables: ["Component-driven UI systems", "Real-time state & API integration", "Intuitive user workflows", "High uptime cloud deployment"]
+    deliverables: ["Component-driven UI systems", "Real-time state & API integration", "Intuitive user workflows", "Cloud deployment setup"]
   }
 ];

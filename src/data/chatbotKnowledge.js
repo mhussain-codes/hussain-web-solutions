@@ -1,160 +1,51 @@
-// Verified Knowledge Base for Hussain's Portfolio Assistant
-
+// Accurate portfolio assistant knowledge for Hussain Web Solutions.
 export const VERIFIED_CONTACTS = {
-  name: "M. Hussain",
-  phone: "+92 3255269507",
-  whatsappUrl: "https://wa.me/923255269507",
+  name: "Hussain Awan",
+  phone: "+92 325 5269 507",
+  whatsappUrl: "https://wa.me/923255269507?text=" + encodeURIComponent("Hi Hussain, I found Hussain Web Solutions and would like to discuss a website, store or automation project."),
   callUrl: "tel:+923255269507",
+  email: "hussainxwebsolutions@gmail.com",
   githubUrl: "https://github.com/mhussain-codes",
   linkedinUrl: "https://www.linkedin.com/in/hussain-awan-b64314282/",
   instagramUrl: "https://www.instagram.com/hussainxwebsolutions/",
-  twitterUrl: "https://x.com/hussainawann",
-  facebookUrl: "https://www.facebook.com/hussainwebsolutions"
+  facebookUrl: "https://www.facebook.com/hussainwebsolutions",
+  fiverrUrl: "https://www.fiverr.com/hussain5447"
 };
-
 export const VERIFIED_PROJECTS = [
-  {
-    name: "Unique Match Maker",
-    url: "https://unique-match-maker.vercel.app/",
-    type: "Custom Web Application",
-    desc: "A dignified community matchmaking and candidate profile discovery web application built with React 19, Vite, and Tailwind CSS. Features dynamic multi-criteria filtering and private bio-data management."
-  },
-  {
-    name: "Timecraft Shopify Theme Demo",
-    url: "https://mhussain-codes.github.io/timecraft-shopify-theme/demo-preview/",
-    type: "Shopify Storefront",
-    desc: "A luxury watchmaker e-commerce demonstration crafted with custom Shopify Liquid sections, high-resolution product showcases, and conversion-optimized slide-out cart drawers."
-  },
-  {
-    name: "Hussain Trade Signals Bot",
-    url: "https://hussaintradesignalsbot.netlify.app/",
-    type: "Fintech & Automation",
-    desc: "An automated financial analytics and trading signals web dashboard delivering real-time technical indicator calculations and automated Telegram/WhatsApp signal dispatch."
-  },
-  {
-    name: "Cherry Flows",
-    url: "https://cherryflows.com/",
-    type: "AI Agency Website",
-    desc: "A responsive corporate website built for an AI Automation agency featuring appointment booking engines and automated lead capture pipelines."
-  },
-  {
-    name: "At Brand",
-    url: "https://atbrand.store/",
-    type: "E-Commerce",
-    desc: "A mobile-friendly men's fashion e-commerce storefront with streamlined checkout and product variant selectors."
-  },
-  {
-    name: "Skillpathhub",
-    url: "https://sandybrown-gaur-200812.hostingersite.com/",
-    type: "Education Platform",
-    desc: "An interactive online skills and course roadmap portal for digital learners."
-  },
-  {
-    name: "Aqua Life",
-    url: "https://paleturquoise-coyote-717141.hostingersite.com/",
-    type: "Corporate Platform",
-    desc: "A commercial industrial water filtration corporate platform engineered for B2B product showcasing and equipment inquiry routing."
-  }
+  { name:"Unique Match Maker", url:"https://unique-match-maker.vercel.app/", route:"/work/unique-match-maker", type:"React web application", desc:"Community matrimonial profile discovery application built with React, Vite and Tailwind CSS, with structured profiles and filtering." },
+  { name:"Timecraft Shopify Theme Demo", url:"https://mhussain-codes.github.io/timecraft-shopify-theme/demo-preview/", route:"/work/timecraft-shopify-theme", type:"Shopify demo", desc:"Luxury watch Shopify storefront demo with Liquid sections, product pages and cart drawer. This is a demonstration, not a live client store." },
+  { name:"Hussain Trade Signals Bot", url:"https://hussaintradesignalsbot.netlify.app/", route:"/work/hussain-trade-signals-bot", type:"Automation dashboard", desc:"Market indicator dashboard and alert workflow project. It is not personal financial advice and does not guarantee trading results." },
+  { name:"CherryFlows", url:"https://cherryflows.com/", route:"/work/cherryflows", type:"WordPress website", desc:"Responsive WordPress and Elementor website for an AI automation agency, with service pages and appointment booking integration." },
+  { name:"AT Brand", url:"https://atbrand.store/", route:"/work/at-brand", type:"WooCommerce store", desc:"Men's clothing e-commerce website built with WordPress, Elementor and WooCommerce." },
+  { name:"SkillPathHub", url:"https://sandybrown-gaur-200812.hostingersite.com/", route:"/work/skillpathhub", type:"Education website", desc:"Online learning and course roadmap website built with WordPress and Elementor. The linked address is a staging-style URL." },
+  { name:"Aqua Life", url:"https://paleturquoise-coyote-717141.hostingersite.com/", route:"/work/aqua-life", type:"Business website", desc:"WordPress business website presenting water and RO plant services with contact routes. The linked address is a staging-style URL." }
 ];
-
 export const VERIFIED_SERVICES = [
-  {
-    title: "Shopify & E-Commerce Development",
-    desc: "Custom Liquid theme design, conversion-rate optimization, variant pickers, speed optimization, and mobile-friendly product pages."
-  },
-  {
-    title: "React & Modern Web Applications",
-    desc: "Fast, single-page web applications built using React 19, Vite, Next.js, and Tailwind CSS."
-  },
-  {
-    title: "WordPress & WooCommerce",
-    desc: "Bespoke corporate websites, appointment booking platforms, and customized WooCommerce storefronts."
-  },
-  {
-    title: "Workflow & AI Automation",
-    desc: "WhatsApp inquiry routing, customer support chatbots, and API integrations to automate repetitive tasks."
-  }
+  { title:"WordPress and WooCommerce", desc:"Business websites, booking pages and WooCommerce stores with Elementor and clear product pages." },
+  { title:"Shopify stores", desc:"Shopify store setup, theme customisation, Liquid sections and mobile-friendly product pages." },
+  { title:"AI and workflow automation", desc:"Practical WhatsApp enquiry workflows, n8n automation, API integrations and website chatbots where suitable." },
+  { title:"React web applications", desc:"Responsive React and Vite landing pages, dashboards and custom web tools." },
+  { title:"Performance and technical SEO", desc:"Mobile layout, speed basics, headings, metadata, internal links and structured data checks." }
 ];
-
-// Fast deterministic instant matcher for ultra-low latency response (0-50ms)
-export function getFastInstantAnswer(query) {
-  if (!query || typeof query !== 'string') return null;
-  const q = query.toLowerCase().trim();
-
-  // Contact / Phone / WhatsApp / Call / Number queries (English & Roman Urdu)
-  if (
-    q.includes('contact') || 
-    q.includes('whatsapp') || 
-    q.includes('phone') || 
-    q.includes('number') || 
-    q.includes('call') || 
-    q.includes('rabta') || 
-    q.includes('no') ||
-    q.includes('kese contact') ||
-    q.includes('kaise baat')
-  ) {
-    return {
-      text: `You can reach M. Hussain directly via:\n\n• **WhatsApp:** [Chat on WhatsApp (${VERIFIED_CONTACTS.phone})](${VERIFIED_CONTACTS.whatsappUrl})\n• **Direct Call:** [${VERIFIED_CONTACTS.phone}](${VERIFIED_CONTACTS.callUrl})\n• **LinkedIn:** [Hussain Awan on LinkedIn](${VERIFIED_CONTACTS.linkedinUrl})\n• **Instagram:** [Instagram Profile](${VERIFIED_CONTACTS.instagramUrl})\n• **Twitter (X):** [Twitter / X](${VERIFIED_CONTACTS.twitterUrl})\n• **Facebook:** [Facebook Page](${VERIFIED_CONTACTS.facebookUrl})\n• **GitHub:** [mhussain-codes](${VERIFIED_CONTACTS.githubUrl})\n\nFeel free to send a message on WhatsApp anytime!`,
-      action: 'contact'
-    };
-  }
-
-  // Shopify queries
-  if (q.includes('shopify') || q.includes('store') || q.includes('ecommerce') || q.includes('e-commerce') || q.includes('dukaan')) {
-    return {
-      text: `M. Hussain specializes in mobile-friendly **Shopify & WooCommerce storefronts**, including custom Liquid development, speed optimization, and mobile-friendly checkouts.\n\n✨ **Featured E-Commerce Work:**\n• [Timecraft Luxury Watch Theme Demo](https://mhussain-codes.github.io/timecraft-shopify-theme/demo-preview/)\n• [At Brand Men's Fashion Store](https://atbrand.store/)\n\nWould you like to discuss your store requirements on WhatsApp?`,
-      link: { text: "View Timecraft Demo", url: "https://mhussain-codes.github.io/timecraft-shopify-theme/demo-preview/" },
-      whatsapp: true
-    };
-  }
-
-  // Services queries (English & Roman Urdu)
-  if (q.includes('service') || q.includes('kya karte') || q.includes('kya kaam') || q.includes('offer') || q.includes('skills')) {
-    return {
-      text: `M. Hussain provides 4 specialized engineering services:\n\n1. **Shopify & E-Commerce:** Bespoke Liquid themes, speed optimization, and checkout flows.\n2. **Custom Web Applications:** Fast React 19, Vite, and Next.js applications.\n3. **WordPress & WooCommerce:** Corporate platforms and appointment booking portals.\n4. **Workflow & AI Automation:** WhatsApp lead routing and custom automations.\n\nWhich service best matches your project goal?`,
-      action: 'services'
-    };
-  }
-
-  // Projects / Portfolio queries (English & Roman Urdu)
-  if (q.includes('project') || q.includes('portfolio') || q.includes('work') || q.includes('kaam dikhao') || q.includes('dikha')) {
-    return {
-      text: `Here are selected Hussain projects:\n\n1. [Timecraft Shopify Theme Demo](https://mhussain-codes.github.io/timecraft-shopify-theme/demo-preview/) — Luxury watchmaker storefront\n2. [Unique Match Maker](https://unique-match-maker.vercel.app/) — Matrimonial web platform\n3. [Hussain Trade Signals Bot](https://hussaintradesignalsbot.netlify.app/) — Trading indicator dashboard\n4. [Cherry Flows](https://cherryflows.com/) — AI agency website\n5. [At Brand](https://atbrand.store/) — Men's apparel e-commerce\n6. [Skillpathhub](https://sandybrown-gaur-200812.hostingersite.com/) — Course roadmap portal\n7. [Aqua Life](https://paleturquoise-coyote-717141.hostingersite.com/) — Industrial water systems\n\nClick any project link above to explore!`,
-      action: 'projects'
-    };
-  }
-
-  // Specific project queries: Match Maker
-  if (q.includes('match') || q.includes('matrimonial') || q.includes('rishta')) {
-    return {
-      text: `**Unique Match Maker** is a custom community matrimonial application built with React 19, Vite, and Tailwind CSS. It features candidate profiles, multi-criteria filtering, and secure bio-data handling.\n\n🔗 [Open Unique Match Maker](https://unique-match-maker.vercel.app/)`,
-      link: { text: "Open Unique Match Maker", url: "https://unique-match-maker.vercel.app/" }
-    };
-  }
-
-  // Specific project queries: Trade Signals / Bot
-  if (q.includes('trade') || q.includes('signal') || q.includes('crypto') || q.includes('bot')) {
-    return {
-      text: `**Hussain Trade Signals Bot** is an automated fintech web application connecting financial feeds, technical analysis calculations, and automated alerts to Telegram and WhatsApp.\n\n🔗 [Open Trade Signals Dashboard](https://hussaintradesignalsbot.netlify.app/)`,
-      link: { text: "Open Trade Signals Dashboard", url: "https://hussaintradesignalsbot.netlify.app/" }
-    };
-  }
-
-  // Pricing / Cost / Budget (English & Roman Urdu)
-  if (q.includes('price') || q.includes('cost') || q.includes('kitne') || q.includes('rate') || q.includes('budget') || q.includes('fee')) {
-    return {
-      text: `Website and e-commerce pricing depends on your specific scope (number of pages, custom features, integrations, and launch timeline).\n\nM. Hussain provides transparent milestone-based quotes. The quickest way to get an exact estimate is to share your requirements directly on [WhatsApp (+92 3255269507)](${VERIFIED_CONTACTS.whatsappUrl}).`,
-      whatsapp: true
-    };
-  }
-
-  // Greetings in English & Roman Urdu
-  if (q === 'hi' || q === 'hello' || q === 'hey' || q.includes('salam') || q.includes('assalam')) {
-    return {
-      text: `Hello! Assalam-o-Alaikum! 😊\n\nI am Hussain's Portfolio Assistant. How can I assist you today?\n\n• Ask about **Services**\n• Explore **Shopify or Web Projects**\n• Get **Contact Details** to discuss a new build`,
-      action: 'greeting'
-    };
-  }
-
+const has=(q,...terms)=>terms.some(t=>new RegExp(`(^|[^a-z0-9])${t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}([^a-z0-9]|$)`).test(q));
+const contactText=`You can contact Hussain here:\n\n• **WhatsApp:** [Chat on WhatsApp](${VERIFIED_CONTACTS.whatsappUrl})\n• **Email:** [${VERIFIED_CONTACTS.email}](mailto:${VERIFIED_CONTACTS.email})\n• **Contact form:** [Start a project](/contact)\n• **LinkedIn:** [Hussain Awan](${VERIFIED_CONTACTS.linkedinUrl})\n• **Fiverr:** [hussain5447](${VERIFIED_CONTACTS.fiverrUrl})`;
+export function getFastInstantAnswer(query){
+  if(!query||typeof query!=='string') return null;
+  const q=query.toLowerCase().trim();
+  const project=VERIFIED_PROJECTS.find(p=>q.includes(p.name.toLowerCase())||q.includes(p.name.toLowerCase().replace(' shopify theme demo',''))||(p.name==='AT Brand'&&has(q,'at brand'))||(p.name==='Unique Match Maker'&&has(q,'match maker','matrimonial','rishta'))||(p.name==='Hussain Trade Signals Bot'&&has(q,'trade signals','trading bot')));
+  if(project) return {text:`**${project.name}** — ${project.desc}\n\n[View live project](${project.url}) · [Read case study](${project.route})`,whatsapp:true};
+  if(has(q,'price','pricing','cost','budget','kitne','kitna','rate','charges','fee','quote')) return {text:`Pricing depends on the website or store type, pages or products, features, integrations and whether content is ready.\n\nFor a scoped quote, share: **1)** your goal, **2)** pages or products, **3)** key features, **4)** current website if any, and **5)** ideal timeline. Hosting, premium themes, apps and API fees are separate unless agreed in writing.\n\n[Request a quote](/contact) or [ask on WhatsApp](${VERIFIED_CONTACTS.whatsappUrl}).`,whatsapp:true};
+  if(has(q,'process','timeline','how long','kitne din','steps','how do you work','working process')) return {text:`Hussain follows a simple process:\n\n1. **Discovery and scope** — goal, audience and requirements.\n2. **Structure and design** — pages, layout and mobile view.\n3. **Development** — WordPress, Shopify, React or automation build.\n4. **Testing and launch** — mobile, browser, content and basic SEO checks.\n\nSimple websites often take about 1 to 2 weeks and larger stores or apps about 2 to 4 weeks, depending on scope, content readiness and feedback speed. This is guidance, not a guarantee.`,whatsapp:true};
+  if(has(q,'whatsapp chatbot','whatsapp automation','chatbot','ai automation','n8n','automation','workflow')) return {text:`Hussain builds practical automation for enquiries and follow up, including WhatsApp enquiry workflows, n8n workflows, API integrations and website chatbots where suitable.\n\nTell me what repetitive task you want to reduce, and Hussain can confirm the right setup and any third-party API or messaging fees.\n\n[Discuss automation](/contact)`,whatsapp:true};
+  if(has(q,'shopify')) return {text:`Hussain provides Shopify store setup, theme customisation, Liquid sections and mobile-friendly product pages.\n\nExample: [Timecraft Shopify Theme Demo](https://mhussain-codes.github.io/timecraft-shopify-theme/demo-preview/) — clearly a demo. For a WooCommerce example, see [AT Brand](https://atbrand.store/).`,whatsapp:true};
+  if(has(q,'wordpress','woocommerce','elementor')) return {text:`Hussain builds WordPress business websites and WooCommerce stores with Elementor, clear service or product pages and contact or booking routes.\n\nExamples: [AT Brand](https://atbrand.store/), [CherryFlows](https://cherryflows.com/) and [Aqua Life](https://paleturquoise-coyote-717141.hostingersite.com/).`,whatsapp:true};
+  if(has(q,'seo','speed','performance','google ranking','rank')) return {text:`Hussain can help with basic technical SEO and performance checks: clear headings, titles, descriptions, internal links, structured data, image sizing and mobile layout.\n\nNo honest developer can guarantee a Google ranking, because rankings also depend on competition, content, links and search intent.`,whatsapp:true};
+  if(has(q,'service','services','offer','skills','kya kaam','kya karte','which service','need a website','website chahiye')) return {text:`Hussain Web Solutions offers:\n\n1. **WordPress and WooCommerce** websites and stores.\n2. **Shopify** store setup and theme customisation.\n3. **AI automation** for WhatsApp enquiries, n8n workflows and APIs.\n4. **React** landing pages and web applications.\n5. **Performance and technical SEO** basics.\n\nWhat are you trying to build: a business website, online store, web app or automation?`,action:'services'};
+  if(has(q,'project','projects','portfolio','show work','kaam dikhao','examples')) return {text:`Selected projects:\n\n${VERIFIED_PROJECTS.map((p,i)=>`${i+1}. [${p.name}](${p.url}) — ${p.type}`).join('\n')}\n\nYou can also [view all case studies](/work).`,action:'projects'};
+  if(has(q,'about','who is','education','student','background','experience')) return {text:`Hussain Awan is a **WordPress + Shopify + AI Automation Developer** and BS Computer Science student at University of Haripur. He is building towards Agentic AI through Hussain Web Solutions, while delivering practical websites, stores and automation workflows.\n\n[Read more about Hussain](/about)`,whatsapp:true};
+  if(has(q,'location','where','remote','country','pakistan')) return {text:`Hussain is based in Pakistan and works remotely with clients in Pakistan and worldwide. Clear written updates and scheduled calls can be arranged across time zones.`,whatsapp:true};
+  if(has(q,'support','maintenance','revision','revisions','after launch')) return {text:`Support, maintenance and revisions should be agreed in the written project scope. Small content changes, updates and checks can be arranged after launch. Hussain will confirm what is included before work starts.`,whatsapp:true};
+  if(has(q,'contact','whatsapp','phone','number','call','email','rabta','fiverr','linkedin')) return {text:contactText,action:'contact'};
+  if(has(q,'hi','hello','hey','salam','assalam','assalamualaikum')) return {text:`Hello, Assalamualaikum. I am Hussain's portfolio assistant.\n\nAsk me about **services**, **projects**, **pricing guidance**, **process**, or how to **start a project**.`,action:'greeting'};
   return null;
 }

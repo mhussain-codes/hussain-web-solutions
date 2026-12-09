@@ -4,10 +4,7 @@ import { projects as defaultProjects } from '../data/projects';
 import { services as defaultServices } from '../data/services';
 import { faq as defaultFaq } from '../data/faq';
 
-const STORAGE_KEY = 'hws_site_content_v1';
-const AUTH_KEY = 'hws_admin_auth_v1';
-const PASS_KEY = 'hws_admin_pass_v1';
-const DEFAULT_PASSWORD = 'hussain@admin2026';
+const STORAGE_KEY = 'hws_site_content_v2';
 
 const defaultHeroData = {
   statusBadge: "WordPress + Shopify + AI Automation Developer",
@@ -29,7 +26,7 @@ const defaultProcessSteps = [
   {
     step: '02',
     title: 'Architecture & UI',
-    desc: 'Creating high-performance wireframes, layout structures, and mobile-first component patterns.',
+    desc: 'Creating clear wireframes, layout structures, and mobile-first component patterns.',
     badge: 'Stage 2'
   },
   {
@@ -41,7 +38,7 @@ const defaultProcessSteps = [
   {
     step: '04',
     title: 'Testing & Launch',
-    desc: 'Comprehensive speed testing, cross-browser audits, SEO schema verification, and seamless go-live.',
+    desc: 'Mobile, browser, content and basic SEO checks before go-live.',
     badge: 'Stage 4'
   }
 ];
@@ -69,8 +66,8 @@ const defaultAboutData = {
   ],
   principles: [
     { title: "Business-First", desc: "Every line of code and design element serves your underlying conversion or operational goal." },
-    { title: "Performance & SEO", desc: "Rigorous testing for Core Web Vitals, mobile-friendly loading, and structured JSON-LD schema." },
-    { title: "Clean Architecture", desc: "Maintainable, modern code with zero unnecessary dependencies, bloat, or brittle setups." },
+    { title: "Performance & SEO", desc: "Checks for mobile layout and performance basics, mobile-friendly loading, and structured JSON-LD schema." },
+    { title: "Clean Architecture", desc: "Maintainable, modern code with careful dependencies and maintainable setup." },
     { title: "Clear Communication", desc: "Transparent milestone updates across global time zones (UAE, UK, Australia, Worldwide)." }
   ]
 };
@@ -121,11 +118,6 @@ export const ContentProvider = ({ children }) => {
     };
   });
 
-  // Admin Authentication State
-  const [isAdminAuthenticated, setIsAdminAuthenticated] = useState(() => {
-    return sessionStorage.getItem(AUTH_KEY) === 'true';
-  });
-
   // Save content to localStorage whenever it changes
   useEffect(() => {
     try {
@@ -134,34 +126,6 @@ export const ContentProvider = ({ children }) => {
       console.error("Failed to save content to storage", e);
     }
   }, [content]);
-
-  // Auth methods
-  const login = (password) => {
-    const currentPassword = localStorage.getItem(PASS_KEY) || DEFAULT_PASSWORD;
-    if (password === currentPassword) {
-      sessionStorage.setItem(AUTH_KEY, 'true');
-      setIsAdminAuthenticated(true);
-      return { success: true };
-    }
-    return { success: false, error: 'Incorrect administrator password.' };
-  };
-
-  const logout = () => {
-    sessionStorage.removeItem(AUTH_KEY);
-    setIsAdminAuthenticated(false);
-  };
-
-  const changeAdminPassword = (oldPass, newPass) => {
-    const currentPassword = localStorage.getItem(PASS_KEY) || DEFAULT_PASSWORD;
-    if (oldPass !== currentPassword) {
-      return { success: false, error: 'Current password is incorrect.' };
-    }
-    if (!newPass || newPass.length < 6) {
-      return { success: false, error: 'New password must be at least 6 characters long.' };
-    }
-    localStorage.setItem(PASS_KEY, newPass);
-    return { success: true };
-  };
 
   // Section updater methods
   const updateSiteInfo = (newSiteInfo) => {
@@ -234,10 +198,6 @@ export const ContentProvider = ({ children }) => {
     <ContentContext.Provider
       value={{
         ...content,
-        isAdminAuthenticated,
-        login,
-        logout,
-        changeAdminPassword,
         updateSiteInfo,
         updateHeroData,
         updateProjects,

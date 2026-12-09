@@ -5,11 +5,11 @@ export const faq = [
   },
   {
     question: "How do you handle remote collaboration across different time zones?",
-    answer: "I work with clients across the UAE, Saudi Arabia, the UK, Australia, and worldwide. I maintain clear asynchronous communication via WhatsApp, email, and scheduled video calls, providing transparent milestone updates, staging previews, and rapid response times."
+    answer: "I work with clients across the UAE, Saudi Arabia, the UK, Australia, and worldwide. I maintain clear asynchronous communication via WhatsApp, email, and scheduled video calls, providing transparent milestone updates, staging previews, and regular updates."
   },
   {
     question: "Do you build custom Shopify themes or use pre-made templates?",
-    answer: "I build both bespoke custom Shopify sections from scratch (Liquid, CSS, JavaScript) and customize premium themes to align strictly with your brand identity and conversion goals, ensuring zero unnecessary app bloat."
+    answer: "I build both bespoke custom Shopify sections from scratch (Liquid, CSS, JavaScript) and customize premium themes to align strictly with your brand identity and conversion goals, ensuring careful app choices."
   },
   {
     question: "Can you develop custom web applications beyond standard CMS websites?",
@@ -25,6 +25,22 @@ export const faq = [
   },
   {
     question: "How can I start a project or get a quote?",
-    answer: "You can start immediately by reaching out via WhatsApp at +92 325 5269 507, emailing hussainxwebsolutions@gmail.com, or submitting the Start a Project form on this site. I typically respond within a few hours to schedule an initial discovery conversation."
+    answer: "You can start immediately by reaching out via WhatsApp at +92 325 5269 507, emailing hussainxwebsolutions@gmail.com, or submitting the Start a Project form on this site. I reply as soon as practical to schedule an initial discovery conversation."
+  }  ,
+  {
+    question: "How does pricing work?",
+    answer: "Pricing depends on the type of website or store, number of pages or products, features, integrations and whether content is ready. Share those details and Hussain will provide a scoped quote before work starts. Hosting, premium themes, apps and API fees are separate unless agreed in writing."
+  },
+  {
+    question: "What do you need from me to start?",
+    answer: "Your business goal, example websites you like, logo and content if available, product or service details, and any accounts needed for the agreed platform. If content is not ready, say so early so the timeline is realistic."
+  },
+  {
+    question: "Can you redesign or improve an existing website?",
+    answer: "Yes. Share the current website link and what is not working. Hussain can review structure, mobile layout, speed basics and content clarity, then suggest fixes or a redesign scope."
+  },
+  {
+    question: "Do you provide support after launch?",
+    answer: "Support and maintenance can be agreed for updates, small content changes and checks. The exact scope should be confirmed in writing so expectations are clear."
   }
 ];
