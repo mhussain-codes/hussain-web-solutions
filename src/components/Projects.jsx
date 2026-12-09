@@ -38,12 +38,12 @@ const Projects = () => {
   // Predefined high-fidelity outlines matching the style in the user's sample image
   const projectOutlines = {
     'at-brand': "A mobile-first e-commerce storefront for AT Brand men's clothing in Pakistan. Built with WordPress, Elementor and WooCommerce with product categories and mobile-friendly shopping pages.",
-    'unique-match-maker': "A modern community matrimonial and candidate profile discovery web application built with clean frontend architecture. Engineered using React 19, Vite, and Tailwind CSS, it features dynamic multi-criteria matchmaking filters, structured bio-data cards, and accessible zero-layout-shift UI. The application provides families and candidates with an intuitive, private, and secure platform for profile discovery.",
-    'hussain-trade-signals-bot': "An automated financial analytics and trading signal platform integrating live crypto and market data feeds. Engineered with real-time technical indicator calculation algorithms, automated alert routing to Telegram and WhatsApp, and interactive risk-to-reward ratio calculators. The dashboard delivers instant, data-driven market intelligence to traders in a clear dashboard.",
-    'timecraft-shopify-theme': "A bespoke Shopify storefront demonstration crafted for luxury watchmakers and heritage lifestyle retailers. Built with custom Shopify Liquid sections, high-resolution product showcase zooms, dynamic slide-out cart drawers, and conversion-focused customer journeys. Tailored to demonstrate practical speed optimization, variant switching, and luxury brand storytelling.",
-    'cherryflows': "A responsive business website built for CherryFlows, an AI Automation agency helping organizations streamline workflows. Built with customized WordPress and Elementor architectures, it integrates appointment booking engines, interactive service tiers, and automated lead capture pipelines for service enquiries.",
-    'skillpathhub': "An interactive course and skills roadmap web portal designed for digital learners and educators. Built with responsive layout structures, organized curriculum roadmaps, and frictionless navigation to help students track skill progression and career milestones with clarity.",
-    'aqua-life': "A sustainable industrial water filtration corporate platform engineered for B2B inquiry generation and technical equipment showcasing. Features structured engineering specifications, responsive product galleries, and streamlined inquiry routing for international commercial clients."
+    'unique-match-maker': "A modern community matrimonial and candidate profile discovery web application built with clean frontend architecture. Engineered using React 19, Vite, and Tailwind CSS, it features dynamic multi-criteria matchmaking filters, structured bio-data cards, and responsive profile UI. The application provides families and candidates with an intuitive, private, and clear platform for profile discovery.",
+    'hussain-trade-signals-bot': "An automated financial analytics and trading signal platform integrating live crypto and market data feeds. Engineered with real-time technical indicator calculation algorithms, automated alert routing to Telegram and WhatsApp, and interactive risk-to-reward ratio calculators. The dashboard delivers market information in a clear dashboard to traders in a clear dashboard.",
+    'timecraft-shopify-theme': "A bespoke Shopify storefront demonstration crafted for luxury watchmakers and heritage lifestyle retailers. Built with custom Shopify Liquid sections, high-resolution product showcase zooms, dynamic slide-out cart drawers, and clear product and cart journeys. Tailored to demonstrate practical speed optimization, variant switching, and luxury brand storytelling.",
+    'cherryflows': "A responsive business website built for CherryFlows, an AI Automation agency helping organizations streamline workflows. Built with customized WordPress and Elementor architectures, it integrates appointment booking engines, interactive service tiers, and service enquiry pages for service enquiries.",
+    'skillpathhub': "An interactive course and skills roadmap web portal designed for digital learners and educators. Built with responsive layout structures, organized curriculum roadmaps, and clear navigation to help students track skill progression and career milestones with clarity.",
+    'aqua-life': "A sustainable industrial water filtration corporate platform engineered for business service presentation and technical equipment showcasing. Features structured engineering specifications, responsive product galleries, and streamlined inquiry routing for business customers."
   };
 
   // All 7 projects with resolved images and comprehensive outlines
@@ -91,12 +91,12 @@ const Projects = () => {
     {
       id: 'at-brand',
       name: 'AT Brand – Modern E-Commerce Storefront',
-      badge: 'Shopify Storefront',
+      badge: 'WooCommerce Store',
       category: 'E-Commerce',
       description: projectOutlines['at-brand'],
       image: '/images/at-brand.png',
       url: 'https://atbrand.store',
-      technologies: ['Shopify', 'Liquid', 'Tailwind CSS', 'JavaScript', 'E-Commerce']
+      technologies: ['WordPress', 'Elementor', 'WooCommerce', 'E-Commerce']
     },
     {
       id: 'skillpathhub',
@@ -209,8 +209,7 @@ const Projects = () => {
                   />
                   {/* Floating Hover Indicator Badge */}
                   <div className="absolute top-3.5 right-3.5 z-10 px-3 py-1.5 rounded-full bg-black/75 backdrop-blur-md border border-purple-500/30 text-[11px] text-purple-200 font-medium pointer-events-none transition-opacity duration-300 group-hover:opacity-30 flex items-center gap-1.5 shadow-lg">
-                    <span className="animate-pulse">🖱️</span>
-                    <span>Hover to preview full page</span>
+                    <span>Hover to preview</span>
                   </div>
                   {/* Bottom Vignette Gradient */}
                   <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#08091a]/80 to-transparent pointer-events-none" />
@@ -264,7 +263,7 @@ const Projects = () => {
                     aria-label={`Visit ${project.name}`}
                   >
                     <Globe size={16} className="text-purple-400 group-hover/link:rotate-45 transition-transform" />
-                    <span>Live Website Demo</span>
+                    <span>View project</span>
                     <ExternalLink size={12} className="opacity-70 group-hover/link:translate-x-0.5 transition-transform" />
                   </a>
                   <span className="text-xs text-gray-500 font-mono">Project 0{idx + 1} of 0{allProjects.length}</span>
@@ -283,7 +282,7 @@ const Projects = () => {
           <div>
             <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-cyan-400 mb-1">
               <Layers size={14} />
-              <span>Explore More Production Systems</span>
+              <span>More selected work</span>
             </div>
             <h3 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
               More Projects and Web Apps
@@ -314,7 +313,7 @@ const Projects = () => {
           {['All', 'E-Commerce', 'Web Applications', 'Automation', 'Corporate'].map(cat => (
             <button
               key={cat}
-              onClick={() => { setFilter(cat); setActiveCarouselIdx(0); }}
+              onClick={() => { setFilter(cat); setActiveCarouselIdx(0); }} aria-pressed={filter === cat}
               className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
                 filter === cat
                   ? 'bg-purple-600 text-white shadow-[0_0_15px_rgba(168,85,247,0.4)] border border-purple-400/40'
@@ -383,7 +382,7 @@ const Projects = () => {
                   <div className="mt-4 pt-3 border-t border-white/5 flex items-center justify-between text-xs font-semibold text-purple-400">
                     <span className="flex items-center gap-1.5">
                       <Globe size={13} />
-                      <span>Open Live Website</span>
+                      <span>View project</span>
                     </span>
                     <span className="group-hover:translate-x-1 transition-transform">↗</span>
                   </div>

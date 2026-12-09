@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { useContent } from '../context/ContentContext';
 import {
   RxGithubLogo,
@@ -25,7 +26,6 @@ const Footer = () => {
       data: [
         { name: 'Instagram', icon: RxInstagramLogo, link: siteInfo?.contact?.instagram || 'https://www.instagram.com/hussainxwebsolutions/' },
         { name: 'Facebook', icon: FaFacebook, link: siteInfo?.contact?.facebook || 'https://www.facebook.com/hussainwebsolutions' },
-        { name: 'LinkedIn', icon: RxLinkedinLogo, link: siteInfo?.contact?.linkedin || 'https://www.linkedin.com/in/hussain-awan-b64314282/' },
       ],
     },
     {
@@ -34,8 +34,10 @@ const Footer = () => {
         { name: 'Services', icon: null, link: '/services' },
         { name: 'Projects', icon: null, link: '/work' },
         { name: 'About Hussain', icon: null, link: '/about' },
+        { name: 'FAQ', icon: null, link: '/faq' },
         { name: 'Contact Me', icon: null, link: '/contact' },
-        { name: 'Book a Meeting', icon: null, link: '/book-meeting' },
+        { name: 'Privacy Policy', icon: null, link: '/privacy-policy' },
+        { name: 'Terms', icon: null, link: '/terms' },
       ],
     },
   ];
@@ -52,24 +54,21 @@ const Footer = () => {
               <h3 className="font-bold text-base text-white mb-4 tracking-wide border-b border-purple-500/30 pb-1 w-full text-center sm:text-left">
                 {column.title}
               </h3>
-              {column.data.map(({ icon: Icon, name, link }) => (
-                <a
-                  key={`${column.title}-${name}`}
-                  href={link}
-                  target={link.startsWith('http') || link.startsWith('mailto:') ? '_blank' : '_self'}
-                  rel="noreferrer noopener"
-                  className="flex flex-row items-center my-2 text-sm text-gray-400 hover:text-purple-300 transition-colors"
-                >
-                  {Icon && <Icon className="mr-2 h-4 w-4 text-purple-400" />}
-                  <span>{name}</span>
-                </a>
-              ))}
+              {column.data.map(({ icon: Icon, name, link }) => {
+                const cls = "flex flex-row items-center my-2 text-sm text-gray-400 hover:text-purple-300 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400 rounded";
+                const inner = <>{Icon && <Icon className="mr-2 h-4 w-4 text-purple-400" aria-hidden="true" />}<span>{name}</span></>;
+                return link.startsWith('/') ? (
+                  <Link key={`${column.title}-${name}`} to={link} className={cls}>{inner}</Link>
+                ) : (
+                  <a key={`${column.title}-${name}`} href={link} target="_blank" rel="noreferrer noopener" className={cls}>{inner}</a>
+                );
+              })}
             </div>
           ))}
         </div>
 
         <div className="text-sm text-gray-400 text-center border-t border-white/5 pt-6 w-full">
-          &copy; {currentYear} Hussain Web Solutions. Build. Automate. Grow.
+          &copy; {currentYear} Hussain Web Solutions. WordPress + Shopify + AI Automation. Build. Automate. Grow.
         </div>
       </div>
     </footer>

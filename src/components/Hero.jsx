@@ -21,6 +21,7 @@ const Hero = () => {
         muted
         loop
         playsInline
+        aria-hidden="true"
         className="rotate-180 absolute top-[-340px] left-0 w-full h-full object-cover -z-20 pointer-events-none opacity-90"
       >
         <source src="/videos/blackhole.webm" type="video/webm" />
@@ -51,11 +52,11 @@ const Hero = () => {
             className="flex flex-col gap-3 mt-4 text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.15]"
           >
             <span>
-              Providing{' '}
+              Websites and online stores that help{' '}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 via-indigo-400 to-cyan-500">
-                the best
+                small businesses grow
               </span>{' '}
-              project experience.
+              online.
             </span>
           </motion.h1>
 
@@ -64,8 +65,7 @@ const Hero = () => {
             variants={slideInFromLeft(0.8)}
             className="text-base sm:text-lg text-gray-300 my-4 max-w-[580px] leading-relaxed"
           >
-            {heroData?.subheadline ||
-              "I'm a Web Developer & AI Automation Developer with experience in Website, E-Commerce, Shopify, and Software development. Check out my projects and skills."}
+            I build WordPress and WooCommerce websites, Shopify stores and practical AI automation for enquiries, orders and everyday business workflows.
           </motion.p>
 
           {/* CTA Button */}
@@ -75,7 +75,7 @@ const Hero = () => {
               onClick={handleScrollToProjects}
               className="py-3 px-8 button-primary text-center text-white font-medium cursor-pointer rounded-lg border border-[#7042f88b] shadow-[0_0_20px_rgba(112,66,248,0.4)] hover:shadow-[0_0_30px_rgba(112,66,248,0.6)] transition-all"
             >
-              Learn more
+              View projects
             </a>
             <a
               href={`${siteInfo?.contact?.whatsappLink || 'https://wa.me/923255269507'}?text=${encodeURIComponent(siteInfo?.contact?.defaultMessage || 'Hi Hussain')}`}
@@ -83,9 +83,11 @@ const Hero = () => {
               rel="noreferrer noopener"
               className="py-3 px-6 text-sm text-gray-300 hover:text-white border border-white/10 hover:border-purple-500/50 rounded-lg transition-all"
             >
-              Contact Me
+              Start a project
             </a>
-          </motion.div>
+          <motion.ul variants={slideInFromLeft(1.1)} className="flex flex-wrap gap-2 pt-2 text-xs text-slate-300" aria-label="Core services">
+            {['WordPress & WooCommerce','Shopify stores','WhatsApp & n8n automation','React web apps'].map(s => <li key={s} className="rounded-full border border-white/10 bg-white/[0.04] px-3 py-1.5">{s}</li>)}
+          </motion.ul>
         </div>
 
         {/* Right Column: Exact Tech Constellation / Orbital SVG */}

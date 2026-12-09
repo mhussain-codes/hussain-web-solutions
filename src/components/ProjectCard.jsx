@@ -33,7 +33,7 @@ const ProjectCard = ({ project, index = 0, isFeatured = false }) => {
             src={imgSrc}
             alt={project.alt || `${project.name} - ${project.badge || project.category} Showcase by Hussain Awan`}
             className="scrollable-img"
-            loading="lazy"
+            loading="lazy" width={800} height={500}
             decoding="async"
           />
 
@@ -51,7 +51,7 @@ const ProjectCard = ({ project, index = 0, isFeatured = false }) => {
 
           {/* Micro hover indicator badge */}
           <div className="absolute bottom-2.5 right-2.5 z-10 px-2 py-0.5 rounded-md bg-black/75 backdrop-blur-sm border border-white/10 text-[9px] text-purple-200 pointer-events-none transition-opacity duration-300 group-hover:opacity-20 flex items-center gap-1">
-            <span>🖱️ Hover to scroll</span>
+            <span>Hover to preview</span>
           </div>
         </div>
 
@@ -99,9 +99,9 @@ const ProjectCard = ({ project, index = 0, isFeatured = false }) => {
             <Link
               to={`/work/${project.id}`}
               className="px-3.5 py-2.5 rounded-xl text-xs font-medium text-slate-400 hover:text-white bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.08] transition-colors"
-              title="Read Case Study Details"
+              aria-label={`Read ${project.name} case study`}
             >
-              Overview
+              Case study
             </Link>
           </div>
         </div>

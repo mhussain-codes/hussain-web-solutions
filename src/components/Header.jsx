@@ -15,6 +15,13 @@ const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const location = useLocation();
 
+  useEffect(() => { setIsMobileMenuOpen(false); }, [location.pathname]);
+  useEffect(() => {
+    const onKey = (e) => { if (e.key === 'Escape') setIsMobileMenuOpen(false); };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
+
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 20);
@@ -30,7 +37,6 @@ const Header = () => {
     { title: 'About', path: '/about' },
     { title: 'FAQ', path: '/faq' },
     { title: 'Contact', path: '/contact' },
-    { title: 'Book Meeting', path: '/book-meeting' },
   ];
 
   const isActive = (path) => {
@@ -53,7 +59,7 @@ const Header = () => {
         >
           <img
             src="/logo.png"
-            alt={siteInfo?.founder || "M. Hussain"}
+            alt="Hussain Web Solutions logo"
             className="w-10 h-10 object-contain cursor-pointer transition-transform group-hover:scale-110 filter drop-shadow-[0_0_12px_rgba(168,85,247,0.5)]"
           />
           <div className="flex flex-col">
@@ -74,6 +80,7 @@ const Header = () => {
               <Link
                 key={link.title}
                 to={link.path}
+                aria-current={active ? 'page' : undefined}
                 className={`px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all duration-200 ${
                   active
                     ? 'bg-purple-600/40 text-white border border-purple-400/50 shadow-[0_0_15px_rgba(168,85,247,0.4)]'
@@ -99,7 +106,7 @@ const Header = () => {
               <RxGithubLogo className="h-5 w-5" />
             </a>
             <a
-              href={siteInfo?.contact?.linkedin || "https://linkedin.com/in/hussain-awan"}
+              href={siteInfo?.contact?.linkedin || "https://www.linkedin.com/in/hussain-awan-b64314282/"}
               target="_blank"
               rel="noreferrer noopener"
               className="text-gray-400 hover:text-[#0077b5] hover:scale-110 transition-all p-1"
@@ -138,9 +145,11 @@ const Header = () => {
 
         {/* Hamburger Menu Toggle (Mobile) */}
         <button
-          className="lg:hidden text-white focus:outline-none p-2 text-2xl"
+          className="lg:hidden text-white p-2 text-2xl rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400"
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-          aria-label="Toggle navigation"
+          aria-label={isMobileMenuOpen ? 'Close navigation' : 'Open navigation'}
+          aria-expanded={isMobileMenuOpen}
+          aria-controls="mobile-navigation"
         >
           {isMobileMenuOpen ? '✕' : '☰'}
         </button>
@@ -148,7 +157,7 @@ const Header = () => {
 
       {/* Mobile Drawer */}
       {isMobileMenuOpen && (
-        <div className="absolute top-full left-0 w-full bg-[#030014]/98 backdrop-blur-2xl border-b border-purple-500/30 p-6 flex flex-col items-center text-gray-200 lg:hidden shadow-2xl animate-in slide-in-from-top-2 duration-200">
+        <div id="mobile-navigation" className="absolute top-full left-0 w-full bg-[#030014]/98 backdrop-blur-2xl border-b border-purple-500/30 p-6 flex flex-col items-center text-gray-200 lg:hidden shadow-2xl animate-in slide-in-from-top-2 duration-200">
           <div className="flex flex-col items-center gap-3 text-sm font-semibold w-full">
             {navLinks.map((link) => {
               const active = isActive(link.path);
@@ -156,6 +165,7 @@ const Header = () => {
                 <Link
                   key={link.title}
                   to={link.path}
+                  aria-current={active ? 'page' : undefined}
                   onClick={() => setIsMobileMenuOpen(false)}
                   className={`py-2 px-4 w-full text-center rounded-xl transition-all ${
                     active ? 'bg-purple-600/30 text-white border border-purple-500/40' : 'hover:text-purple-300'
@@ -180,7 +190,7 @@ const Header = () => {
               <a href="https://github.com/mhussain-codes" target="_blank" rel="noreferrer noopener" className="text-gray-300 hover:text-white" aria-label="GitHub">
                 <RxGithubLogo className="h-5 w-5" />
               </a>
-              <a href={siteInfo?.contact?.linkedin || "https://linkedin.com"} target="_blank" rel="noreferrer noopener" className="text-gray-300 hover:text-[#0077b5]" aria-label="LinkedIn">
+              <a href={siteInfo?.contact?.linkedin || "https://www.linkedin.com/in/hussain-awan-b64314282/"} target="_blank" rel="noreferrer noopener" className="text-gray-300 hover:text-[#0077b5]" aria-label="LinkedIn">
                 <RxLinkedinLogo className="h-5 w-5" />
               </a>
               <a href={siteInfo?.contact?.instagram || "https://www.instagram.com/hussainxwebsolutions/"} target="_blank" rel="noreferrer noopener" className="text-gray-300 hover:text-pink-400" aria-label="Instagram">
