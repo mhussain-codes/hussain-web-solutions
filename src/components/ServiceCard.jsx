@@ -10,6 +10,8 @@ import {
   Layers 
 } from 'lucide-react';
 import Reveal from './Reveal';
+import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
 
 // Safe icon map ensuring icons never crash when deserialized from storage
 const ICON_MAP = {
@@ -19,6 +21,15 @@ const ICON_MAP = {
   'automation-bots': Workflow,
   'performance-optimization': Zap,
   'digital-products': Cpu
+};
+
+const BOOKING_SERVICE = {
+  'web-development': 'Website Redesign',
+  'shopify-ecommerce': 'Shopify Store',
+  'wordpress-elementor': 'WordPress Development',
+  'automation-bots': 'AI Automation',
+  'performance-optimization': 'Other Project',
+  'digital-products': 'Other Project'
 };
 
 const ServiceCard = ({ service, index = 0 }) => {
@@ -33,7 +44,11 @@ const ServiceCard = ({ service, index = 0 }) => {
 
   return (
     <Reveal delay={index * 100}>
-      <div className="cosmic-card p-7 md:p-8 flex flex-col h-full group">
+      <Link
+        to={`/book-meeting?service=${encodeURIComponent(BOOKING_SERVICE[service?.id] || 'Other Project')}`}
+        aria-label={`Book a meeting about ${service?.title || 'this service'}`}
+        className="cosmic-card p-7 md:p-8 flex flex-col h-full group cursor-pointer transition-transform duration-200 hover:-translate-y-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400"
+      >
         {/* Top Header with Icon */}
         <div className="flex items-center justify-between mb-6">
           <div className="w-12 h-12 rounded-xl bg-violet-600/10 border border-violet-500/30 text-violet-400 flex items-center justify-center group-hover:bg-violet-600/20 group-hover:border-violet-400/50 transition-colors shadow-[0_0_15px_rgba(139,92,246,0.15)]">
@@ -65,7 +80,12 @@ const ServiceCard = ({ service, index = 0 }) => {
             ))}
           </div>
         )}
-      </div>
+
+        <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-violet-300 group-hover:text-violet-200">
+          Book this service
+          <ArrowRight size={16} aria-hidden="true" className="transition-transform group-hover:translate-x-1" />
+        </span>
+      </Link>
     </Reveal>
   );
 };

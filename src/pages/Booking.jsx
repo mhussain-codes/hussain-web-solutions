@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { CalendarCheck, CheckCircle2, Clock, Mail, MessageCircle, Send } from 'lucide-react';
 import Reveal from '../components/Reveal';
 import SEO from '../components/SEO';
@@ -28,8 +28,10 @@ const Booking = () => {
     return [...new Set([detectedTimezone, 'Asia/Karachi', ...zones])];
   }, [detectedTimezone]);
   const minDate = new Date(Date.now() + 30 * 60 * 1000).toISOString().slice(0, 10);
+  const [searchParams] = useSearchParams();
+  const requestedService = searchParams.get('service');
   const [form, setForm] = useState({
-    name: '', email: '', whatsapp: '', service: services[0], date: '', time: '10:00',
+    name: '', email: '', whatsapp: '', service: services.includes(requestedService) ? requestedService : services[0], date: '', time: '10:00',
     timezone: detectedTimezone, duration: '30', message: '', website: '',
   });
   const [status, setStatus] = useState('idle');
