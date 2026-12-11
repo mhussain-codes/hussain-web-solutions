@@ -27,7 +27,10 @@ const projectsSource = readFileSync(join(root, 'src/data/projects.js'), 'utf-8')
 const projectIds = [...projectsSource.matchAll(/id:\s*"([a-z0-9-]+)"/g)].map((m) => m[1]);
 for (const id of projectIds) {
   const name = id.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
-  routes.push([`/work/${id}`, `${name} | Hussain Awan Portfolio | Hussain Web Solutions`, `View the ${name} project by Hussain Awan. Professional web development by Hussain Web Solutions.`]);
+  const block = projectsSource.slice(projectsSource.indexOf(`id: "${id}"`));
+  const metaTitle = block.match(/metaTitle:\s*"([^"]*)"/)?.[1];
+  const metaDescription = block.match(/metaDescription:\s*"([^"]*)"/)?.[1];
+  routes.push([`/work/${id}`, metaTitle || `${name} | Hussain Awan Portfolio | Hussain Web Solutions`, metaDescription || `View the ${name} project by Hussain Awan. Professional web development by Hussain Web Solutions.`]);
 }
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');

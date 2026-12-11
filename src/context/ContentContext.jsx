@@ -4,7 +4,7 @@ import { projects as defaultProjects } from '../data/projects';
 import { services as defaultServices } from '../data/services';
 import { faq as defaultFaq } from '../data/faq';
 
-const STORAGE_KEY = 'hws_site_content_v3';
+const STORAGE_KEY = 'hws_site_content_v4';
 
 const defaultHeroData = {
   statusBadge: "WordPress + Shopify + AI Automation Developer",

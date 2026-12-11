@@ -101,24 +101,26 @@ export const projects = [
   {
     id: "at-brand",
     name: "AT Brand",
-    metaTitle: "AT Brand Men's Fashion Store | WooCommerce & WordPress Development",
-    metaDescription: "Mobile-friendly, mobile-first e-commerce storefront developed by Hussain Awan for AT Brand men's apparel. Built with WordPress, WooCommerce, and mobile-friendly product pages.",
-    alt: "AT Brand Men's Fashion E-Commerce Storefront - WooCommerce Development",
+    metaTitle: "AT Brand Men's Fashion Store | Custom React E-Commerce Development",
+    metaDescription: "A mobile-first custom e-commerce storefront for AT Brand men's clothing in Pakistan, built with React and Node.js, with product categories, custom stitching, WhatsApp ordering and an admin panel.",
+    alt: "AT Brand Men's Fashion E-Commerce Storefront - Custom React Development",
     url: "https://atbrand.store/",
     category: "E-Commerce / Fashion",
-    badge: "E-Commerce",
+    badge: "Custom E-Commerce Store",
     featured: false,
     image: atBrandImg,
-    description: "An e-commerce website for a men's clothing brand.",
-    overview: "AT Brand is a men's clothing store. I developed a complete e-commerce solution to help them sell their products online.",
+    description: "A mobile-first custom e-commerce storefront for AT Brand men's clothing in Pakistan, built with React and Node.js, with product categories, custom stitching, WhatsApp ordering and an admin panel.",
+    overview: "AT Brand is a men's clothing store in Pakistan. I developed a complete custom e-commerce solution to help them sell unstitched suits and perfumes online with WhatsApp ordering and cash on delivery.",
     purpose: "To create a simple and user-friendly online shopping experience for customers to browse and purchase clothing.",
-    solution: "Built and customized the website and product layouts using WordPress, Elementor, and WooCommerce. Structured product pages for ease of use and optimized the layouts for both desktop and mobile shoppers.",
+    solution: "Built a custom storefront with React and Vite on the frontend and Node.js with Express on the backend, hosted on Hostinger. Structured product categories, custom stitching options, WhatsApp ordering and an advanced admin panel for products, orders and inventory, optimized for mobile shoppers.",
     features: [
-      "E-commerce functionality",
-      "User-friendly product pages",
+      "Custom product categories and product pages",
+      "Custom stitching options",
+      "WhatsApp ordering with cash on delivery",
+      "Advanced admin panel for products, orders and inventory",
       "Mobile-optimized shopping experience"
     ],
-    technologies: ["WordPress", "Elementor", "WooCommerce"]
+    technologies: ["React", "Node.js", "Express", "E-Commerce"]
   },
   {
     id: "skillpathhub",
