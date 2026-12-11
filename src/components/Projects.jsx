@@ -37,7 +37,7 @@ const Projects = () => {
 
   // Predefined high-fidelity outlines matching the style in the user's sample image
   const projectOutlines = {
-    'at-brand': "A mobile-first e-commerce storefront for AT Brand men's clothing in Pakistan. Built with WordPress, Elementor and WooCommerce with product categories and mobile-friendly shopping pages.",
+    'at-brand': "A mobile-first custom e-commerce storefront for AT Brand men's clothing in Pakistan, built with React and Node.js, with product categories, custom stitching, WhatsApp ordering and an admin panel.",
     'unique-match-maker': "A modern community matrimonial and candidate profile discovery web application built with clean frontend architecture. Engineered using React 19, Vite, and Tailwind CSS, it features dynamic multi-criteria matchmaking filters, structured bio-data cards, and responsive profile UI. The application provides families and candidates with an intuitive, private, and clear platform for profile discovery.",
     'hussain-trade-signals-bot': "An automated financial analytics and trading signal platform integrating live crypto and market data feeds. Engineered with real-time technical indicator calculation algorithms, automated alert routing to Telegram and WhatsApp, and interactive risk-to-reward ratio calculators. The dashboard delivers market information in a clear dashboard to traders in a clear dashboard.",
     'timecraft-shopify-theme': "A bespoke Shopify storefront demonstration crafted for luxury watchmakers and heritage lifestyle retailers. Built with custom Shopify Liquid sections, high-resolution product showcase zooms, dynamic slide-out cart drawers, and clear product and cart journeys. Tailored to demonstrate practical speed optimization, variant switching, and luxury brand storytelling.",
@@ -91,12 +91,12 @@ const Projects = () => {
     {
       id: 'at-brand',
       name: 'AT Brand – Modern E-Commerce Storefront',
-      badge: 'WooCommerce Store',
+      badge: 'Custom E-Commerce Store',
       category: 'E-Commerce',
       description: projectOutlines['at-brand'],
       image: '/images/at-brand.png',
       url: 'https://atbrand.store',
-      technologies: ['WordPress', 'Elementor', 'WooCommerce', 'E-Commerce']
+      technologies: ['React', 'Node.js', 'Express', 'E-Commerce']
     },
     {
       id: 'skillpathhub',
