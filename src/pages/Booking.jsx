@@ -7,6 +7,12 @@ import { siteInfo } from '../data/site';
 import { submitFormSubmit } from '../lib/formSubmit';
 
 const services = [
+  'Custom Web Development',
+  'Shopify & E-Commerce',
+  'WordPress & CMS Solutions',
+  'Workflow & Bot Automation',
+  'Performance & Technical SEO',
+  'Custom Web Applications',
   'WordPress Development',
   'WooCommerce Store',
   'Shopify Store',
