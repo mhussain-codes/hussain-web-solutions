@@ -54,7 +54,7 @@ const Header = () => {
         {/* Logo + Identity */}
         <Link
           to="/"
-          onClick={() => setIsMobileMenuOpen(false)}
+          onClick={() => { setIsMobileMenuOpen(false); if (location.pathname === '/') window.scrollTo({ top: 0, behavior: 'smooth' }); }}
           className="flex items-center gap-2.5 group cursor-pointer"
         >
           <img
