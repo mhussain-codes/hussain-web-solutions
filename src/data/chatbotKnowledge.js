@@ -8,7 +8,7 @@ export const VERIFIED_CONTACTS = {
   githubUrl: "https://github.com/mhussain-codes",
   linkedinUrl: "https://www.linkedin.com/in/hussain-awan-b64314282/",
   instagramUrl: "https://www.instagram.com/hussainxwebsolutions/",
-  facebookUrl: "https://www.facebook.com/hussainwebsolutions",
+  facebookUrl: "https://www.facebook.com/share/19oD9ePT1J/",
   fiverrUrl: "https://www.fiverr.com/hussain5447"
 };
 export const VERIFIED_PROJECTS = [
