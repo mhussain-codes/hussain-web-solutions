@@ -91,7 +91,7 @@ export const ContentProvider = ({ children }) => {
   // Load initial content from localStorage or defaults
   const [content, setContent] = useState(() => {
     try {
-      const saved = localStorage.getItem(STORAGE_KEY);
+      const saved = typeof window !== 'undefined' ? localStorage.getItem(STORAGE_KEY) : null;
       if (saved) {
         const parsed = JSON.parse(saved);
         return {
