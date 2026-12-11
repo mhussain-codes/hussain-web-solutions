@@ -10,7 +10,7 @@ export const siteInfo = {
     whatsappLink: "https://wa.me/923255269507",
     defaultMessage: "Hi Hussain, I found Hussain Web Solutions and I'd like to discuss a website or automation project.",
     linkedin: "https://www.linkedin.com/in/hussain-awan-b64314282/",
-    facebook: "https://www.facebook.com/hussainwebsolutions",
+    facebook: "https://www.facebook.com/share/19oD9ePT1J/",
     instagram: "https://www.instagram.com/hussainxwebsolutions/",
     github: "https://github.com/mhussain-codes",
     fiverr: "https://www.fiverr.com/hussain5447",
