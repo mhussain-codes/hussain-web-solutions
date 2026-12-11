@@ -24,12 +24,12 @@ const ICON_MAP = {
 };
 
 const BOOKING_SERVICE = {
-  'web-development': 'Website Redesign',
-  'shopify-ecommerce': 'Shopify Store',
-  'wordpress-elementor': 'WordPress Development',
-  'automation-bots': 'AI Automation',
-  'performance-optimization': 'Other Project',
-  'digital-products': 'Other Project'
+  'web-development': 'Custom Web Development',
+  'shopify-ecommerce': 'Shopify & E-Commerce',
+  'wordpress-elementor': 'WordPress & CMS Solutions',
+  'automation-bots': 'Workflow & Bot Automation',
+  'performance-optimization': 'Performance & Technical SEO',
+  'digital-products': 'Custom Web Applications'
 };
 
 const ServiceCard = ({ service, index = 0 }) => {
