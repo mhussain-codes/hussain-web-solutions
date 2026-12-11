@@ -1,0 +1,40 @@
+# Hussain Web Solutions
+
+> Hussain Awan (M. Hussain) is a WordPress + Shopify + AI Automation Developer and BS Computer Science student at the University of Haripur, building towards Agentic AI. Through Hussain Web Solutions he builds WordPress and WooCommerce websites, Shopify stores, React web applications and practical AI automation for small businesses in Pakistan and remote clients in the UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe.
+
+## Services
+- Custom Web Development: responsive React and Vite websites, mobile-first design, custom interactive components.
+- Shopify & E-Commerce: Shopify store setup, theme customisation, product pages, cart and checkout configuration, WooCommerce stores.
+- WordPress & CMS Solutions: WordPress and Elementor business websites, booking pages, client-editable content.
+- Workflow & Bot Automation: WhatsApp enquiry routing, n8n workflows, API and webhook integrations, automated notifications.
+- Performance & Technical SEO: Core Web Vitals checks, structured data, technical SEO.
+- Custom Web Applications: dashboards, calculators, profile platforms and business tools.
+
+## Key pages
+- Home: https://hussain-web-solutions.vercel.app/
+- Projects: https://hussain-web-solutions.vercel.app/work
+- Services: https://hussain-web-solutions.vercel.app/services
+- About: https://hussain-web-solutions.vercel.app/about
+- FAQ: https://hussain-web-solutions.vercel.app/faq
+- Contact: https://hussain-web-solutions.vercel.app/contact
+- Book a meeting: https://hussain-web-solutions.vercel.app/book-meeting
+
+## Projects
+- Unique Match Maker: https://hussain-web-solutions.vercel.app/work/unique-match-maker
+- Timecraft Shopify Theme: https://hussain-web-solutions.vercel.app/work/timecraft-shopify-theme
+- Hussain Trade Signals Bot: https://hussain-web-solutions.vercel.app/work/hussain-trade-signals-bot
+- CherryFlows: https://hussain-web-solutions.vercel.app/work/cherryflows
+- At Brand: https://hussain-web-solutions.vercel.app/work/at-brand
+- SkillPathHub: https://hussain-web-solutions.vercel.app/work/skillpathhub
+- Aqua Life: https://hussain-web-solutions.vercel.app/work/aqua-life
+
+## Official profiles
+- GitHub: https://github.com/mhussain-codes
+- LinkedIn: https://www.linkedin.com/in/hussain-awan-b64314282/
+- Instagram: https://www.instagram.com/hussainxwebsolutions/
+- Facebook: https://www.facebook.com/hussainwebsolutions
+- Fiverr: https://www.fiverr.com/hussain5447
+
+## Contact
+- Book a meeting: https://hussain-web-solutions.vercel.app/book-meeting
+- Email: hussainxwebsolutions@gmail.com

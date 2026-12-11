@@ -14,7 +14,17 @@ const SEO=({title,description,canonical,type='website',image,noindex=false,jsonL
   set('name','twitter:card','summary_large_image');set('name','twitter:title',title);set('name','twitter:description',description);set('name','twitter:image',ogImage);set('name','twitter:image:alt',title);
   let link=document.querySelector('link[rel="canonical"]');if(!link){link=document.createElement('link');link.setAttribute('rel','canonical');document.head.appendChild(link);}link.setAttribute('href',finalCanonical);
   document.querySelectorAll('script[data-page-jsonld]').forEach(el=>el.remove());
-  if(jsonLd){const s=document.createElement('script');s.type='application/ld+json';s.dataset.pageJsonld='true';s.textContent=JSON.stringify(jsonLd);document.head.appendChild(s);}
+  const schemas=[];
+  if(jsonLd) schemas.push(jsonLd);
+  if(location.pathname!=='/'){
+    const segments=location.pathname.split('/').filter(Boolean);
+    const label=(seg)=>seg.replace(/-/g,' ').replace(/\b\w/g,(c)=>c.toUpperCase());
+    schemas.push({'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[
+      {'@type':'ListItem',position:1,name:'Home',item:`${SITE}/`},
+      ...segments.map((seg,i)=>({'@type':'ListItem',position:i+2,name:label(seg),item:`${SITE}/${segments.slice(0,i+1).join('/')}`}))
+    ]});
+  }
+  schemas.forEach((schema)=>{const s=document.createElement('script');s.type='application/ld+json';s.dataset.pageJsonld='true';s.textContent=JSON.stringify(schema);document.head.appendChild(s);});
   return ()=>{document.querySelectorAll('script[data-page-jsonld]').forEach(el=>el.remove());};
  },[title,description,canonical,type,image,noindex,jsonLd,location.pathname]);
  return null;
