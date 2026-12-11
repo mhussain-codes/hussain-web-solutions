@@ -25,7 +25,7 @@ const Footer = () => {
       title: 'Social Media',
       data: [
         { name: 'Instagram', icon: RxInstagramLogo, link: siteInfo?.contact?.instagram || 'https://www.instagram.com/hussainxwebsolutions/' },
-        { name: 'Facebook', icon: FaFacebook, link: siteInfo?.contact?.facebook || 'https://www.facebook.com/hussainwebsolutions' },
+        { name: 'Facebook', icon: FaFacebook, link: siteInfo?.contact?.facebook || 'https://www.facebook.com/share/19oD9ePT1J/' },
       ],
     },
     {
