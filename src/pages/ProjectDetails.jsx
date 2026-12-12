@@ -176,7 +176,7 @@ const ProjectDetails = () => {
       </Reveal>
         <div className="mt-14 rounded-3xl border border-violet-500/30 bg-[#0c0f26] p-8 text-center">
           <h2 className="text-2xl font-extrabold text-white mb-3">Want something similar for your business?</h2>
-          <p className="text-slate-300 mb-6">Share your goal and I will suggest the right platform and next step.</p>
+          <p className="text-slate-300 mb-6">Share your goal and our team will suggest the right platform and next step.</p>
           <div className="flex flex-col sm:flex-row justify-center gap-3"><Link to="/contact" className="btn-primary">Start a project</Link><Link to="/services" className="btn-secondary">View services</Link></div>
         </div>
     </article>
