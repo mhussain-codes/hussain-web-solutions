@@ -171,7 +171,7 @@ const Projects = () => {
           <span className="Welcome-text text-[12px] font-semibold">Featured Work &amp; Case Studies</span>
         </div>
         <h2 className="text-4xl sm:text-5xl font-extrabold text-[#F8F7FF] tracking-tight">
-          My Projects
+          Agency Work
         </h2>
         <p className="text-sm sm:text-base text-gray-400 max-w-2xl mx-auto mt-3">
           WordPress, WooCommerce, Shopify, React and practical automation projects.

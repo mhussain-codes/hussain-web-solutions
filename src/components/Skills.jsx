@@ -26,12 +26,12 @@ const Skills = () => (
     <div className="text-center z-10 relative">
       <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={slideInFromTop} className="Welcome-box py-[8px] px-[12px] border border-[#7042f88b] mx-auto">
         <Sparkles className="text-[#b49bff] mr-[10px] h-4 w-4" aria-hidden="true" />
-        <span className="Welcome-text text-[13px] font-semibold">Tools I use for client work</span>
+        <span className="Welcome-text text-[13px] font-semibold">Tools our team uses for client work</span>
       </motion.div>
       <motion.h2 initial="hidden" whileInView="visible" viewport={{ once: true }} variants={slideInFromLeft(0.3)} className="text-3xl sm:text-4xl text-white font-extrabold mt-4 tracking-tight">
         WordPress, Shopify and automation tools
       </motion.h2>
-      <p className="text-slate-300 max-w-2xl mx-auto mt-3 text-sm sm:text-base">The right platform depends on your goal, budget and how easily you want to update the site yourself. I explain the options before building.</p>
+      <p className="text-slate-300 max-w-2xl mx-auto mt-3 text-sm sm:text-base">The right platform depends on your goal, budget and how easily you want to update the site yourself. We explain the options before building.</p>
     </div>
     <ul className="relative z-10 mt-10 grid grid-cols-2 sm:flex sm:flex-wrap justify-center gap-2.5 sm:gap-3 max-w-4xl mx-auto" aria-label="Technical skills">
       {SKILLS.map((skill, i) => (
