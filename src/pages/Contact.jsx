@@ -95,7 +95,7 @@ const Contact = () => {
             Start Your Next Project
           </h1>
           <p className="text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            Share your goal below, or message on WhatsApp. A few clear details help me reply with a sensible next step.
+            Share your goal below, or message on WhatsApp. A few clear details help our team reply with a sensible next step.
           </p>
         </div>
       </Reveal>
@@ -206,7 +206,7 @@ const Contact = () => {
                 </div>
                 <h3 className="text-2xl font-bold text-white">Project Inquiry Received!</h3>
                 <p className="text-slate-300 text-sm max-w-md mx-auto">
-                  Thank you for reaching out. Your project specifications have been sent directly to {siteInfo.contact.email}. I will review the details and get back to you shortly.
+                  Thank you for reaching out. Your project specifications have been sent directly to {siteInfo.contact.email}. Our team will review the details and get back to you shortly.
                 </p>
                 <button 
                   onClick={() => setStatus('idle')} 

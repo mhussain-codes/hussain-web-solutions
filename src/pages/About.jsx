@@ -11,8 +11,8 @@ const About = () => {
   return (
     <div className="py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO 
-        title="About Hussain Awan | WordPress + Shopify + AI Automation Developer"
-        description="About Hussain Awan, WordPress + Shopify + AI Automation Developer and BS Computer Science student building towards Agentic AI."
+        title="About Hussain Web Solutions | Web Development and AI Automation Agency"
+        description="About Hussain Web Solutions, a web development, e-commerce and AI automation agency led by Hussain Awan, serving Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe."
         canonical="https://hussain-web-solutions.vercel.app/about"
       />
       <Reveal>
@@ -22,10 +22,10 @@ const About = () => {
             <span>About Hussain Web Solutions</span>
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold text-white mb-4 tracking-tight">
-            About Hussain Awan
+            About Hussain Web Solutions
           </h1>
           <p className="text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            WordPress + Shopify + AI Automation Developer and BS Computer Science student building towards Agentic AI.
+            A web development, e-commerce and AI automation agency led by founder Hussain Awan. Build. Automate. Grow.
           </p>
         </div>
       </Reveal>
@@ -37,7 +37,7 @@ const About = () => {
             <div className="relative w-48 h-48 sm:w-56 sm:h-56 rounded-3xl p-1 bg-gradient-to-tr from-violet-600/40 via-white/10 to-cyan-500/30 shadow-[0_0_35px_rgba(139,92,246,0.3)] mb-6">
               <img 
                 src={portraitImg} 
-                alt="Hussain Awan WordPress Shopify and AI Automation Developer" 
+                alt="Hussain Awan, founder of Hussain Web Solutions" 
                 className="w-full h-full rounded-[22px] object-cover object-top"
                 loading="lazy"
                 decoding="async"
@@ -82,7 +82,7 @@ const About = () => {
                   { title: "Business-First", desc: "Every line of code and design element serves your underlying conversion or operational goal." },
                   { title: "Performance & SEO", desc: "Checks for mobile layout, performance basics, mobile-friendly loading, and structured JSON-LD schema." },
                   { title: "Clean Architecture", desc: "Maintainable, modern code with careful dependencies and maintainable setup." },
-                  { title: "Clear Communication", desc: "Transparent milestone updates across global time zones (UAE, UK, Australia, Worldwide)." }
+                  { title: "Clear Communication", desc: "Transparent milestone updates across Pakistan, Gulf, UK, North American, Australian and European time zones." }
                 ].map((item, idx) => (
                   <div key={idx} className="flex items-start gap-3">
                     <CheckCircle2 size={18} className="text-violet-400 shrink-0 mt-1" />
