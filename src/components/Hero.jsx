@@ -44,7 +44,7 @@ const Hero = () => {
           >
             <Sparkles className="text-[#E5E0F0] mr-[10px] h-4 w-4 shrink-0" />
             <span className="Welcome-text text-[13px] font-bold tracking-wide">
-              WordPress + Shopify + AI Automation Developer
+              Hussain Web Solutions | Web Development Agency
             </span>
           </motion.div>
 
@@ -67,7 +67,7 @@ const Hero = () => {
             variants={slideInFromLeft(0.8)}
             className="text-base sm:text-lg text-[#D6D1E2] my-4 max-w-[580px] leading-relaxed font-medium"
           >
-            I build WordPress and WooCommerce websites, Shopify stores and practical AI automation for enquiries, orders and everyday business workflows.
+            Hussain Web Solutions builds WordPress and WooCommerce websites, Shopify stores, custom web applications and practical AI automation for businesses in Pakistan, the UAE, Saudi Arabia, the UK, USA, Canada, Australia and Europe.
           </motion.p>
 
           {/* CTA Button */}

@@ -64,7 +64,7 @@ const Header = () => {
           />
           <div className="flex flex-col">
             <span className="font-extrabold text-white tracking-tight text-sm sm:text-base group-hover:text-purple-300 transition-colors">
-              {siteInfo?.founder || "M. Hussain"}
+              Hussain Web Solutions
             </span>
             <span className="text-[10px] text-purple-400 font-medium tracking-wide uppercase hidden sm:block">
               Hussain Web Solutions
