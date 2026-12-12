@@ -11,10 +11,11 @@ const template = readFileSync(join(root, 'dist/index.html'), 'utf-8');
 const SITE = 'https://hussain-web-solutions.vercel.app';
 
 const routes = [
-  ['/', 'Hussain Awan | WordPress + Shopify + AI Automation Developer', 'Hussain Web Solutions builds WordPress and WooCommerce websites, Shopify stores and practical AI automation for small businesses.'],
+  ['/', 'Hussain Web Solutions | Web Development, Shopify and AI Automation Agency', 'Hussain Web Solutions is a web development agency for WordPress, WooCommerce, Shopify, custom web applications and AI automation across Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe.'],
   ['/work', 'Projects | Hussain Awan | WordPress + Shopify + AI Automation Developer', 'Explore projects by Hussain Awan, WordPress + Shopify + AI Automation Developer: Custom Shopify storefronts, React web platforms, and automated business systems.'],
-  ['/services', 'WordPress Shopify and AI Automation Services | Hussain Web Solutions', 'WordPress, WooCommerce, Shopify, React and practical AI automation services by Hussain Awan for small businesses.'],
-  ['/about', 'About Hussain Awan | WordPress + Shopify + AI Automation Developer', 'About Hussain Awan, WordPress + Shopify + AI Automation Developer and BS Computer Science student building towards Agentic AI.'],
+  ['/services', 'WordPress Shopify and AI Automation Services | Hussain Web Solutions', 'Hussain Web Solutions agency services: WordPress, WooCommerce, Shopify, React web applications, ERP and CRM systems, AI automation and technical SEO for international businesses.'],
+  ['/markets', 'Web Development Agency for Pakistan UAE Saudi UK USA Canada Australia Europe | Hussain Web Solutions', 'Hussain Web Solutions delivers WordPress, Shopify, WooCommerce, custom web applications and AI automation remotely for businesses in Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe.'],
+  ['/about', 'About Hussain Web Solutions | Web Development and AI Automation Agency', 'About Hussain Web Solutions, a web development, e-commerce and AI automation agency led by Hussain Awan, serving Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe.'],
   ['/faq', 'Frequently Asked Questions | Hiring Web Developer Hussain Awan', 'Common questions answered about hiring WordPress + Shopify + AI Automation Developer Hussain Awan: Development timelines, pricing, Shopify setups, and automation.'],
   ['/contact', 'Contact Hussain Awan | Hire WordPress + Shopify + AI Automation Developer', 'Contact Hussain Awan for WordPress, WooCommerce, Shopify or practical AI automation work.'],
   ['/book-meeting', 'Book a Meeting with Hussain Awan | Hussain Web Solutions', 'Book a meeting with Hussain Awan for WordPress, WooCommerce, Shopify or AI automation work. Choose your date, time and timezone.'],
