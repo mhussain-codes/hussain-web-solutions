@@ -65,7 +65,7 @@ const Work = () => {
         <div className="mt-20 p-8 rounded-3xl bg-[#0c0f26] border border-white/[0.08] flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
           <div>
             <h2 className="text-xl font-bold text-white mb-1">Have a specific project in mind?</h2>
-            <p className="text-sm text-slate-300">Share your goal and I will suggest a sensible next step.</p>
+            <p className="text-sm text-slate-300">Share your goal and our team will suggest a sensible next step.</p>
           </div>
           <Link to="/contact" className="btn-primary py-3 px-6 whitespace-nowrap">
             Start a Project

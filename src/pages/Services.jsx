@@ -13,8 +13,9 @@ const Services = () => {
     <div className="py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO 
         title="WordPress Shopify and AI Automation Services | Hussain Web Solutions"
-        description="WordPress, WooCommerce, Shopify, React and practical AI automation services by Hussain Awan for small businesses."
+        description="Hussain Web Solutions agency services: WordPress, WooCommerce, Shopify, React web applications, ERP and CRM systems, AI automation and technical SEO for international businesses."
         canonical="https://hussain-web-solutions.vercel.app/services"
+        jsonLd={{"@context":"https://schema.org","@type":"ItemList",name:"Hussain Web Solutions services",itemListElement:services.map((s,i)=>({"@type":"ListItem",position:i+1,item:{"@type":"Service",name:s.title,description:s.description,provider:{"@type":"ProfessionalService",name:"Hussain Web Solutions",url:"https://hussain-web-solutions.vercel.app/"},areaServed:["Pakistan","United Arab Emirates","Saudi Arabia","United Kingdom","United States","Canada","Australia","Europe"],url:`https://hussain-web-solutions.vercel.app/services#${s.id}`}}))}}
       />
       <Reveal>
         <div className="text-center mb-16">
@@ -26,7 +27,7 @@ const Services = () => {
             WordPress, Shopify and AI automation services
           </h1>
           <p className="text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            Practical web development for small businesses: business websites, WooCommerce and Shopify stores, React web apps and automation for enquiries and follow up.
+            Agency delivery for growing businesses: business websites, WooCommerce and Shopify stores, React web applications, ERP and CRM systems, and automation for enquiries, orders and follow up.
           </p>
         </div>
       </Reveal>
@@ -37,6 +38,7 @@ const Services = () => {
         ))}
       </div>
 
+      <section className="mb-20 space-y-6" aria-labelledby="service-details"><h2 id="service-details" className="text-2xl sm:text-3xl font-extrabold text-white text-center">What each service includes</h2>{services.map(s=>(<article key={s.id} id={s.id} className="cosmic-card p-7 scroll-mt-28"><h3 className="text-xl font-bold text-white">{s.title}</h3><p className="text-slate-300 mt-3 leading-relaxed">{s.description} Hussain Web Solutions plans the scope, design, content structure, integrations, testing and handover before development starts, so clients in every market know exactly what will be delivered.</p><ul className="grid sm:grid-cols-2 gap-2 mt-4">{s.deliverables.map(d=><li key={d} className="text-sm text-slate-300">• {d}</li>)}</ul><Link to={`/book-meeting?service=${encodeURIComponent(s.title)}`} className="text-violet-300 font-semibold inline-block mt-5">Discuss {s.title}</Link></article>))}</section>
       <section className="mb-20" aria-labelledby="services-process">
         <h2 id="services-process" className="text-2xl sm:text-3xl font-extrabold text-white text-center mb-8">How a project works</h2>
         <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">{(processSteps||[]).map(step=>(<li key={step.step} className="cosmic-card p-6"><span className="text-violet-400 font-extrabold">{step.step}</span><h3 className="text-white font-bold mt-2 mb-2">{step.title}</h3><p className="text-sm text-slate-300 leading-relaxed">{step.desc}</p></li>))}</ol>

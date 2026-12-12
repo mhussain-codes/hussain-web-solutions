@@ -33,9 +33,10 @@ const Footer = () => {
       data: [
         { name: 'Services', icon: null, link: '/services' },
         { name: 'Projects', icon: null, link: '/work' },
-        { name: 'About Hussain', icon: null, link: '/about' },
+        { name: 'Markets', icon: null, link: '/markets' },
+        { name: 'About the Agency', icon: null, link: '/about' },
         { name: 'FAQ', icon: null, link: '/faq' },
-        { name: 'Contact Me', icon: null, link: '/contact' },
+        { name: 'Contact Us', icon: null, link: '/contact' },
         { name: 'Privacy Policy', icon: null, link: '/privacy-policy' },
         { name: 'Terms', icon: null, link: '/terms' },
       ],
@@ -48,8 +49,8 @@ const Footer = () => {
         <Link to="/" aria-label="Hussain Web Solutions, go to home page" className="mb-10 flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400 rounded-xl px-2 py-1">
           <img src="/logo.png" alt="Hussain Web Solutions logo" width={44} height={44} loading="lazy" className="w-11 h-11 object-contain transition-transform group-hover:scale-110" />
           <span className="flex flex-col text-left">
-            <span className="font-extrabold text-white tracking-tight group-hover:text-purple-300 transition-colors">{siteInfo?.founder || 'M. Hussain'}</span>
-            <span className="text-[10px] text-purple-400 font-medium tracking-wide uppercase">Hussain Web Solutions</span>
+            <span className="font-extrabold text-white tracking-tight group-hover:text-purple-300 transition-colors">Hussain Web Solutions</span>
+            <span className="text-[10px] text-purple-400 font-medium tracking-wide uppercase">Build. Automate. Grow.</span>
           </span>
         </Link>
         <div className="w-full h-full flex flex-row items-start justify-around flex-wrap gap-10 mb-12">

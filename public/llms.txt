@@ -1,6 +1,6 @@
 # Hussain Web Solutions
 
-> Hussain Awan (M. Hussain) is a WordPress + Shopify + AI Automation Developer and BS Computer Science student at the University of Haripur, building towards Agentic AI. Through Hussain Web Solutions he builds WordPress and WooCommerce websites, Shopify stores, React web applications and practical AI automation for small businesses in Pakistan and remote clients in the UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe.
+> Hussain Web Solutions is a remote-first web development, e-commerce and AI automation agency led by founder Hussain Awan. The agency builds WordPress and WooCommerce websites, Shopify stores, React web applications, ERP and CRM systems and practical AI automation for businesses in Pakistan, the UAE, Saudi Arabia, the UK, USA, Canada, Australia and Europe.
 
 ## Services
 - Custom Web Development: responsive React and Vite websites, mobile-first design, custom interactive components.
@@ -14,6 +14,7 @@
 - Home: https://hussain-web-solutions.vercel.app/
 - Projects: https://hussain-web-solutions.vercel.app/work
 - Services: https://hussain-web-solutions.vercel.app/services
+- Markets: https://hussain-web-solutions.vercel.app/markets
 - About: https://hussain-web-solutions.vercel.app/about
 - FAQ: https://hussain-web-solutions.vercel.app/faq
 - Contact: https://hussain-web-solutions.vercel.app/contact

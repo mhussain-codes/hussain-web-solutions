@@ -26,7 +26,7 @@ const FAQ = () => {
             Frequently Asked Questions
           </h1>
           <p className="text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            Everything you need to know about working with me, development timelines, tech platforms, and remote collaboration.
+            Everything you need to know about working with Hussain Web Solutions, development timelines, tech platforms, and remote collaboration.
           </p>
         </div>
       </Reveal>
@@ -68,7 +68,7 @@ const FAQ = () => {
         <div className="cosmic-card p-8 md:p-10 text-center max-w-2xl mx-auto">
           <h2 className="text-2xl font-bold text-white mb-3">Still have a specific question?</h2>
           <p className="text-slate-300 text-sm mb-6">
-            I am happy to review your custom specifications or business requirements directly.
+            Our team is happy to review your custom specifications or business requirements directly.
           </p>
           <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
             <a 

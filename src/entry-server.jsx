@@ -9,6 +9,7 @@ import About from './pages/About';
 import FAQ from './pages/FAQ';
 import Contact from './pages/Contact';
 import Booking from './pages/Booking';
+import Markets from './pages/Markets';
 import ProjectDetails from './pages/ProjectDetails';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import Terms from './pages/Terms';
@@ -26,6 +27,7 @@ export function render(url) {
             <Route path="work" element={<Work />} />
             <Route path="work/:id" element={<ProjectDetails />} />
             <Route path="services" element={<Services />} />
+            <Route path="markets" element={<Markets />} />
             <Route path="about" element={<About />} />
             <Route path="faq" element={<FAQ />} />
             <Route path="contact" element={<Contact />} />

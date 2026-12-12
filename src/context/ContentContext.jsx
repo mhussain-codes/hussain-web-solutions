@@ -4,15 +4,15 @@ import { projects as defaultProjects } from '../data/projects';
 import { services as defaultServices } from '../data/services';
 import { faq as defaultFaq } from '../data/faq';
 
-const STORAGE_KEY = 'hws_site_content_v4';
+const STORAGE_KEY = 'hws_site_content_v5';
 
 const defaultHeroData = {
-  statusBadge: "WordPress + Shopify + AI Automation Developer",
+  statusBadge: "Hussain Web Solutions | Web Development Agency",
   headlinePart1: "WordPress Shopify and",
   headlineGradient: "AI Automation.",
-  subheading: "I build business websites, WooCommerce and Shopify stores, and practical automation workflows.",
-  description: "I am a BS Computer Science student building towards Agentic AI. Through Hussain Web Solutions I help small businesses with WordPress, WooCommerce, Shopify, React and practical AI automation.",
-  locationText: "Remote Worldwide (UAE, UK, AUS, PK)",
+  subheading: "Hussain Web Solutions builds business websites, WooCommerce and Shopify stores, custom web applications and practical AI automation for growing brands.",
+  description: "A full-stack software, e-commerce and AI automation agency serving clients in Pakistan, the UAE, Saudi Arabia, the UK, USA, Canada, Australia and Europe.",
+  locationText: "Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe",
   quickContactText: "Direct WhatsApp Communication"
 };
 
@@ -46,9 +46,9 @@ const defaultProcessSteps = [
 const defaultAboutData = {
   tagline: "Pragmatic Web Engineering & Conversion Focus",
   paragraphs: [
-    "I am Hussain Awan, a WordPress + Shopify + AI Automation Developer and BS Computer Science student at University of Haripur. I am building towards Agentic AI while delivering practical websites, online stores and automation workflows.",
-    "I believe in practical solutions, performance optimization, and clear communication across global time zones. Whether crafting custom Shopify themes from Liquid code or building interactive React dashboards, I prioritize code cleanliness, maintainability, and real business value.",
-    "Beyond website builds, I am learning and building practical AI, WhatsApp and n8n automation for enquiries, lead follow up and everyday business workflows."
+    "Hussain Web Solutions is a web development, e-commerce and AI automation agency led by founder Hussain Awan. The agency brings together full-stack development, WordPress and Shopify delivery, ERP and CRM thinking, SEO and growth support in one accountable process.",
+    "Our delivery standard is practical: research first, clear scope, mobile-first design, secure development, tested releases and honest reporting. From Shopify Liquid storefronts to React dashboards and business systems, every build is planned around measurable business value.",
+    "Beyond websites, Hussain Web Solutions builds AI, WhatsApp and n8n automation for enquiries, lead follow up, reporting and everyday operations, with human approval kept where money, customers or commitments are involved."
   ],
   skills: [
     'React.js',
