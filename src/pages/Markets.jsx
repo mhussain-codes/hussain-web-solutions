@@ -20,7 +20,7 @@ const Markets = () => (
       title="Web Development Agency for Pakistan UAE Saudi UK USA Canada Australia Europe | Hussain Web Solutions"
       description="Hussain Web Solutions delivers WordPress, Shopify, WooCommerce, custom web applications and AI automation remotely for businesses in Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe."
       canonical="https://hussain-web-solutions.vercel.app/markets"
-      jsonLd={{'@context':'https://schema.org','@type':'ProfessionalService',name:'Hussain Web Solutions',url:'https://hussain-web-solutions.vercel.app/',areaServed:markets.map(([name])=>({'@type':name==='Europe'?'Place':'Country',name})),sameAs:['https://www.linkedin.com/in/hussain-awan-b64314282/','https://www.instagram.com/hussainxwebsolutions/','https://www.facebook.com/share/19oD9ePT1J/']}}
+      jsonLd={{'@context':'https://schema.org','@type':'ProfessionalService',name:'Hussain Web Solutions',url:'https://hussain-web-solutions.vercel.app/',areaServed:markets.map(([name])=>({'@type':name==='Europe'?'Place':'Country',name})),sameAs:['https://www.linkedin.com/in/hussain-awan-b64314282/','https://www.instagram.com/hussainxwebsolutions/','https://www.facebook.com/share/19oD9ePT1J/','https://www.fiverr.com/hussain5447','https://github.com/mhussain-codes']}}
     />
     <Reveal>
       <div className="text-center mb-14">

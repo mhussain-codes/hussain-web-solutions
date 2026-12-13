@@ -1,6 +1,10 @@
-# Hussain Web Solutions — Portfolio & Engineering Platform
+# Hussain Web Solutions (HWS)
 
-Modern, high-performance portfolio for **M. Hussain** (Web Developer, Shopify & WordPress Developer, AI AI Automation Developer).
+Official website: https://hussain-web-solutions.vercel.app/
+
+Hussain Web Solutions is a remote-first full-stack software development, enterprise ERP, AI automation and digital growth agency led by founder Hussain Awan, serving Pakistan, the UAE, Saudi Arabia, the UK, USA, Canada, Australia and Europe.
+
+Official profiles: [LinkedIn](https://www.linkedin.com/in/hussain-awan-b64314282/) · [Instagram](https://www.instagram.com/hussainxwebsolutions/) · [Facebook](https://www.facebook.com/share/19oD9ePT1J/) · [Fiverr](https://www.fiverr.com/hussain5447) · [GitHub](https://github.com/mhussain-codes)
 
 ## 🚀 Built With
 - **Framework:** React 19 + Vite 8
