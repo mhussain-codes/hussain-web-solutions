@@ -12,8 +12,8 @@ const FAQ = () => {
   return (
     <div className="py-20 md:py-28 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO 
-        title="Frequently Asked Questions | Hiring Web Developer Hussain Awan"
-        description="Common questions answered about hiring WordPress + Shopify + AI Automation Developer Hussain Awan: Development timelines, pricing, Shopify setups, and automation."
+        title="Frequently Asked Questions | Hussain Web Solutions"
+        description="Common questions about working with Hussain Web Solutions: web development, Shopify and WordPress timelines, pricing, AI automation and support."
         canonical="https://hussain-web-solutions.vercel.app/faq" jsonLd={{ "@context":"https://schema.org", "@type":"FAQPage", mainEntity: faq.map(item=>({ "@type":"Question", name:item.question, acceptedAnswer:{ "@type":"Answer", text:item.answer } })) }}
       />
       <Reveal>

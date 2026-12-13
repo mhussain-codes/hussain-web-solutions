@@ -12,12 +12,12 @@ const SITE = 'https://hussain-web-solutions.vercel.app';
 
 const routes = [
   ['/', 'Hussain Web Solutions | Web Development, Shopify and AI Automation Agency', 'Hussain Web Solutions is a web development agency for WordPress, WooCommerce, Shopify, custom web applications and AI automation across Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe.'],
-  ['/work', 'Projects | Hussain Awan | WordPress + Shopify + AI Automation Developer', 'Explore projects by Hussain Awan, WordPress + Shopify + AI Automation Developer: Custom Shopify storefronts, React web platforms, and automated business systems.'],
+  ['/work', 'Our Work | Web Development Projects | Hussain Web Solutions', 'Explore Hussain Web Solutions projects: Shopify storefronts, WordPress websites, React web platforms, e-commerce stores and AI automation systems for international businesses.'],
   ['/services', 'WordPress Shopify and AI Automation Services | Hussain Web Solutions', 'Hussain Web Solutions agency services: WordPress, WooCommerce, Shopify, React web applications, ERP and CRM systems, AI automation and technical SEO for international businesses.'],
   ['/markets', 'Web Development Agency for Pakistan UAE Saudi UK USA Canada Australia Europe | Hussain Web Solutions', 'Hussain Web Solutions delivers WordPress, Shopify, WooCommerce, custom web applications and AI automation remotely for businesses in Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe.'],
   ['/about', 'About Hussain Web Solutions | Web Development and AI Automation Agency', 'About Hussain Web Solutions, a web development, e-commerce and AI automation agency led by Hussain Awan, serving Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe.'],
-  ['/faq', 'Frequently Asked Questions | Hiring Web Developer Hussain Awan', 'Common questions answered about hiring WordPress + Shopify + AI Automation Developer Hussain Awan: Development timelines, pricing, Shopify setups, and automation.'],
-  ['/contact', 'Contact Hussain Awan | Hire WordPress + Shopify + AI Automation Developer', 'Contact Hussain Awan for WordPress, WooCommerce, Shopify or practical AI automation work.'],
+  ['/faq', 'Frequently Asked Questions | Hussain Web Solutions', 'Common questions about working with Hussain Web Solutions: web development, Shopify and WordPress timelines, pricing, AI automation and support.'],
+  ['/contact', 'Contact Hussain Web Solutions | Start a Web or AI Automation Project', 'Contact Hussain Web Solutions for WordPress, WooCommerce, Shopify, custom web applications or practical AI automation.'],
   ['/book-meeting', 'Book a Meeting with Hussain Awan | Hussain Web Solutions', 'Book a meeting with Hussain Awan for WordPress, WooCommerce, Shopify or AI automation work. Choose your date, time and timezone.'],
   ['/privacy-policy', 'Privacy Policy | Hussain Web Solutions', 'How Hussain Web Solutions handles contact form and portfolio assistant information.'],
   ['/terms', 'Terms & Conditions | Hussain Web Solutions', 'Terms for using the Hussain Web Solutions website and agreeing web development services.'],

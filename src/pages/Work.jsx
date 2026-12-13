@@ -13,8 +13,8 @@ const Work = () => {
   return (
     <div className="py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO 
-        title="Projects | Hussain Awan | WordPress + Shopify + AI Automation Developer"
-        description="Explore projects by Hussain Awan, WordPress + Shopify + AI Automation Developer: Custom Shopify storefronts, React web platforms, and automated business systems."
+        title="Our Work | Web Development Projects | Hussain Web Solutions"
+        description="Explore Hussain Web Solutions projects: Shopify storefronts, WordPress websites, React web platforms, e-commerce stores and AI automation systems for international businesses."
         canonical="https://hussain-web-solutions.vercel.app/work"
       />
       
