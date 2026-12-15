@@ -1,0 +1,28 @@
+name: Unzip deploy package
+"on":
+  push:
+    branches: [main]
+    paths: ['cache-bust-2026-12-16.zip']
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract package onto main
+        run: |
+          set -euo pipefail
+          test -f cache-bust-2026-12-16.zip
+          unzip -l cache-bust-2026-12-16.zip
+          python3 -c "import zipfile,sys; z=zipfile.ZipFile('cache-bust-2026-12-16.zip'); names=z.namelist(); print('entries:',len(names)); bad=[n for n in names if n.startswith('/') or '..' in n.split('/')]; print('bad:',bad); sys.exit(1 if bad else 0)"
+          unzip -o cache-bust-2026-12-16.zip
+          rm cache-bust-2026-12-16.zip
+          rm .github/workflows/unzip-deploy.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git diff --cached --stat
+          git commit -m "Cache bust project images storage v8"
+          git push origin HEAD:main
