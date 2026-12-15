@@ -26,6 +26,8 @@ const Footer = () => {
       data: [
         { name: 'Instagram', icon: RxInstagramLogo, link: siteInfo?.contact?.instagram || 'https://www.instagram.com/hussainxwebsolutions/' },
         { name: 'Facebook', icon: FaFacebook, link: siteInfo?.contact?.facebook || 'https://www.facebook.com/share/19oD9ePT1J/' },
+        { name: 'WhatsApp', icon: null, link: siteInfo?.contact?.whatsappLink || 'https://wa.me/923255269507' },
+        { name: 'Email', icon: null, link: `mailto:${siteInfo?.contact?.email || 'hussainxwebsolutions@gmail.com'}` },
       ],
     },
     {

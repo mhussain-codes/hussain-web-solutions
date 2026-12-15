@@ -40,7 +40,7 @@ const Markets = () => (
     </div>
     <section className="cosmic-card p-8 sm:p-12 text-center">
       <h2 className="text-2xl sm:text-3xl font-extrabold text-white">Tell us your market and goal</h2>
-      <p className="text-slate-300 max-w-2xl mx-auto mt-4">Share your country, customers, current website and the result you need. Our team will reply with the sensible next step, likely scope and what information is needed for a clear quote.</p>
+      <p className="text-slate-300 max-w-2xl mx-auto mt-4">Share your country, customers, current website and the result you need. Hussain will reply with the sensible next step, likely scope and what information is needed for a clear quote.</p>
       <div className="flex flex-col sm:flex-row justify-center gap-3 mt-7"><Link to="/contact" className="btn-primary">Start a project</Link><Link to="/work" className="btn-secondary">See our work</Link></div>
     </section>
   </div>

@@ -3,15 +3,15 @@ import { Code, Globe, Workflow, ShoppingBag, Zap, Cpu } from 'lucide-react';
 export const services = [
   {
     id: "web-development",
-    title: "Custom Web Development",
-    category: "Websites & Frontend",
+    title: "React Dashboard Web App",
+    category: "React Web Apps & Dashboards",
     description: "Responsive websites built with clean semantic code, clear page structure, and structured content tailored to business objectives.",
     icon: Code,
     deliverables: ["Modern React & Vite architecture", "Mobile-first responsive design", "Custom interactive components", "Semantic HTML & accessible structure"]
   },
   {
     id: "shopify-ecommerce",
-    title: "Shopify & E-Commerce",
+    title: "Shopify Store Ready To Sell",
     category: "Storefront Engineering",
     description: "Mobile-friendly Shopify and WooCommerce storefronts featuring clear product pages, cart setup and checkout configuration.",
     icon: ShoppingBag,
@@ -19,7 +19,7 @@ export const services = [
   },
   {
     id: "wordpress-elementor",
-    title: "WordPress & CMS Solutions",
+    title: "WordPress & WooCommerce",
     category: "Content Management",
     description: "Tailored WordPress and Elementor development giving you content control with clean layouts, reliable plugin architecture, and careful plugin choices.",
     icon: Globe,
@@ -27,7 +27,7 @@ export const services = [
   },
   {
     id: "automation-bots",
-    title: "Workflow & Bot Automation",
+    title: "AI, WhatsApp & n8n Automation",
     category: "Intelligent Systems",
     description: "Practical digital automation for repetitive business tasks, automated customer inquiry handling via WhatsApp, and live notification dashboards.",
     icon: Workflow,
@@ -35,11 +35,11 @@ export const services = [
   },
   {
     id: "performance-optimization",
-    title: "Performance & Technical SEO",
-    category: "Speed & Visibility",
-    description: "Speed checks, image compression, script review and structured data setup with basic technical SEO checks.",
+    title: "White-label Agency Partner",
+    category: "For Digital Agencies",
+    description: "Your agency sells, Hussain Web Solutions builds quietly behind your brand with clear milestones, confidentiality and tested handover.",
     icon: Zap,
-    deliverables: ["Core Web Vitals checks", "Performance and accessibility checks", "Structured JSON-LD schema", "Cross-browser regression testing"]
+    deliverables: ["Confidential white-label delivery", "Clear milestones and staging preview", "WordPress, Shopify, SaaS and automation", "Tested handover to your agency"]
   },
   {
     id: "digital-products",

@@ -68,7 +68,7 @@ const FAQ = () => {
         <div className="cosmic-card p-8 md:p-10 text-center max-w-2xl mx-auto">
           <h2 className="text-2xl font-bold text-white mb-3">Still have a specific question?</h2>
           <p className="text-slate-300 text-sm mb-6">
-            Our team is happy to review your custom specifications or business requirements directly.
+            Hussain is happy to review your custom specifications or business requirements directly.
           </p>
           <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
             <a 

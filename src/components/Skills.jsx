@@ -24,7 +24,7 @@ const Skills = () => (
     <div className="text-center z-10 relative">
       <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={slideInFromTop} className="Welcome-box py-[8px] px-[12px] border border-[#7042f88b] mx-auto">
         <Sparkles className="text-[#b49bff] mr-[10px] h-4 w-4" aria-hidden="true" />
-        <span className="Welcome-text text-[13px] font-semibold">Tools our team uses for client work</span>
+        <span className="Welcome-text text-[13px] font-semibold">Tools Hussain uses for client work</span>
       </motion.div>
       <motion.h2 initial="hidden" whileInView="visible" viewport={{ once: true }} variants={slideInFromLeft(0.3)} className="text-3xl sm:text-4xl text-white font-extrabold mt-4 tracking-tight">
         Buyer tools for websites, stores, SaaS and automation

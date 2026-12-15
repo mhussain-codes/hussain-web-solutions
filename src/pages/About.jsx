@@ -49,9 +49,6 @@ const About = () => {
             </p>
             
             <div className="w-full space-y-3 pt-2">
-              <a href="/cv.pdf" download className="btn-primary w-full text-xs sm:text-sm py-2.5">
-                <Download size={16} /> Download CV
-              </a>
               <Link to="/contact" className="btn-secondary w-full text-xs sm:text-sm py-2.5">
                 <Mail size={16} /> Get in Touch
               </Link>
