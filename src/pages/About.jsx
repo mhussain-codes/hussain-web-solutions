@@ -11,8 +11,8 @@ const About = () => {
   return (
     <div className="py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO 
-        title="About Hussain Web Solutions | Web Development and AI Automation Agency"
-        description="About Hussain Web Solutions, a web development, e-commerce and AI automation agency led by Hussain Awan, serving Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe."
+        title="About Hussain Web Solutions | Founder, WordPress & Shopify Developer"
+        description="About founder Hussain Awan and Hussain Web Solutions: WordPress, Shopify, WooCommerce, SaaS dashboards and AI automation for small businesses and agencies."
         canonical="https://hussain-web-solutions.vercel.app/about"
       />
       <Reveal>
@@ -25,7 +25,7 @@ const About = () => {
             About Hussain Web Solutions
           </h1>
           <p className="text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            A web development, e-commerce and AI automation agency led by founder Hussain Awan. Build. Automate. Grow.
+            Founder-led Hussain Web Solutions. WordPress, Shopify, WooCommerce, SaaS and AI automation. Build. Automate. Grow.
           </p>
         </div>
       </Reveal>
@@ -131,7 +131,7 @@ const About = () => {
                 Automation & APIs
               </h3>
               <div className="flex flex-wrap gap-1.5">
-                {['WhatsApp Automation', 'REST APIs', 'Node.js Basics', 'Webhook Routing', 'Form Automation'].map(skill => (
+                {['WhatsApp Automation', 'REST APIs', 'SaaS Dashboards', 'Webhook Routing', 'Form Automation'].map(skill => (
                   <span key={skill} className="px-2.5 py-1 bg-white/[0.04] text-slate-300 rounded-lg border border-white/[0.08] text-xs font-medium">{skill}</span>
                 ))}
               </div>

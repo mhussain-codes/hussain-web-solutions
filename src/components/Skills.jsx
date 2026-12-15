@@ -10,14 +10,12 @@ const SKILLS = [
   { name: 'React', image: 'react.png' },
   { name: 'JavaScript', image: 'js.png' },
   { name: 'Tailwind CSS', image: 'tailwind.png' },
-  { name: 'HTML', image: 'html.png' },
-  { name: 'CSS', image: 'css.png' },
+  { name: 'Shopify Liquid', image: 'shopify.svg' },
+  { name: 'SaaS Dashboards', image: 'ai-automation.svg' },
+  { name: 'WhatsApp Automation', image: 'n8n.svg' },
+  { name: 'SEO', image: 'ai-automation.svg' },
   { name: 'n8n Automation', image: 'n8n.svg' },
   { name: 'AI Automation', image: 'ai-automation.svg' },
-  { name: 'Node.js Basics', image: 'node.png' },
-  { name: 'Java', image: 'java.svg' },
-  { name: 'Python', image: 'python.svg' },
-  { name: 'C++', image: 'cpp.svg' },
   { name: 'Hosting & Deployment', image: 'hostinger.svg' },
 ];
 
@@ -29,7 +27,7 @@ const Skills = () => (
         <span className="Welcome-text text-[13px] font-semibold">Tools our team uses for client work</span>
       </motion.div>
       <motion.h2 initial="hidden" whileInView="visible" viewport={{ once: true }} variants={slideInFromLeft(0.3)} className="text-3xl sm:text-4xl text-white font-extrabold mt-4 tracking-tight">
-        WordPress, Shopify and automation tools
+        Buyer tools for websites, stores, SaaS and automation
       </motion.h2>
       <p className="text-slate-300 max-w-2xl mx-auto mt-3 text-sm sm:text-base">The right platform depends on your goal, budget and how easily you want to update the site yourself. We explain the options before building.</p>
     </div>

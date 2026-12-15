@@ -81,8 +81,8 @@ const Contact = () => {
   return (
     <div className="py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO 
-        title="Contact Hussain Web Solutions | Start a Web or AI Automation Project"
-        description="Contact Hussain Web Solutions for WordPress, WooCommerce, Shopify, custom web applications or practical AI automation."
+        title="Contact Hussain Web Solutions | DM WEBSITE"
+        description="DM WEBSITE with your goal and platform for WordPress, Shopify, WooCommerce, SaaS dashboard or AI automation work."
         canonical="https://hussain-web-solutions.vercel.app/contact"
       />
       <Reveal>

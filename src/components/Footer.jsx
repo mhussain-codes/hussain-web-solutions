@@ -76,7 +76,7 @@ const Footer = () => {
         </div>
 
         <div className="text-sm text-gray-400 text-center border-t border-white/5 pt-6 w-full">
-          &copy; {currentYear} Hussain Web Solutions. WordPress + Shopify + AI Automation. Build. Automate. Grow.
+          &copy; {currentYear} Hussain Web Solutions. Founder-led WordPress, Shopify, WooCommerce, SaaS and AI Automation. Build. Automate. Grow.
         </div>
       </div>
     </footer>

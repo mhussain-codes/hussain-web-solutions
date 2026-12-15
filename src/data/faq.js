@@ -1,7 +1,7 @@
 export const faq = [
   {
     question: "What core services do you specialize in?",
-    answer: "Hussain Web Solutions specializes in: custom web development (React & Vite), mobile-friendly e-commerce storefronts (Shopify & WooCommerce), scalable WordPress/Elementor websites, and practical business automation (WhatsApp routing and custom API bots)."
+    answer: "Hussain Web Solutions specializes in WordPress, WooCommerce, Shopify, React dashboards, SaaS management systems, WhatsApp automation, n8n automation, landing pages and website redesign."
   },
   {
     question: "How do you handle remote collaboration across different time zones?",
@@ -13,7 +13,7 @@ export const faq = [
   },
   {
     question: "Can you develop custom web applications beyond standard CMS websites?",
-    answer: "Yes. Projects like Unique Match Maker (a matrimonial platform) and Hussain Trade Signals Bot demonstrate our capability to build custom web applications with complex interactive logic, API feeds, and responsive user dashboards using React and modern frontend tools."
+    answer: "Yes. Unique Match Maker, Rainbow Factory, CopyPaste Chat and SaaS dashboard work show custom web applications, admin panels, reports and role-based workflows."
   },
   {
     question: "How is website speed, mobile responsiveness, and SEO addressed?",
@@ -25,7 +25,7 @@ export const faq = [
   },
   {
     question: "How can I start a project or get a quote?",
-    answer: "You can start immediately by reaching out via WhatsApp at +92 325 5269 507, emailing hussainxwebsolutions@gmail.com, or submitting the Start a Project form on this site. Our team replies as soon as practical to schedule an initial discovery conversation."
+    answer: "DM WEBSITE on WhatsApp with your goal and platform, email hussainxwebsolutions@gmail.com, or submit the Start a Project form. You will get the sensible next step and scoped quote process."
   }  ,
   {
     question: "How does pricing work?",

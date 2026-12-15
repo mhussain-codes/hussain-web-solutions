@@ -31,7 +31,7 @@ export const serviceDetails = [
       { q: "Will I be able to update the website myself?", a: "Yes. Where you need regular content changes, the build includes an editable content route or CMS, plus a short handover guide. Where content rarely changes, a fast static site with agency support can be the cheaper option, and we explain the tradeoff before you choose." },
       { q: "Do you work with clients outside Pakistan?", a: "Yes. Hussain Web Solutions is remote-first and serves clients in Pakistan, the UAE, Saudi Arabia, the UK, USA, Canada, Australia and Europe, with meetings booked in your timezone." }
     ],
-    relatedProjects: ["cherryflows", "aqua-life", "skillpathhub"]
+    relatedProjects: ["cherryflows", "aleeza-designer-demo", "copypaste-chat"]
   },
   {
     id: "shopify-ecommerce",
@@ -89,7 +89,7 @@ export const serviceDetails = [
       { q: "Do I need Elementor Pro?", a: "Only if your design actually uses Pro features. Hussain Web Solutions checks what your site depends on before recommending, and never removes a tool your live design relies on without a tested replacement you have seen." },
       { q: "What hosting do I need for WordPress?", a: "Proper PHP hosting with backups and SSL. Hussain Web Solutions explains the monthly cost and limits of suitable options before you buy, and can work with hosting you already have." }
     ],
-    relatedProjects: ["cherryflows", "skillpathhub", "aqua-life"]
+    relatedProjects: ["cherryflows", "aleeza-designer-demo"]
   },
   {
     id: "automation-bots",
@@ -118,7 +118,7 @@ export const serviceDetails = [
       { q: "What does AI automation cost to run each month?", a: "Running cost depends on message volume and the AI and messaging providers used. Hussain Web Solutions estimates monthly API and tool costs before building, and designs to keep them predictable." },
       { q: "Can automation connect to tools I already use?", a: "Usually yes, through official APIs, webhooks or n8n. Hussain Web Solutions checks each tool's API and plan limits first and tells you honestly if a connection is not possible on your current plan." }
     ],
-    relatedProjects: ["hussain-trade-signals-bot", "cherryflows"]
+    relatedProjects: ["copypaste-chat", "cherryflows"]
   },
   {
     id: "performance-optimization",
@@ -151,9 +151,9 @@ export const serviceDetails = [
   },
   {
     id: "digital-products",
-    metaTitle: "Custom Web Application and Dashboard Development | Hussain Web Solutions",
+    metaTitle: "SaaS Management System and Dashboard Development | Hussain Web Solutions",
     metaDescription: "Custom web application development by Hussain Web Solutions: dashboards, CRM and ERP modules, booking systems, calculators and business portals with role-based access and tested releases.",
-    heading: "Custom web applications and dashboards for real business workflows",
+    heading: "SaaS management systems and dashboards for real business workflows",
     intro: [
       "Hussain Web Solutions builds custom web applications when spreadsheets and off-the-shelf tools stop fitting: admin dashboards, CRM and ERP modules, booking and order systems, customer portals and calculators. Scope is agreed module by module, and a module counts as complete only when it is implemented and tested, not when a screen exists.",
       "Applications are built with separate development and production data, role-based access, input validation and documented database schema. Releases are tested before deployment, and handover includes accounts, monthly costs, backup steps and a short operating guide."
@@ -176,6 +176,6 @@ export const serviceDetails = [
       { q: "What will hosting and database cost each month?", a: "It depends on users, data and features. Hussain Web Solutions chooses the stack by your monthly cost and free-plan limits, and documents expected hosting, database and API costs before building." },
       { q: "Is my business data safe during development?", a: "Development and production data are kept separate, real customer data is never used for testing, access is role-based, and backups are part of the handover." }
     ],
-    relatedProjects: ["unique-match-maker", "at-brand", "hussain-trade-signals-bot"]
+    relatedProjects: ["unique-match-maker", "rainbow-factory", "at-brand"]
   }
 ];

@@ -12,8 +12,8 @@ const Services = () => {
   return (
     <div className="py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO 
-        title="WordPress Shopify and AI Automation Services | Hussain Web Solutions"
-        description="Hussain Web Solutions agency services: WordPress, WooCommerce, Shopify, React web applications, ERP and CRM systems, AI automation and technical SEO for international businesses."
+        title="WordPress Shopify WooCommerce SaaS AI Automation Services | Hussain Web Solutions"
+        description="WordPress, WooCommerce, Shopify, SaaS management systems, React dashboards, WhatsApp and n8n AI automation, landing pages and redesign for small businesses and agencies."
         canonical="https://hussain-web-solutions.vercel.app/services"
         jsonLd={{"@context":"https://schema.org","@type":"ItemList",name:"Hussain Web Solutions services",itemListElement:services.map((s,i)=>({"@type":"ListItem",position:i+1,item:{"@type":"Service",name:s.title,description:s.description,provider:{"@type":"ProfessionalService",name:"Hussain Web Solutions",url:"https://hussain-web-solutions.vercel.app/"},areaServed:["Pakistan","United Arab Emirates","Saudi Arabia","United Kingdom","United States","Canada","Australia","Europe"],url:`https://hussain-web-solutions.vercel.app/services/${s.id}`}}))}}
       />
@@ -24,7 +24,7 @@ const Services = () => {
             <span>Websites, stores and automation</span>
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold text-white mb-4 tracking-tight">
-            WordPress, Shopify and AI automation services
+            WordPress, Shopify, WooCommerce, SaaS and AI automation services
           </h1>
           <p className="text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
             Agency delivery for growing businesses: business websites, WooCommerce and Shopify stores, React web applications, ERP and CRM systems, and automation for enquiries, orders and follow up.

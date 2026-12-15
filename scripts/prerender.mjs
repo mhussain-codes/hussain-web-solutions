@@ -11,13 +11,13 @@ const template = readFileSync(join(root, 'dist/index.html'), 'utf-8');
 const SITE = 'https://hussain-web-solutions.vercel.app';
 
 const routes = [
-  ['/', 'Hussain Web Solutions | Web Development, Shopify and AI Automation Agency', 'Hussain Web Solutions is a web development agency for WordPress, WooCommerce, Shopify, custom web applications and AI automation across Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe.'],
-  ['/work', 'Our Work | Web Development Projects | Hussain Web Solutions', 'Explore Hussain Web Solutions projects: Shopify storefronts, WordPress websites, React web platforms, e-commerce stores and AI automation systems for international businesses.'],
-  ['/services', 'WordPress Shopify and AI Automation Services | Hussain Web Solutions', 'Hussain Web Solutions agency services: WordPress, WooCommerce, Shopify, React web applications, ERP and CRM systems, AI automation and technical SEO for international businesses.'],
+  ['/', 'WordPress & Shopify Developer | WooCommerce, SaaS & AI Automation | Hussain Web Solutions', 'Founder-led Hussain Web Solutions builds WordPress, Shopify and WooCommerce websites, SaaS management systems, dashboards and AI automation for small businesses and white-label agency partners.'],
+  ['/work', 'Selected Work | WordPress Shopify SaaS Projects | Hussain Web Solutions', 'Selected work: TimeCraft Shopify demo theme, AT Brand, CherryFlows, Unique Match Maker, Rainbow Factory, CopyPaste Chat and Aleeza demo.'],
+  ['/services', 'WordPress Shopify WooCommerce SaaS AI Automation Services | Hussain Web Solutions', 'WordPress, WooCommerce, Shopify, SaaS management systems, React dashboards, WhatsApp and n8n AI automation for small businesses and agencies.'],
   ['/markets', 'Web Development Agency for Pakistan UAE Saudi UK USA Canada Australia Europe | Hussain Web Solutions', 'Hussain Web Solutions delivers WordPress, Shopify, WooCommerce, custom web applications and AI automation remotely for businesses in Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe.'],
-  ['/about', 'About Hussain Web Solutions | Web Development and AI Automation Agency', 'About Hussain Web Solutions, a web development, e-commerce and AI automation agency led by Hussain Awan, serving Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe.'],
+  ['/about', 'About Hussain Web Solutions | Founder, WordPress & Shopify Developer', 'About founder Hussain Awan and Hussain Web Solutions: WordPress, Shopify, WooCommerce, SaaS dashboards and AI automation.'],
   ['/faq', 'Frequently Asked Questions | Hussain Web Solutions', 'Common questions about working with Hussain Web Solutions: web development, Shopify and WordPress timelines, pricing, AI automation and support.'],
-  ['/contact', 'Contact Hussain Web Solutions | Start a Web or AI Automation Project', 'Contact Hussain Web Solutions for WordPress, WooCommerce, Shopify, custom web applications or practical AI automation.'],
+  ['/contact', 'Contact Hussain Web Solutions | DM WEBSITE', 'DM WEBSITE with your goal and platform for WordPress, Shopify, WooCommerce, SaaS or AI automation work.'],
   ['/book-meeting', 'Book a Meeting with Hussain Awan | Hussain Web Solutions', 'Book a meeting with Hussain Awan for WordPress, WooCommerce, Shopify or AI automation work. Choose your date, time and timezone.'],
   ['/privacy-policy', 'Privacy Policy | Hussain Web Solutions', 'How Hussain Web Solutions handles contact form and portfolio assistant information.'],
   ['/terms', 'Terms & Conditions | Hussain Web Solutions', 'Terms for using the Hussain Web Solutions website and agreeing web development services.'],
@@ -35,6 +35,17 @@ for (const id of projectIds) {
 }
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+
+// Service detail ids and metadata parsed from source the same way.
+const servicesSource = readFileSync(join(root, 'src/data/serviceDetails.js'), 'utf-8');
+const serviceIds = [...servicesSource.matchAll(/id:\s*"([a-z0-9-]+)"/g)].map((m) => m[1]);
+for (const id of serviceIds) {
+  const block = servicesSource.slice(servicesSource.indexOf(`id: "${id}"`));
+  const metaTitle = block.match(/metaTitle:\s*"([^"]*)"/)?.[1];
+  const metaDescription = block.match(/metaDescription:\s*"([^"]*)"/)?.[1];
+  if (!metaTitle || !metaDescription) throw new Error('Missing meta for service ' + id);
+  routes.push([`/services/${id}`, metaTitle, metaDescription]);
+}
 
 let count = 0;
 for (const [path, title, description] of routes) {

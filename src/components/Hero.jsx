@@ -44,7 +44,7 @@ const Hero = () => {
           >
             <Sparkles className="text-[#E5E0F0] mr-[10px] h-4 w-4 shrink-0" />
             <span className="Welcome-text text-[13px] font-bold tracking-wide">
-              Hussain Web Solutions | Web Development Agency
+              Founder, Hussain Web Solutions | Build. Automate. Grow.
             </span>
           </motion.div>
 
@@ -54,11 +54,10 @@ const Hero = () => {
             className="flex flex-col gap-3 mt-4 text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#F8F7FF] tracking-tight leading-[1.15]"
           >
             <span>
-              Websites and online stores that help{' '}
+              WordPress, Shopify, WooCommerce, SaaS and AI automation for{' '}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#C084FC] to-[#67E8F9]">
-                small businesses grow
+                small businesses and agencies
               </span>{' '}
-              online.
             </span>
           </motion.h1>
 
@@ -67,7 +66,7 @@ const Hero = () => {
             variants={slideInFromLeft(0.8)}
             className="text-base sm:text-lg text-[#D6D1E2] my-4 max-w-[580px] leading-relaxed font-medium"
           >
-            Hussain Web Solutions builds WordPress and WooCommerce websites, Shopify stores, custom web applications and practical AI automation for businesses in Pakistan, the UAE, Saudi Arabia, the UK, USA, Canada, Australia and Europe.
+            Websites, stores and dashboards that are easy to use, easy to manage and built around one clear customer action.
           </motion.p>
 
           {/* CTA Button */}
@@ -85,11 +84,11 @@ const Hero = () => {
               rel="noreferrer noopener"
               className="py-3 px-6 text-sm text-white bg-black/55 backdrop-blur-md hover:text-white border border-white/25 hover:border-purple-300/70 rounded-lg transition-all"
             >
-              Start a project
+              DM "WEBSITE"
             </a>
           </motion.div>
           <motion.ul variants={slideInFromLeft(1.1)} className="flex flex-wrap gap-2 pt-2 text-xs text-[#E5E0F0]" aria-label="Core services">
-            {['WordPress & WooCommerce','Shopify stores','WhatsApp & n8n automation','React web apps'].map(s => <li key={s} className="rounded-full border border-white/20 bg-black/55 backdrop-blur-md px-3 py-1.5 text-[#E5E0F0]">{s}</li>)}
+            {['WordPress & WooCommerce','Shopify stores','SaaS dashboards','WhatsApp & n8n automation','AI automation'].map(s => <li key={s} className="rounded-full border border-white/20 bg-black/55 backdrop-blur-md px-3 py-1.5 text-[#E5E0F0]">{s}</li>)}
           </motion.ul>
         </div>
 
@@ -100,7 +99,7 @@ const Hero = () => {
         >
           <img
             src="/hero-bg.svg"
-            alt="WordPress Shopify WooCommerce React and AI automation technologies"
+            alt="WordPress Shopify WooCommerce SaaS dashboard and AI automation services"
             width={620}
             height={620}
             draggable={false}

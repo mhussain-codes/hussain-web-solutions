@@ -43,10 +43,10 @@ export const services = [
   },
   {
     id: "digital-products",
-    title: "Custom Web Applications",
-    category: "Product Engineering",
-    description: "Custom web tools, profile platforms, calculators and dashboards built for clear everyday use.",
+    title: "SaaS Management Systems & Dashboards",
+    category: "SaaS and Dashboards",
+    description: "SaaS management systems for school, hospital, shop and business teams with multi-user dashboard, reports, subscription and billing flows.",
     icon: Cpu,
-    deliverables: ["Component-driven UI systems", "Real-time state & API integration", "Intuitive user workflows", "Cloud deployment setup"]
+    deliverables: ["School, hospital and shop systems", "Multi-user dashboard and roles", "Dashboard reports and exports", "Subscription and billing flows"]
   }
 ];

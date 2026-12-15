@@ -143,8 +143,8 @@ const Booking = () => {
   return (
     <div className="py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO
-        title="Book a Meeting with Hussain Awan | Hussain Web Solutions"
-        description="Book a meeting with Hussain Awan for WordPress, WooCommerce, Shopify or AI automation work. Choose your date, time and timezone."
+        title="Book a Meeting | Hussain Web Solutions"
+        description="Book a meeting for WordPress, Shopify, WooCommerce, SaaS dashboard or AI automation work."
         canonical="https://hussain-web-solutions.vercel.app/book-meeting"
       />
       <Reveal>

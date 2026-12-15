@@ -8,17 +8,17 @@ const resolveImage = (img, id) => {
     return img;
   }
   const fallbackMap = {
-    'at-brand': '/images/at-brand.png',
-    'unique-match-maker': '/images/unique-match-maker.png',
-    'hussain-trade-signals-bot': '/images/trade-signals.png',
-    'trade-signals': '/images/trade-signals.png',
-    'timecraft-shopify-theme': '/images/timecraft.png',
-    'timecraft': '/images/timecraft.png',
-    'cherryflows': '/images/cherryflows.png',
-    'skillpathhub': '/images/skillpathhub.png',
-    'aqua-life': '/images/aqua-life.png',
+    'at-brand': '/images/at-brand.webp',
+    'unique-match-maker': '/images/unique-match-maker.webp',
+    'hussain-trade-signals-bot': '/images/trade-signals.webp',
+    'trade-signals': '/images/trade-signals.webp',
+    'timecraft-shopify-theme': '/images/timecraft.webp',
+    'timecraft': '/images/timecraft.webp',
+    'cherryflows': '/images/cherryflows.webp',
+    'skillpathhub': '/images/skillpathhub.webp',
+    'aqua-life': '/images/aqua-life.webp',
   };
-  return fallbackMap[id] || '/images/at-brand.png';
+  return fallbackMap[id] || '/images/at-brand.webp';
 };
 
 const ProjectCard = ({ project, index = 0, isFeatured = false }) => {

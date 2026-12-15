@@ -2,32 +2,16 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { ExternalLink, Globe, ChevronLeft, ChevronRight, Sparkles, Layers } from 'lucide-react';
 import { useContent } from '../context/ContentContext';
-import timecraftFullImg from '../assets/images/timecraft-full.png';
-import uniqueMatchFullImg from '../assets/images/unique-match-maker-full.png';
+import timecraftFullImg from '../assets/images/timecraft-full.webp';
+import uniqueMatchFullImg from '../assets/images/unique-match-maker-full.webp';
 
 // Safe image resolver to ensure images always load
 const resolveImage = (img, id) => {
-  if (id === 'timecraft-shopify-theme' || id === 'timecraft') {
-    return timecraftFullImg || '/images/timecraft-full.png';
-  }
-  if (id === 'unique-match-maker') {
-    return uniqueMatchFullImg || '/images/unique-match-maker-full.png';
-  }
-  if (typeof img === 'string' && (img.startsWith('http') || img.startsWith('data:') || img.startsWith('/'))) {
-    return img;
-  }
-  const fallbackMap = {
-    'timecraft-shopify-theme': timecraftFullImg || '/images/timecraft-full.png',
-    'timecraft': timecraftFullImg || '/images/timecraft-full.png',
-    'unique-match-maker': uniqueMatchFullImg || '/images/unique-match-maker-full.png',
-    'at-brand': '/images/at-brand.png',
-    'hussain-trade-signals-bot': '/images/trade-signals.png',
-    'trade-signals': '/images/trade-signals.png',
-    'cherryflows': '/images/cherryflows.png',
-    'skillpathhub': '/images/skillpathhub.png',
-    'aqua-life': '/images/aqua-life.png',
-  };
-  return fallbackMap[id] || '/images/at-brand.png';
+  if (id === 'timecraft-shopify-theme') return timecraftFullImg;
+  if (id === 'unique-match-maker') return uniqueMatchFullImg;
+  if (typeof img === 'string' && (img.startsWith('http') || img.startsWith('data:') || img.startsWith('/'))) return img;
+  const fallbackMap = {'at-brand':'/images/at-brand.webp','cherryflows':'/images/cherryflows.webp','rainbow-factory':'/images/rainbow-factory.webp','copypaste-chat':'/images/copypaste-chat.webp','aleeza-designer-demo':'/images/aleeza-designer-demo.webp'};
+  return fallbackMap[id] || '/images/at-brand.webp';
 };
 
 const Projects = () => {
@@ -36,101 +20,12 @@ const Projects = () => {
   const [activeCarouselIdx, setActiveCarouselIdx] = useState(0);
 
   // Predefined high-fidelity outlines matching the style in the user's sample image
-  const projectOutlines = {
-    'at-brand': "A mobile-first custom e-commerce storefront for AT Brand men's clothing in Pakistan, built with React and Node.js, with product categories, custom stitching, WhatsApp ordering and an admin panel.",
-    'unique-match-maker': "A modern community matrimonial and candidate profile discovery web application built with clean frontend architecture. Engineered using React 19, Vite, and Tailwind CSS, it features dynamic multi-criteria matchmaking filters, structured bio-data cards, and responsive profile UI. The application provides families and candidates with an intuitive, private, and clear platform for profile discovery.",
-    'hussain-trade-signals-bot': "An automated financial analytics and trading signal platform integrating live crypto and market data feeds. Engineered with real-time technical indicator calculation algorithms, automated alert routing to Telegram and WhatsApp, and interactive risk-to-reward ratio calculators. The dashboard delivers market information in a clear dashboard to traders in a clear dashboard.",
-    'timecraft-shopify-theme': "A bespoke Shopify storefront demonstration crafted for luxury watchmakers and heritage lifestyle retailers. Built with custom Shopify Liquid sections, high-resolution product showcase zooms, dynamic slide-out cart drawers, and clear product and cart journeys. Tailored to demonstrate practical speed optimization, variant switching, and luxury brand storytelling.",
-    'cherryflows': "A responsive business website built for CherryFlows, an AI Automation agency helping organizations streamline workflows. Built with customized WordPress and Elementor architectures, it integrates appointment booking engines, interactive service tiers, and service enquiry pages for service enquiries.",
-    'skillpathhub': "An interactive course and skills roadmap web portal designed for digital learners and educators. Built with responsive layout structures, organized curriculum roadmaps, and clear navigation to help students track skill progression and career milestones with clarity.",
-    'aqua-life': "A sustainable industrial water filtration corporate platform engineered for business service presentation and technical equipment showcasing. Features structured engineering specifications, responsive product galleries, and streamlined inquiry routing for business customers."
-  };
+  const projectOutlines = {};
 
   // All 7 projects with resolved images and comprehensive outlines
-  const rawProjects = (projects && projects.length > 0 ? projects : [
-    {
-      id: 'timecraft-shopify-theme',
-      name: 'Timecraft – Luxury Watchmaker Shopify Theme',
-      badge: 'Shopify Storefront',
-      category: 'E-Commerce',
-      description: projectOutlines['timecraft-shopify-theme'],
-      image: '/images/timecraft-full.png',
-      url: 'https://mhussain-codes.github.io/timecraft-shopify-theme/demo-preview/',
-      technologies: ['Shopify', 'Liquid', 'Cart Drawer', 'Performance']
-    },
-    {
-      id: 'unique-match-maker',
-      name: 'Unique Match Maker – Interactive Web Application',
-      badge: 'React Web App',
-      category: 'Web Applications',
-      description: projectOutlines['unique-match-maker'],
-      image: '/images/unique-match-maker-full.png',
-      url: 'https://unique-match-maker.vercel.app/',
-      technologies: ['React 19', 'Vite', 'Tailwind CSS', 'Responsive UI']
-    },
-    {
-      id: 'hussain-trade-signals-bot',
-      name: 'Hussain Trade Signals – Fintech Bot & Analytics',
-      badge: 'Fintech & Automation',
-      category: 'Automation',
-      description: projectOutlines['hussain-trade-signals-bot'],
-      image: '/images/trade-signals.png',
-      url: 'https://hussaintradesignalsbot.netlify.app/',
-      technologies: ['React', 'Financial APIs', 'Telegram Alerts', 'Automation']
-    },
-    {
-      id: 'cherryflows',
-      name: 'CherryFlows – AI Automation Agency Portal',
-      badge: 'Agency Website',
-      category: 'Corporate',
-      description: projectOutlines['cherryflows'],
-      image: '/images/cherryflows.png',
-      url: 'https://cherryflows.com/',
-      technologies: ['WordPress', 'Elementor Pro', 'Booking Engine']
-    },
-    {
-      id: 'at-brand',
-      name: 'AT Brand – Modern E-Commerce Storefront',
-      badge: 'Custom E-Commerce Store',
-      category: 'E-Commerce',
-      description: projectOutlines['at-brand'],
-      image: '/images/at-brand.png',
-      url: 'https://atbrand.store',
-      technologies: ['React', 'Node.js', 'Express', 'E-Commerce']
-    },
-    {
-      id: 'skillpathhub',
-      name: 'SkillPathHub – Digital Learning Platform',
-      badge: 'Education Platform',
-      category: 'Web Applications',
-      description: projectOutlines['skillpathhub'],
-      image: '/images/skillpathhub.png',
-      url: 'https://sandybrown-gaur-200812.hostingersite.com/',
-      technologies: ['React', 'WordPress', 'LMS Engine', 'Responsive']
-    },
-    {
-      id: 'aqua-life',
-      name: 'Aqua Life – Environmental Corporate Platform',
-      badge: 'Corporate Website',
-      category: 'Corporate',
-      description: projectOutlines['aqua-life'],
-      image: '/images/aqua-life.png',
-      url: 'https://paleturquoise-coyote-717141.hostingersite.com/',
-      technologies: ['Web Design', 'B2B Lead Flow', 'Tailwind CSS']
-    }
-  ]);
+  const rawProjects = (projects && projects.length > 0 ? projects : []);
 
-  // Ensure Timecraft and Unique Match Maker are always top 2 featured projects
-  const sortedProjects = [...rawProjects].sort((a, b) => {
-    const priority = {
-      'timecraft-shopify-theme': 1,
-      'timecraft': 1,
-      'unique-match-maker': 2
-    };
-    const pA = priority[a.id] || 99;
-    const pB = priority[b.id] || 99;
-    return pA - pB;
-  });
+  const sortedProjects = [...rawProjects];
 
   const allProjects = sortedProjects.map(p => ({
     ...p,
@@ -174,7 +69,7 @@ const Projects = () => {
           Agency Work
         </h2>
         <p className="text-sm sm:text-base text-gray-400 max-w-2xl mx-auto mt-3">
-          WordPress, WooCommerce, Shopify, React and practical automation projects.
+          TimeCraft demo theme, ecommerce, WordPress, React, marketplace, web app and booking demo work.
         </p>
       </motion.div>
 
@@ -310,7 +205,7 @@ const Projects = () => {
 
         {/* Filter Pills */}
         <div className="flex flex-wrap items-center gap-2 mb-8">
-          {['All', 'E-Commerce', 'Web Applications', 'Automation', 'Corporate'].map(cat => (
+          {['All', 'E-Commerce', 'Web Applications', 'Corporate'].map(cat => (
             <button
               key={cat}
               onClick={() => { setFilter(cat); setActiveCarouselIdx(0); }} aria-pressed={filter === cat}
@@ -363,7 +258,7 @@ const Projects = () => {
 
                   {/* Micro hover indicator badge */}
                   <div className="absolute bottom-2.5 left-2.5 z-10 px-2 py-0.5 rounded-md bg-black/75 backdrop-blur-sm border border-white/10 text-[9px] text-purple-200 pointer-events-none transition-opacity duration-300 group-hover:opacity-20 flex items-center gap-1">
-                    <span>🖱️ Hover to scroll</span>
+                    <span>Hover to preview</span>
                   </div>
                 </div>
 

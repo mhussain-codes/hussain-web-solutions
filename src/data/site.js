@@ -2,13 +2,13 @@ export const siteInfo = {
   businessName: "Hussain Web Solutions",
   shortName: "HWS",
   founder: "Hussain Awan (M. Hussain)",
-  positioning: "Full-Stack Software Development | Enterprise ERP | AI Automation | Digital Growth",
+  positioning: "Founder, Hussain Web Solutions | WordPress & Shopify Developer | WooCommerce, SaaS & AI Automation",
   tagline: "Build. Automate. Grow.",
-  description: "Hussain Web Solutions is a web development, e-commerce and AI automation agency led by Hussain Awan, serving Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe.",
+  description: "Hussain Web Solutions builds WordPress, Shopify and WooCommerce websites, SaaS management systems, dashboards and AI automation for small businesses and agencies.",
   contact: {
     whatsapp: "+92 325 5269 507",
     whatsappLink: "https://wa.me/923255269507",
-    defaultMessage: "Hi Hussain, I found Hussain Web Solutions and I'd like to discuss a website or automation project.",
+    defaultMessage: "WEBSITE - Hi Hussain, my goal is: . My platform is: .",
     linkedin: "https://www.linkedin.com/in/hussain-awan-b64314282/",
     facebook: "https://www.facebook.com/share/19oD9ePT1J/",
     instagram: "https://www.instagram.com/hussainxwebsolutions/",
@@ -18,7 +18,7 @@ export const siteInfo = {
     location: "Remote / Available Globally"
   },
   seo: {
-    title: "Hussain Web Solutions | Web Development, Shopify and AI Automation Agency",
-    description: "Hussain Web Solutions agency: WordPress, WooCommerce, Shopify, custom web applications, ERP and CRM systems and AI automation for international businesses."
+    title: "WordPress & Shopify Developer | WooCommerce, SaaS & AI Automation | Hussain Web Solutions",
+    description: "Founder-led Hussain Web Solutions builds WordPress, Shopify and WooCommerce websites, SaaS dashboards and AI automation for small businesses and white-label agency partners."
   }
 };

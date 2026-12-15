@@ -4,14 +4,14 @@ import { projects as defaultProjects } from '../data/projects';
 import { services as defaultServices } from '../data/services';
 import { faq as defaultFaq } from '../data/faq';
 
-const STORAGE_KEY = 'hws_site_content_v5';
+const STORAGE_KEY = 'hws_site_content_v7';
 
 const defaultHeroData = {
-  statusBadge: "Hussain Web Solutions | Web Development Agency",
+  statusBadge: "Founder, Hussain Web Solutions | Build. Automate. Grow.",
   headlinePart1: "WordPress Shopify and",
   headlineGradient: "AI Automation.",
-  subheading: "Hussain Web Solutions builds business websites, WooCommerce and Shopify stores, custom web applications and practical AI automation for growing brands.",
-  description: "A full-stack software, e-commerce and AI automation agency serving clients in Pakistan, the UAE, Saudi Arabia, the UK, USA, Canada, Australia and Europe.",
+  subheading: "WordPress, Shopify, WooCommerce, SaaS dashboards and AI automation for small businesses and agencies.",
+  description: "Websites, stores and dashboards for small businesses, plus white-label delivery for digital agencies.",
   locationText: "Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe",
   quickContactText: "Direct WhatsApp Communication"
 };
@@ -46,8 +46,8 @@ const defaultProcessSteps = [
 const defaultAboutData = {
   tagline: "Pragmatic Web Engineering & Conversion Focus",
   paragraphs: [
-    "Hussain Web Solutions is a web development, e-commerce and AI automation agency led by founder Hussain Awan. The agency brings together full-stack development, WordPress and Shopify delivery, ERP and CRM thinking, SEO and growth support in one accountable process.",
-    "Our delivery standard is practical: research first, clear scope, mobile-first design, secure development, tested releases and honest reporting. From Shopify Liquid storefronts to React dashboards and business systems, every build is planned around measurable business value.",
+    "Hussain Web Solutions is led by founder Hussain Awan, a WordPress and Shopify developer building WooCommerce stores, SaaS management systems, dashboards and AI automation for small businesses and agency partners.",
+    "Delivery is practical: research first, clear scope, mobile-first design, secure development, tested releases and honest reporting.",
     "Beyond websites, Hussain Web Solutions builds AI, WhatsApp and n8n automation for enquiries, lead follow up, reporting and everyday operations, with human approval kept where money, customers or commitments are involved."
   ],
   skills: [

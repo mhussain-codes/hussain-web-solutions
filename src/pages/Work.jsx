@@ -13,8 +13,8 @@ const Work = () => {
   return (
     <div className="py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO 
-        title="Our Work | Web Development Projects | Hussain Web Solutions"
-        description="Explore Hussain Web Solutions projects: Shopify storefronts, WordPress websites, React web platforms, e-commerce stores and AI automation systems for international businesses."
+        title="Selected Work | WordPress Shopify SaaS Projects | Hussain Web Solutions"
+        description="Selected Hussain Web Solutions work: TimeCraft Shopify demo theme, AT Brand, CherryFlows, Unique Match Maker, Rainbow Factory, CopyPaste Chat and Aleeza demo."
         canonical="https://hussain-web-solutions.vercel.app/work"
       />
       
