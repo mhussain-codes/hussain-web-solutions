@@ -58,18 +58,12 @@ const Header = () => {
           className="flex items-center gap-2.5 group cursor-pointer"
         >
           <img
-            src="/logo.png"
-            alt="Hussain Web Solutions logo"
-            className="w-10 h-10 object-contain cursor-pointer transition-transform group-hover:scale-110 filter drop-shadow-[0_0_12px_rgba(168,85,247,0.5)]"
+            src="/logo-header.png"
+            alt="Hussain Web Solutions Digital Agency, Build. Automate. Grow."
+            width={900}
+            height={261}
+            className="h-14 sm:h-[58px] w-auto max-w-[210px] sm:max-w-[240px] object-contain cursor-pointer transition-transform duration-200 group-hover:scale-[1.03]"
           />
-          <div className="flex flex-col">
-            <span className="font-extrabold text-white tracking-tight text-sm sm:text-base group-hover:text-purple-300 transition-colors">
-              Hussain Web Solutions
-            </span>
-            <span className="text-[10px] text-purple-400 font-medium tracking-wide uppercase hidden sm:block">
-              Hussain Web Solutions
-            </span>
-          </div>
         </Link>
 
         {/* Center Pill Navigation for Hussain's Pages */}
