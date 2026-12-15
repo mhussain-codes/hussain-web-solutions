@@ -2,16 +2,16 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { ExternalLink, Globe, ChevronLeft, ChevronRight, Sparkles, Layers } from 'lucide-react';
 import { useContent } from '../context/ContentContext';
-import timecraftFullImg from '../assets/images/timecraft-full.webp';
-import uniqueMatchFullImg from '../assets/images/unique-match-maker-full.webp';
+import timecraftFullImg from '../assets/images/timecraft-full-20261216.webp';
+import uniqueMatchFullImg from '../assets/images/unique-match-maker-full-20261216.webp';
 
 // Safe image resolver to ensure images always load
 const resolveImage = (img, id) => {
   if (id === 'timecraft-shopify-theme') return timecraftFullImg;
   if (id === 'unique-match-maker') return uniqueMatchFullImg;
   if (typeof img === 'string' && (img.startsWith('http') || img.startsWith('data:') || img.startsWith('/'))) return img;
-  const fallbackMap = {'at-brand':'/images/at-brand.webp','cherryflows':'/images/cherryflows.webp','rainbow-factory':'/images/rainbow-factory.webp','copypaste-chat':'/images/copypaste-chat.webp','aleeza-designer-demo':'/images/aleeza-designer-demo.webp'};
-  return fallbackMap[id] || '/images/at-brand.webp';
+  const fallbackMap = {'at-brand':'/images/at-brand-20261216.webp','cherryflows':'/images/cherryflows-20261216.webp','rainbow-factory':'/images/rainbow-factory-20261216.webp','copypaste-chat':'/images/copypaste-chat-20261216.webp','aleeza-designer-demo':'/images/aleeza-designer-demo-20261216.webp'};
+  return fallbackMap[id] || '/images/at-brand-20261216.webp';
 };
 
 const Projects = () => {

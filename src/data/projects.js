@@ -1,10 +1,10 @@
-import cherryflowsImg from '../assets/images/cherryflows.webp';
-import atBrandImg from '../assets/images/at-brand.webp';
-import uniqueMatchImg from '../assets/images/unique-match-maker.webp';
-import timecraftImg from '../assets/images/timecraft.webp';
-import rainbowImg from '../assets/images/rainbow-factory.webp';
-import copypasteImg from '../assets/images/copypaste-chat.webp';
-import aleezaImg from '../assets/images/aleeza-designer-demo.webp';
+import cherryflowsImg from '../assets/images/cherryflows-20261216.webp';
+import atBrandImg from '../assets/images/at-brand-20261216.webp';
+import uniqueMatchImg from '../assets/images/unique-match-maker-20261216.webp';
+import timecraftImg from '../assets/images/timecraft-20261216.webp';
+import rainbowImg from '../assets/images/rainbow-factory-20261216.webp';
+import copypasteImg from '../assets/images/copypaste-chat-20261216.webp';
+import aleezaImg from '../assets/images/aleeza-designer-demo-20261216.webp';
 
 export const projects = [
   { id:"timecraft-shopify-theme", name:"TimeCraft Shopify Demo Theme", metaTitle:"TimeCraft Shopify Demo Theme | Shopify Developer Portfolio", metaDescription:"TimeCraft is a Shopify demo theme by Hussain Web Solutions with Liquid sections, product pages, cart drawer and mobile-first storefront design. It is a demo, not a client store.", alt:"TimeCraft Shopify demo theme storefront by Hussain Web Solutions", url:"https://timecraftdemo.vercel.app/", category:"E-Commerce", badge:"Shopify Demo Theme", featured:true, image:timecraftImg, description:"A Shopify demo theme for a luxury watch storefront, with clear product pages, cart and checkout journey.", overview:"TimeCraft is a Shopify demo theme created to show storefront design and buying journey. It is not a live client store.", purpose:"To demonstrate Shopify theme design, product presentation and mobile shopping flow.", solution:"Built modular storefront sections, product showcases, cart drawer and responsive typography for a premium watch demo.", features:["Shopify demo theme sections","Mobile product pages","Cart drawer and checkout journey","Clear demo labelling"], technologies:["Shopify","Liquid","JavaScript","E-Commerce"] },

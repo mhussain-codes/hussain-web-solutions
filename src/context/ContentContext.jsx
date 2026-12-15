@@ -4,7 +4,7 @@ import { projects as defaultProjects } from '../data/projects';
 import { services as defaultServices } from '../data/services';
 import { faq as defaultFaq } from '../data/faq';
 
-const STORAGE_KEY = 'hws_site_content_v7';
+const STORAGE_KEY = 'hws_site_content_v8';
 
 const defaultHeroData = {
   statusBadge: "Founder, Hussain Web Solutions | Build. Automate. Grow.",
