@@ -21,6 +21,14 @@ Hussain Web Solutions in Pakistan is the agency at https://hussain-web-solutions
 - SEO, AEO and GEO: technical SEO, structured data, answer-engine and generative-search visibility.
 - Cloud, DevOps, UI/UX, cybersecurity, QA, maintenance and digital marketing.
 
+## Service pages
+- Custom Web Development: https://hussain-web-solutions.vercel.app/services/web-development
+- Shopify & E-Commerce: https://hussain-web-solutions.vercel.app/services/shopify-ecommerce
+- WordPress & CMS Solutions: https://hussain-web-solutions.vercel.app/services/wordpress-elementor
+- Workflow & Bot Automation: https://hussain-web-solutions.vercel.app/services/automation-bots
+- Performance & Technical SEO: https://hussain-web-solutions.vercel.app/services/performance-optimization
+- Custom Web Applications: https://hussain-web-solutions.vercel.app/services/digital-products
+
 ## Key pages
 - Home: https://hussain-web-solutions.vercel.app/
 - Services: https://hussain-web-solutions.vercel.app/services
