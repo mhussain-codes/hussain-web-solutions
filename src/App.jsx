@@ -8,6 +8,7 @@ import { ContentProvider } from './context/ContentContext';
 const Home = lazy(() => import('./pages/Home'));
 const Work = lazy(() => import('./pages/Work'));
 const Services = lazy(() => import('./pages/Services'));
+const ServiceDetails = lazy(() => import('./pages/ServiceDetails'));
 const About = lazy(() => import('./pages/About'));
 const FAQ = lazy(() => import('./pages/FAQ'));
 const Contact = lazy(() => import('./pages/Contact'));
@@ -37,6 +38,7 @@ function App() {
               <Route path="work" element={<Work />} />
               <Route path="work/:id" element={<ProjectDetails />} />
               <Route path="services" element={<Services />} />
+              <Route path="services/:id" element={<ServiceDetails />} />
               <Route path="markets" element={<Markets />} />
               <Route path="about" element={<About />} />
               <Route path="faq" element={<FAQ />} />

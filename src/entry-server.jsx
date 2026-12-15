@@ -5,6 +5,7 @@ import Layout from './components/Layout';
 import Home from './pages/Home';
 import Work from './pages/Work';
 import Services from './pages/Services';
+import ServiceDetails from './pages/ServiceDetails';
 import About from './pages/About';
 import FAQ from './pages/FAQ';
 import Contact from './pages/Contact';
@@ -27,6 +28,7 @@ export function render(url) {
             <Route path="work" element={<Work />} />
             <Route path="work/:id" element={<ProjectDetails />} />
             <Route path="services" element={<Services />} />
+            <Route path="services/:id" element={<ServiceDetails />} />
             <Route path="markets" element={<Markets />} />
             <Route path="about" element={<About />} />
             <Route path="faq" element={<FAQ />} />
