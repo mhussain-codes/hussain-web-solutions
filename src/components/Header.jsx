@@ -58,7 +58,7 @@ const Header = () => {
           className="flex items-center gap-2.5 group cursor-pointer"
         >
           <img
-            src="/logo-header.png"
+            src="/logo-header-20261216.webp"
             alt="Hussain Web Solutions Digital Agency, Build. Automate. Grow."
             width={900}
             height={261}

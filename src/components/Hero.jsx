@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Sparkles } from 'lucide-react';
 import { useContent } from '../context/ContentContext';
@@ -6,6 +6,8 @@ import { slideInFromLeft, slideInFromRight, slideInFromTop } from '../lib/motion
 
 const Hero = () => {
   const { heroData, siteInfo } = useContent();
+  const [videoReady,setVideoReady]=useState(false);
+  useEffect(()=>{const t=setTimeout(()=>{if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches) setVideoReady(true)},900);return ()=>clearTimeout(t)},[]);
 
   const handleScrollToProjects = (e) => {
     e.preventDefault();
@@ -17,14 +19,14 @@ const Hero = () => {
     <div id="about-me" className="relative flex flex-col h-full w-full overflow-hidden">
       {/* Cosmic Inverted Black Hole Video Background */}
       <video
-        autoPlay
+        autoPlay preload="none"
         muted
         loop
         playsInline
         aria-hidden="true"
         className="rotate-180 absolute top-[-340px] left-0 w-full h-full object-cover -z-20 pointer-events-none opacity-90"
       >
-        <source src="/videos/blackhole.webm" type="video/webm" />
+        {videoReady && <source src="/videos/blackhole.webm" type="video/webm" />}
       </video>
       {/* Readability overlay only: background unchanged, text stays readable over bright rings */}
       <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-b from-black/75 via-black/55 to-black/35 lg:bg-gradient-to-r lg:from-black/80 lg:via-black/55 lg:to-transparent pointer-events-none" />

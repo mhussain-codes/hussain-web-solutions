@@ -1,11 +1,11 @@
-import React from 'react';
+import React, { Suspense, lazy } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import SEO from '../components/SEO';
 import Hero from '../components/Hero';
-import Skills from '../components/Skills';
-import Encryption from '../components/Encryption';
-import Projects from '../components/Projects';
+const Skills=lazy(()=>import('../components/Skills'));
+const Encryption=lazy(()=>import('../components/Encryption'));
+const Projects=lazy(()=>import('../components/Projects'));
 import ServiceCard from '../components/ServiceCard';
 import { useContent } from '../context/ContentContext';
 
@@ -40,9 +40,7 @@ const Home = () => {
           <div><p className="text-slate-300 leading-relaxed">WordPress, Shopify, WooCommerce, SaaS and AI automation delivery for digital agencies that need a reliable white-label web partner, clear milestones and tested handover.</p><a href={`${siteInfo?.contact?.whatsappLink || 'https://wa.me/923255269507'}?text=${encodeURIComponent('WEBSITE - White-label agency partner enquiry. Goal: . Platform: .')}`} target="_blank" rel="noreferrer noopener" className="btn-primary mt-6">DM "WEBSITE"</a></div>
         </div>
       </section>
-      <Skills />
-      <Encryption />
-      <Projects />
+      <Suspense fallback={null}><Skills /><Encryption /><Projects /></Suspense>
       <section className="py-16 px-4 sm:px-8 max-w-7xl mx-auto w-full" aria-labelledby="home-markets"><div className="cosmic-card p-8 sm:p-12"><h2 id="home-markets" className="text-3xl sm:text-4xl font-extrabold text-white">An agency built for international delivery</h2><p className="text-slate-300 mt-4 max-w-3xl leading-relaxed">Hussain Web Solutions works remotely with businesses in Pakistan, the UAE, Saudi Arabia, the UK, USA, Canada, Australia and Europe. Clear milestones, staging previews, timezone-aware communication and tested handovers keep every project moving without confusion.</p><ul className="flex flex-wrap gap-2 mt-6">{['Pakistan','UAE','Saudi Arabia','United Kingdom','USA','Canada','Australia','Europe'].map(m=><li key={m} className="rounded-full border border-white/15 bg-white/[0.04] px-3 py-1.5 text-sm text-slate-200">{m}</li>)}</ul><Link to="/markets" className="btn-secondary mt-7">See how we serve each market <ArrowRight size={16} aria-hidden="true" /></Link></div></section>
       <section className="py-20 px-4 sm:px-8 max-w-7xl mx-auto w-full" aria-labelledby="home-process">
         <div className="text-center mb-12"><h2 id="home-process" className="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">A simple project process</h2><p className="text-slate-300 mt-4">You always know what is being built, what Hussain needs from you and what happens next.</p></div>

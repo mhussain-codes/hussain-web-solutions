@@ -49,7 +49,7 @@ const Footer = () => {
     <footer className="w-full h-full bg-transparent text-gray-200 border-t border-white/5 py-12 px-6 z-[20] relative">
       <div className="w-full flex flex-col items-center justify-center m-auto max-w-7xl">
         <Link to="/" aria-label="Hussain Web Solutions, go to home page" className="mb-10 flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400 rounded-xl px-2 py-1">
-          <img src="/logo-footer.png" alt="HWS Hussain Web Solutions Digital Agency, Build. Automate. Grow." width={700} height={565} loading="lazy" className="w-52 sm:w-60 h-auto object-contain transition-transform duration-200 group-hover:scale-[1.02]" />
+          <img src="/logo-footer-20261216.webp" alt="HWS Hussain Web Solutions Digital Agency, Build. Automate. Grow." width={700} height={565} loading="lazy" className="w-52 sm:w-60 h-auto object-contain transition-transform duration-200 group-hover:scale-[1.02]" />
         </Link>
         <div className="w-full h-full flex flex-row items-start justify-around flex-wrap gap-10 mb-12">
           {footerData.map((column) => (
