@@ -5,7 +5,7 @@ const SEO=({title,description,canonical,type='website',image,noindex=false,jsonL
  const location=useLocation();
  useEffect(()=>{
   const finalCanonical=canonical||`${SITE}${location.pathname}`;
-  const ogImage=image?(image.startsWith('http')?image:`${SITE}${image.startsWith('/')?image:`/${image}`}`):`${SITE}/og-image.jpg`;
+  const ogImage=image?(image.startsWith('http')?image:`${SITE}${image.startsWith('/')?image:`/${image}`}`):`${SITE}/og-image-20261216.jpg`;
   if(title) document.title=title;
   const set=(attr,key,content)=>{if(!content)return;let el=document.querySelector(`meta[${attr}="${key}"]`);if(!el){el=document.createElement('meta');el.setAttribute(attr,key);document.head.appendChild(el);}el.setAttribute('content',content);};
   set('name','description',description);
