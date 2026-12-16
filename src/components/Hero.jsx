@@ -42,10 +42,10 @@ const Hero = () => {
           {/* Welcome Box */}
           <motion.div
             variants={slideInFromTop}
-            className="Welcome-box py-[8px] px-[14px] border border-cyan-200/70 bg-gradient-to-r from-violet-700/90 via-fuchsia-600/85 to-cyan-600/90 backdrop-blur-md shadow-[0_6px_30px_rgba(168,85,247,0.55)]"
+            className="Welcome-box max-w-full py-[8px] px-[12px] sm:px-[14px] border border-cyan-200/70 bg-gradient-to-r from-violet-700/90 via-fuchsia-600/85 to-cyan-600/90 backdrop-blur-md shadow-[0_6px_30px_rgba(168,85,247,0.55)]"
           >
             <Sparkles className="text-[#E5E0F0] mr-[10px] h-4 w-4 shrink-0" />
-            <span className="Welcome-text text-[13px] font-bold tracking-wide">
+            <span className="Welcome-text text-[11px] leading-snug sm:text-[13px] font-bold tracking-wide whitespace-normal break-words">
               Founder, Hussain Web Solutions | Build. Automate. Grow.
             </span>
           </motion.div>

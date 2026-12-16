@@ -151,7 +151,7 @@ const Contact = () => {
                 <div>
                   <p className="text-xs text-slate-400">LinkedIn Profile</p>
                   <p className="text-sm font-semibold text-white group-hover:text-cyan-300 transition-colors">
-                    Hussain Awan
+                    M Hussain Masood
                   </p>
                 </div>
               </a>

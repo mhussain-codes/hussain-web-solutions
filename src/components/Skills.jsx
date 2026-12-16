@@ -10,13 +10,13 @@ const SKILLS = [
   { name: 'React', image: 'react.png' },
   { name: 'JavaScript', image: 'js.png' },
   { name: 'Tailwind CSS', image: 'tailwind.png' },
-  { name: 'Shopify Liquid', image: 'shopify.svg' },
-  { name: 'SaaS Dashboards', image: 'ai-automation.svg' },
-  { name: 'WhatsApp Automation', image: 'n8n.svg' },
-  { name: 'SEO', image: 'ai-automation.svg' },
+  { name: 'Shopify Liquid', image: 'liquid.svg' },
+  { name: 'SaaS Dashboards', image: 'saas.svg' },
+  { name: 'WhatsApp Automation', image: 'whatsapp.svg' },
+  { name: 'SEO', image: 'seo.svg' },
   { name: 'n8n Automation', image: 'n8n.svg' },
-  { name: 'AI Automation', image: 'ai-automation.svg' },
-  { name: 'Hosting & Deployment', image: 'hostinger.svg' },
+  { name: 'AI Automation', image: 'ai.svg' },
+  { name: 'Hosting & Deployment', image: 'hosting.svg' },
 ];
 
 const Skills = () => (

@@ -15,10 +15,10 @@ const routes = [
   ['/work', 'Selected Work | WordPress Shopify SaaS Projects | Hussain Web Solutions', 'Selected work: TimeCraft Shopify demo theme, AT Brand, CherryFlows, Unique Match Maker, Rainbow Factory, CopyPaste Chat and Aleeza demo.'],
   ['/services', 'WordPress Shopify WooCommerce SaaS AI Automation Services | Hussain Web Solutions', 'WordPress, WooCommerce, Shopify, SaaS management systems, React dashboards, WhatsApp and n8n AI automation for small businesses and agencies.'],
   ['/markets', 'Web Development Agency for Pakistan UAE Saudi UK USA Canada Australia Europe | Hussain Web Solutions', 'Hussain Web Solutions delivers WordPress, Shopify, WooCommerce, custom web applications and AI automation remotely for businesses in Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe.'],
-  ['/about', 'About Hussain Web Solutions | Founder, WordPress & Shopify Developer', 'About founder Hussain Awan and Hussain Web Solutions: WordPress, Shopify, WooCommerce, SaaS dashboards and AI automation.'],
+  ['/about', 'About Hussain Web Solutions | Founder, WordPress & Shopify Developer', 'About founder M Hussain Masood and Hussain Web Solutions: WordPress, Shopify, WooCommerce, SaaS dashboards and AI automation.'],
   ['/faq', 'Frequently Asked Questions | Hussain Web Solutions', 'Common questions about working with Hussain Web Solutions: web development, Shopify and WordPress timelines, pricing, AI automation and support.'],
   ['/contact', 'Contact Hussain Web Solutions | DM WEBSITE', 'DM WEBSITE with your goal and platform for WordPress, Shopify, WooCommerce, SaaS or AI automation work.'],
-  ['/book-meeting', 'Book a Meeting with Hussain Awan | Hussain Web Solutions', 'Book a meeting with Hussain Awan for WordPress, WooCommerce, Shopify or AI automation work. Choose your date, time and timezone.'],
+  ['/book-meeting', 'Book a Meeting with M Hussain Masood | Hussain Web Solutions', 'Book a meeting with M Hussain Masood for WordPress, WooCommerce, Shopify or AI automation work. Choose your date, time and timezone.'],
   ['/privacy-policy', 'Privacy Policy | Hussain Web Solutions', 'How Hussain Web Solutions handles contact form and portfolio assistant information.'],
   ['/terms', 'Terms & Conditions | Hussain Web Solutions', 'Terms for using the Hussain Web Solutions website and agreeing web development services.'],
 ];
@@ -31,7 +31,7 @@ for (const id of projectIds) {
   const block = projectsSource.slice(projectsSource.indexOf(`id: "${id}"`));
   const metaTitle = block.match(/metaTitle:\s*"([^"]*)"/)?.[1];
   const metaDescription = block.match(/metaDescription:\s*"([^"]*)"/)?.[1];
-  routes.push([`/work/${id}`, metaTitle || `${name} | Hussain Awan Portfolio | Hussain Web Solutions`, metaDescription || `View the ${name} project by Hussain Awan. Professional web development by Hussain Web Solutions.`]);
+  routes.push([`/work/${id}`, metaTitle || `${name} | M Hussain Masood Portfolio | Hussain Web Solutions`, metaDescription || `View the ${name} project by M Hussain Masood. Professional web development by Hussain Web Solutions.`]);
 }
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');

@@ -31,7 +31,7 @@ const ProjectCard = ({ project, index = 0, isFeatured = false }) => {
         <div className="fullpage-scroll-box compact-scroll-box relative w-full h-[220px] bg-[#070919] overflow-hidden border-b border-white/[0.06]">
           <img
             src={imgSrc}
-            alt={project.alt || `${project.name} - ${project.badge || project.category} Showcase by Hussain Awan`}
+            alt={project.alt || `${project.name} - ${project.badge || project.category} Showcase by M Hussain Masood`}
             className="scrollable-img"
             loading="lazy" width={800} height={500}
             decoding="async"

@@ -1,6 +1,6 @@
 // Accurate portfolio assistant knowledge for Hussain Web Solutions.
 export const VERIFIED_CONTACTS = {
-  name: "Hussain Awan",
+  name: "M Hussain Masood",
   phone: "+92 325 5269 507",
   whatsappUrl: "https://wa.me/923255269507?text=" + encodeURIComponent("Hi Hussain, I found Hussain Web Solutions and would like to discuss a website, store or automation project."),
   callUrl: "tel:+923255269507",
@@ -28,7 +28,7 @@ export const VERIFIED_SERVICES = [
   { title:"Performance and technical SEO", desc:"Mobile layout, speed basics, headings, metadata, internal links and structured data checks." }
 ];
 const has=(q,...terms)=>terms.some(t=>new RegExp(`(^|[^a-z0-9])${t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}([^a-z0-9]|$)`).test(q));
-const contactText=`You can contact Hussain here:\n\n• **WhatsApp:** [Chat on WhatsApp](${VERIFIED_CONTACTS.whatsappUrl})\n• **Email:** [${VERIFIED_CONTACTS.email}](mailto:${VERIFIED_CONTACTS.email})\n• **Contact form:** [Start a project](/contact)\n• **LinkedIn:** [Hussain Awan](${VERIFIED_CONTACTS.linkedinUrl})\n• **Fiverr:** [hussain5447](${VERIFIED_CONTACTS.fiverrUrl})`;
+const contactText=`You can contact Hussain here:\n\n• **WhatsApp:** [Chat on WhatsApp](${VERIFIED_CONTACTS.whatsappUrl})\n• **Email:** [${VERIFIED_CONTACTS.email}](mailto:${VERIFIED_CONTACTS.email})\n• **Contact form:** [Start a project](/contact)\n• **LinkedIn:** [M Hussain Masood](${VERIFIED_CONTACTS.linkedinUrl})\n• **Fiverr:** [hussain5447](${VERIFIED_CONTACTS.fiverrUrl})`;
 export function getFastInstantAnswer(query){
   if(!query||typeof query!=='string') return null;
   const q=query.toLowerCase().trim().replace(/[!?.،]+$/g,'').trim();
@@ -52,7 +52,7 @@ export function getFastInstantAnswer(query){
   if(romanUrdu&&has(q,'service','services','offer','skills','kya kaam','kya karte','website chahiye','bata dein','batao')) return {text:`Hussain Web Solutions ye services deta hai:\n\n1. **WordPress aur WooCommerce** websites aur stores.\n2. **Shopify** store setup aur theme customisation.\n3. **AI automation** WhatsApp enquiries, n8n workflows aur APIs ke liye.\n4. **React** landing pages aur web applications.\n5. **Performance aur technical SEO** basics.\n\nAap kya banana chahte hain: business website, online store, web app ya automation?`,action:'services'};
   if(has(q,'service','services','offer','skills','kya kaam','kya karte','which service','need a website','website chahiye')) return {text:`Hussain Web Solutions offers:\n\n1. **WordPress and WooCommerce** websites and stores.\n2. **Shopify** store setup and theme customisation.\n3. **AI automation** for WhatsApp enquiries, n8n workflows and APIs.\n4. **React** landing pages and web applications.\n5. **Performance and technical SEO** basics.\n\nWhat are you trying to build: a business website, online store, web app or automation?`,action:'services'};
   if(has(q,'project','projects','portfolio','show work','kaam dikhao','examples')) return {text:`Selected projects:\n\n${VERIFIED_PROJECTS.map((p,i)=>`${i+1}. [${p.name}](${p.url}) — ${p.type}`).join('\n')}\n\nYou can also [view all case studies](/work).`,action:'projects'};
-  if(has(q,'about','who is','education','student','background','experience')) return {text:`Hussain Awan is **Founder, Hussain Web Solutions**, a WordPress and Shopify developer building WooCommerce stores, SaaS dashboards and AI automation for small businesses and agencies.\n\n[Read more about Hussain](/about)`,whatsapp:true};
+  if(has(q,'about','who is','education','student','background','experience')) return {text:`M Hussain Masood is **Founder, Hussain Web Solutions**, a WordPress and Shopify developer building WooCommerce stores, SaaS dashboards and AI automation for small businesses and agencies.\n\n[Read more about Hussain](/about)`,whatsapp:true};
   if(has(q,'location','where','remote','country','pakistan')) return {text:`Hussain is based in Pakistan and works remotely with clients in Pakistan and worldwide. Clear written updates and scheduled calls can be arranged across time zones.`,whatsapp:true};
   if(has(q,'support','maintenance','revision','revisions','after launch')) return {text:`Support, maintenance and revisions should be agreed in the written project scope. Small content changes, updates and checks can be arranged after launch. Hussain will confirm what is included before work starts.`,whatsapp:true};
   if(has(q,'contact','whatsapp','phone','number','call','email','rabta','fiverr','linkedin')) return {text:contactText,action:'contact'};

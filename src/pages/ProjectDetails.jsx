@@ -35,10 +35,10 @@ const ProjectDetails = () => {
   return (
     <article className="py-12 md:py-24 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO 
-        title={project.metaTitle || `${project.title || project.name} | Hussain Awan Portfolio | Hussain Web Solutions`}
-        description={project.metaDescription || project.description || `View the ${project.title || project.name} project details. Professional web development by Hussain Awan.`}
+        title={project.metaTitle || `${project.title || project.name} | M Hussain Masood Portfolio | Hussain Web Solutions`}
+        description={project.metaDescription || project.description || `View the ${project.title || project.name} project details. Professional web development by M Hussain Masood.`}
         canonical={`https://hussain-web-solutions.vercel.app/work/${project.id}`}
-        image={typeof project.image === "string" ? project.image : undefined} jsonLd={{ "@context":"https://schema.org", "@type":"CreativeWork", name:project.name, description:project.description, url:`https://hussain-web-solutions.vercel.app/work/${project.id}`, author:{ "@type":"Person", name:"Hussain Awan" } }}
+        image={typeof project.image === "string" ? project.image : undefined} jsonLd={{ "@context":"https://schema.org", "@type":"CreativeWork", name:project.name, description:project.description, url:`https://hussain-web-solutions.vercel.app/work/${project.id}`, author:{ "@type":"Person", name:"M Hussain Masood" } }}
       />
       <Reveal>
         <Link to="/work" className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-400 hover:text-white transition-colors mb-10">
@@ -66,7 +66,7 @@ const ProjectDetails = () => {
           {project.image ? (
             <img 
               src={project.image} 
-              alt={project.alt || `${project.name} - ${project.category} by Hussain Awan`} 
+              alt={project.alt || `${project.name} - ${project.category} by M Hussain Masood`} 
               className="w-full h-full object-cover object-top"
               loading="lazy"
               decoding="async"

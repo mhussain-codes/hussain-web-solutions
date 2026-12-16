@@ -28,7 +28,7 @@ const Work = () => {
             Website, store and automation projects
           </h1>
           <p className="text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            Selected WordPress, Shopify, React and automation projects by Hussain Awan.
+            Selected WordPress, Shopify, React and automation projects by M Hussain Masood.
           </p>
         </div>
       </Reveal>

@@ -97,7 +97,7 @@ const Projects = () => {
                 <div className="fullpage-scroll-box h-[380px] sm:h-[460px] w-full relative overflow-hidden bg-black/40">
                   <img
                     src={project.resolvedImage}
-                    alt={project.alt || `${project.name} - ${project.badge || project.category} by Hussain Awan`}
+                    alt={project.alt || `${project.name} - ${project.badge || project.category} by M Hussain Masood`}
                     className="scrollable-img"
                     loading="lazy"
                     decoding="async"
@@ -242,7 +242,7 @@ const Projects = () => {
                 <div className="fullpage-scroll-box compact-scroll-box relative w-full h-[220px] overflow-hidden bg-black/50 border-b border-[#2A0E61]/60">
                   <img
                     src={project.resolvedImage}
-                    alt={project.alt || `${project.name} - ${project.badge || project.category} by Hussain Awan`}
+                    alt={project.alt || `${project.name} - ${project.badge || project.category} by M Hussain Masood`}
                     className="scrollable-img"
                     loading="lazy"
                     decoding="async"
