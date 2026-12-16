@@ -12,7 +12,7 @@ const About = () => {
     <div className="py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO 
         title="About Hussain Web Solutions | Founder, WordPress & Shopify Developer"
-        description="About founder Hussain Awan and Hussain Web Solutions: WordPress, Shopify, WooCommerce, SaaS dashboards and AI automation for small businesses and agencies."
+        description="About founder M Hussain Masood and Hussain Web Solutions: WordPress, Shopify, WooCommerce, SaaS dashboards and AI automation for small businesses and agencies."
         canonical="https://hussain-web-solutions.vercel.app/about"
       />
       <Reveal>
@@ -30,9 +30,9 @@ const About = () => {
         </div>
       </Reveal>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 mb-20 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 min-w-0 mb-20 items-start">
         {/* Left Column: Portrait & Actions */}
-        <Reveal delay={100} className="lg:col-span-4">
+        <Reveal delay={100} className="lg:col-span-4 min-w-0">
           <div className="cosmic-card p-6 flex flex-col items-center text-center">
             <div className="relative w-48 h-48 sm:w-56 sm:h-56 rounded-3xl p-1 bg-gradient-to-tr from-violet-600/40 via-white/10 to-cyan-500/30 shadow-[0_0_35px_rgba(139,92,246,0.3)] mb-6">
               <img 
@@ -59,22 +59,22 @@ const About = () => {
         </Reveal>
         
         {/* Right Column: Bio & Core Approach */}
-        <div className="lg:col-span-8 space-y-8 text-slate-300 text-sm sm:text-base leading-relaxed">
+        <div className="lg:col-span-8 min-w-0 space-y-8 text-slate-300 text-sm sm:text-base leading-relaxed">
           <Reveal delay={150}>
-            <div className="cosmic-card p-8 space-y-5">
+            <div className="cosmic-card p-6 sm:p-8 space-y-5 min-w-0 overflow-hidden">
               <h2 className="text-xl font-bold text-white">Background & Positioning</h2>
               {(aboutData?.paragraphs || [
                 "Hi, I'm M. Hussain. I am a professional remote web developer specializing in high-performance Shopify stores, custom WordPress solutions, and React-based web applications.",
                 "My focus is on creating websites that look exceptional and serve a clear, measurable business purpose. Whether it is a corporate platform, a bespoke WooCommerce setup, a tailored Shopify storefront, or a custom React application, I build solutions that are fast, accessible, and simple to maintain.",
                 "Beyond standard website builds, I integrate practical AI and WhatsApp automation to handle incoming inquiries, route leads, and automate operational workflows for client organizations."
               ]).map((para, idx) => (
-                <p key={idx}>{para}</p>
+                <p key={idx} className="break-words">{para}</p>
               ))}
             </div>
           </Reveal>
 
           <Reveal delay={200}>
-            <div className="cosmic-card p-8">
+            <div className="cosmic-card p-6 sm:p-8 min-w-0 overflow-hidden">
               <h2 className="text-xl font-bold text-white mb-6">Core Delivery Principles</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 {[

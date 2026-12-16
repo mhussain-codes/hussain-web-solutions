@@ -4,7 +4,7 @@ import { projects as defaultProjects } from '../data/projects';
 import { services as defaultServices } from '../data/services';
 import { faq as defaultFaq } from '../data/faq';
 
-const STORAGE_KEY = 'hws_site_content_v10';
+const STORAGE_KEY = 'hws_site_content_v11';
 
 const defaultHeroData = {
   statusBadge: "Founder, Hussain Web Solutions | Build. Automate. Grow.",
@@ -46,7 +46,7 @@ const defaultProcessSteps = [
 const defaultAboutData = {
   tagline: "Pragmatic Web Engineering & Conversion Focus",
   paragraphs: [
-    "Hussain Web Solutions is led by founder Hussain Awan, a WordPress and Shopify developer building WooCommerce stores, SaaS management systems, dashboards and AI automation for small businesses and agency partners.",
+    "Hussain Web Solutions is led by founder M Hussain Masood, a WordPress and Shopify developer building WooCommerce stores, SaaS management systems, dashboards and AI automation for small businesses and agency partners.",
     "Delivery is practical: research first, clear scope, mobile-first design, secure development, tested releases and honest reporting.",
     "Beyond websites, Hussain Web Solutions builds AI, WhatsApp and n8n automation for enquiries, lead follow up, reporting and everyday operations, with human approval kept where money, customers or commitments are involved."
   ],

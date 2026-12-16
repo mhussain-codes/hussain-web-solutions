@@ -1,7 +1,7 @@
 export const siteInfo = {
   businessName: "Hussain Web Solutions",
   shortName: "HWS",
-  founder: "Hussain Awan (M. Hussain)",
+  founder: "M Hussain Masood",
   positioning: "Founder, Hussain Web Solutions | WordPress & Shopify Developer | WooCommerce, SaaS & AI Automation",
   tagline: "Build. Automate. Grow.",
   description: "Hussain Web Solutions builds WordPress, Shopify and WooCommerce websites, SaaS management systems, dashboards and AI automation for small businesses and agencies.",
