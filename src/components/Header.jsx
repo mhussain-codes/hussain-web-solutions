@@ -100,7 +100,7 @@ const Header = () => {
               <RxGithubLogo className="h-5 w-5" />
             </a>
             <a
-              href={siteInfo?.contact?.linkedin || "https://www.linkedin.com/in/hussain-awan-b64314282/"}
+              href={siteInfo?.contact?.linkedin || "https://www.linkedin.com/in/m-hussain-masood/"}
               target="_blank"
               rel="noreferrer noopener"
               className="text-gray-400 hover:text-[#0077b5] hover:scale-110 transition-all p-1"
@@ -184,7 +184,7 @@ const Header = () => {
               <a href="https://github.com/mhussain-codes" target="_blank" rel="noreferrer noopener" className="text-gray-300 hover:text-white" aria-label="GitHub">
                 <RxGithubLogo className="h-5 w-5" />
               </a>
-              <a href={siteInfo?.contact?.linkedin || "https://www.linkedin.com/in/hussain-awan-b64314282/"} target="_blank" rel="noreferrer noopener" className="text-gray-300 hover:text-[#0077b5]" aria-label="LinkedIn">
+              <a href={siteInfo?.contact?.linkedin || "https://www.linkedin.com/in/m-hussain-masood/"} target="_blank" rel="noreferrer noopener" className="text-gray-300 hover:text-[#0077b5]" aria-label="LinkedIn">
                 <RxLinkedinLogo className="h-5 w-5" />
               </a>
               <a href={siteInfo?.contact?.instagram || "https://www.instagram.com/hussainxwebsolutions/"} target="_blank" rel="noreferrer noopener" className="text-gray-300 hover:text-pink-400" aria-label="Instagram">

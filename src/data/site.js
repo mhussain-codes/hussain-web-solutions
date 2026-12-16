@@ -9,7 +9,7 @@ export const siteInfo = {
     whatsapp: "+92 325 5269 507",
     whatsappLink: "https://wa.me/923255269507",
     defaultMessage: "WEBSITE - Hi Hussain, my goal is: . My platform is: .",
-    linkedin: "https://www.linkedin.com/in/hussain-awan-b64314282/",
+    linkedin: "https://www.linkedin.com/in/m-hussain-masood/",
     facebook: "https://www.facebook.com/share/19oD9ePT1J/",
     instagram: "https://www.instagram.com/hussainxwebsolutions/",
     github: "https://github.com/mhussain-codes",

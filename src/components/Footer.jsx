@@ -18,7 +18,7 @@ const Footer = () => {
       data: [
         { name: 'GitHub', icon: RxGithubLogo, link: siteInfo?.contact?.github || 'https://github.com/mhussain-codes' },
         { name: 'Fiverr', icon: null, link: siteInfo?.contact?.fiverr || 'https://www.fiverr.com/hussain5447' },
-        { name: 'LinkedIn', icon: RxLinkedinLogo, link: siteInfo?.contact?.linkedin || 'https://www.linkedin.com/in/hussain-awan-b64314282/' },
+        { name: 'LinkedIn', icon: RxLinkedinLogo, link: siteInfo?.contact?.linkedin || 'https://www.linkedin.com/in/m-hussain-masood/' },
       ],
     },
     {

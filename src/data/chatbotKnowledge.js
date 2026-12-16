@@ -6,7 +6,7 @@ export const VERIFIED_CONTACTS = {
   callUrl: "tel:+923255269507",
   email: "hussainxwebsolutions@gmail.com",
   githubUrl: "https://github.com/mhussain-codes",
-  linkedinUrl: "https://www.linkedin.com/in/hussain-awan-b64314282/",
+  linkedinUrl: "https://www.linkedin.com/in/m-hussain-masood/",
   instagramUrl: "https://www.instagram.com/hussainxwebsolutions/",
   facebookUrl: "https://www.facebook.com/share/19oD9ePT1J/",
   fiverrUrl: "https://www.fiverr.com/hussain5447"

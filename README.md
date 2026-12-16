@@ -4,7 +4,7 @@ Official website: https://hussain-web-solutions.vercel.app/
 
 Hussain Web Solutions is a remote-first full-stack software development, enterprise ERP, AI automation and digital growth agency led by founder Hussain Awan, serving Pakistan, the UAE, Saudi Arabia, the UK, USA, Canada, Australia and Europe.
 
-Official profiles: [LinkedIn](https://www.linkedin.com/in/hussain-awan-b64314282/) · [Instagram](https://www.instagram.com/hussainxwebsolutions/) · [Facebook](https://www.facebook.com/share/19oD9ePT1J/) · [Fiverr](https://www.fiverr.com/hussain5447) · [GitHub](https://github.com/mhussain-codes)
+Official profiles: [LinkedIn](https://www.linkedin.com/in/m-hussain-masood/) · [Instagram](https://www.instagram.com/hussainxwebsolutions/) · [Facebook](https://www.facebook.com/share/19oD9ePT1J/) · [Fiverr](https://www.fiverr.com/hussain5447) · [GitHub](https://github.com/mhussain-codes)
 
 ## 🚀 Built With
 - **Framework:** React 19 + Vite 8
