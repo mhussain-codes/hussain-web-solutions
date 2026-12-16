@@ -1,0 +1,48 @@
+name: Deploy speed fix
+"on": workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip and commit
+        run: |
+          set -e
+          rm -rf /tmp/deploy && mkdir -p /tmp/deploy
+          unzip -o speed-fix-2026-12-16.zip -d /tmp/deploy
+          echo "Zip contents:"
+          find /tmp/deploy -type f | sort
+          entries=$(find /tmp/deploy -mindepth 1 -maxdepth 1 | wc -l)
+          src_dir=/tmp/deploy
+          if [ "$entries" = "1" ]; then
+            only=$(find /tmp/deploy -mindepth 1 -maxdepth 1)
+            base=$(basename "$only")
+            if [ -d "$only" ] && [ "$base" != "src" ] && [ "$base" != "public" ] && [ "$base" != "api" ] && [ "$base" != "scripts" ] && [ "$base" != "netlify" ] && [ "$base" != ".github" ]; then
+              src_dir="$only"
+            fi
+          fi
+          cp -a "$src_dir"/. .
+          if [ -f DELETE-FILES.txt ]; then
+            echo "DELETE-FILES.txt:"
+            cat DELETE-FILES.txt
+            while IFS= read -r line || [ -n "$line" ]; do
+              path=$(printf "%s" "$line" | tr -d '\r' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//')
+              case "$path" in
+                ""|"#"*) continue ;;
+              esac
+              echo "Deleting $path"
+              rm -rf -- "$path"
+            done < DELETE-FILES.txt
+            rm -f DELETE-FILES.txt
+          fi
+          rm -f public/cv.pdf
+          rm -f speed-fix-2026-12-16.zip
+          rm -f .github/workflows/deploy-speed-fix.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Speed fix and remove CV"
+          git push
