@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import { useContent } from '../context/ContentContext';
 import Reveal from '../components/Reveal';
 import SEO from '../components/SEO';
-import portraitImg from '../assets/images/hussain-profile-20261216.webp';
+import portraitImg from '../assets/images/hussain-profile-full-20261216.webp';
 
 const About = () => {
   const { siteInfo, aboutData } = useContent();
@@ -34,13 +34,13 @@ const About = () => {
         {/* Left Column: Portrait & Actions */}
         <Reveal delay={100} className="lg:col-span-4 min-w-0">
           <div className="cosmic-card p-6 flex flex-col items-center text-center">
-            <div className="relative w-48 h-48 sm:w-56 sm:h-56 rounded-3xl p-1 bg-gradient-to-tr from-violet-600/40 via-white/10 to-cyan-500/30 shadow-[0_0_35px_rgba(139,92,246,0.3)] mb-6">
-              <img 
-                src={portraitImg} 
+            <div className="relative w-full max-w-sm aspect-[1024/790] rounded-3xl p-1 bg-gradient-to-tr from-violet-600/40 via-white/10 to-cyan-500/30 shadow-[0_0_35px_rgba(139,92,246,0.3)] mb-6 overflow-hidden">
+              <img
+                src={portraitImg}
                 alt="M Hussain Masood, Founder of Hussain Web Solutions"
-                width={800}
-                height={800} 
-                className="w-full h-full rounded-[22px] object-cover object-top"
+                width={1024}
+                height={790}
+                className="w-full h-full rounded-[22px] object-contain object-center bg-[#04122e]"
                 loading="lazy"
                 decoding="async"
               />
