@@ -6,7 +6,8 @@ import {
   RxInstagramLogo,
   RxLinkedinLogo,
 } from 'react-icons/rx';
-import { FaFacebook } from 'react-icons/fa';
+import { FaFacebook, FaWhatsapp, FaEnvelope } from 'react-icons/fa';
+import { SiFiverr } from 'react-icons/si';
 
 const Footer = () => {
   const { siteInfo } = useContent();
@@ -17,7 +18,7 @@ const Footer = () => {
       title: 'Official Profiles',
       data: [
         { name: 'GitHub', icon: RxGithubLogo, link: siteInfo?.contact?.github || 'https://github.com/mhussain-codes' },
-        { name: 'Fiverr', icon: null, link: siteInfo?.contact?.fiverr || 'https://www.fiverr.com/hussain5447' },
+        { name: 'Fiverr', icon: SiFiverr, link: siteInfo?.contact?.fiverr || 'https://www.fiverr.com/hussain5447' },
         { name: 'LinkedIn', icon: RxLinkedinLogo, link: siteInfo?.contact?.linkedin || 'https://www.linkedin.com/in/m-hussain-masood/' },
       ],
     },
@@ -26,8 +27,8 @@ const Footer = () => {
       data: [
         { name: 'Instagram', icon: RxInstagramLogo, link: siteInfo?.contact?.instagram || 'https://www.instagram.com/hussainxwebsolutions/' },
         { name: 'Facebook', icon: FaFacebook, link: siteInfo?.contact?.facebook || 'https://www.facebook.com/share/19oD9ePT1J/' },
-        { name: 'WhatsApp', icon: null, link: siteInfo?.contact?.whatsappLink || 'https://wa.me/923255269507' },
-        { name: 'Email', icon: null, link: `mailto:${siteInfo?.contact?.email || 'hussainxwebsolutions@gmail.com'}` },
+        { name: 'WhatsApp', icon: FaWhatsapp, link: 'https://wa.me/923255269507' },
+        { name: 'Email', icon: FaEnvelope, link: 'mailto:hussainxwebsolutions@gmail.com' },
       ],
     },
     {
