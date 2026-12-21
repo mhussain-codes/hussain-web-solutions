@@ -61,6 +61,7 @@ const Header = () => {
             src="/logo-header-20261216.webp"
             alt="Hussain Web Solutions Digital Agency, Build. Automate. Grow."
             width={900}
+            decoding="async"
             height={261}
             className="h-14 sm:h-[58px] w-auto max-w-[210px] sm:max-w-[240px] object-contain cursor-pointer transition-transform duration-200 group-hover:scale-[1.03]"
           />

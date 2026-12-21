@@ -105,6 +105,8 @@ const Hero = () => {
             width={620}
             height={620}
             draggable={false}
+            fetchPriority="high"
+            decoding="async"
             className="hero-tech-panel select-none max-w-[340px] sm:max-w-[480px] lg:max-w-[600px] w-full h-auto p-3 sm:p-5 rounded-[2rem] drop-shadow-[0_0_35px_rgba(112,66,248,0.3)] motion-reduce:animate-none"
             style={{ animationDuration: '6s' }}
           />

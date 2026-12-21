@@ -13,7 +13,7 @@ const Home = () => {
   const { services, processSteps, faq, siteInfo } = useContent();
   return (
     <div className="h-full w-full flex flex-col">
-      <SEO title="WordPress & Shopify Developer | WooCommerce, SaaS & AI Automation | Hussain Web Solutions" description="Founder-led Hussain Web Solutions builds WordPress, Shopify and WooCommerce websites, SaaS management systems, dashboards and AI automation for small businesses and white-label agency partners." canonical="https://hussain-web-solutions.vercel.app/" />
+      <SEO title="WordPress & Shopify Developer | Hussain Web Solutions" description="Hussain Web Solutions builds WordPress, Shopify, WooCommerce, SaaS dashboards and AI automation for small businesses and agencies." canonical="https://hussain-web-solutions.vercel.app/" />
       <Hero />
       <section className="py-20 px-4 sm:px-8 max-w-7xl mx-auto w-full" aria-labelledby="home-services">
         <div className="text-center mb-12">

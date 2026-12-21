@@ -7,7 +7,7 @@ export const serviceDetails = [
   {
     id: "web-development",
     metaTitle: "Custom Web Development Services | Hussain Web Solutions",
-    metaDescription: "Custom web development by Hussain Web Solutions: fast, mobile-first React and Next.js business websites with clear structure, technical SEO and easy handover for Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe.",
+    metaDescription: "Custom web development by Hussain Web Solutions: fast, mobile-first React and Next.js websites with clear structure, technical SEO and easy handover.",
     heading: "Custom web development that loads fast and explains your business clearly",
     intro: [
       "Hussain Web Solutions builds custom business websites with React, Next.js and modern frontend tooling when a template or page builder would limit speed, structure or future features. Every build starts with the pages, content and actions your visitors actually need, then a mobile-first layout that makes the next step obvious on any screen size.",
@@ -35,8 +35,8 @@ export const serviceDetails = [
   },
   {
     id: "shopify-ecommerce",
-    metaTitle: "Shopify and WooCommerce Store Development | Hussain Web Solutions",
-    metaDescription: "Shopify and WooCommerce e-commerce development by Hussain Web Solutions: clear product pages, cart and checkout setup, custom Liquid sections and mobile-first storefronts for international sellers.",
+    metaTitle: "Shopify & WooCommerce Stores | Hussain Web Solutions",
+    metaDescription: "Shopify and WooCommerce development by Hussain Web Solutions: clear product pages, cart and checkout setup, Liquid sections and mobile-first stores.",
     heading: "Shopify and WooCommerce stores built for clear buying journeys",
     intro: [
       "Hussain Web Solutions builds and improves Shopify and WooCommerce stores where product pages are easy to scan, delivery and returns information is easy to find, and checkout has no surprises. Custom Liquid sections and theme work are done on an unpublished copy first, so your live store keeps selling while changes are tested.",
@@ -64,8 +64,8 @@ export const serviceDetails = [
   },
   {
     id: "wordpress-elementor",
-    metaTitle: "WordPress and Elementor Website Development | Hussain Web Solutions",
-    metaDescription: "WordPress and Elementor development by Hussain Web Solutions: client-editable business websites, booking pages, careful plugin choices, backups, security basics and technical SEO.",
+    metaTitle: "WordPress & Elementor Developer | Hussain Web Solutions",
+    metaDescription: "WordPress and Elementor development by Hussain Web Solutions: editable business websites, booking pages, careful plugins, backups and technical SEO.",
     heading: "WordPress websites you can edit without breaking the design",
     intro: [
       "Hussain Web Solutions builds WordPress and Elementor websites for businesses that need to update pages, services and posts themselves. Layouts use reusable templates and a small, deliberate plugin set, because every extra plugin is extra update, security and speed responsibility.",
@@ -93,8 +93,8 @@ export const serviceDetails = [
   },
   {
     id: "automation-bots",
-    metaTitle: "AI Automation and WhatsApp Chatbot Services | Hussain Web Solutions",
-    metaDescription: "AI automation services by Hussain Web Solutions: WhatsApp chatbots, lead qualification, n8n workflows, webhook integrations, invoice and document automation with human approval where it matters.",
+    metaTitle: "AI & WhatsApp Automation | Hussain Web Solutions",
+    metaDescription: "AI automation by Hussain Web Solutions: WhatsApp chatbots, lead qualification, n8n workflows, webhooks and document automation with human approval.",
     heading: "Practical AI automation for enquiries, follow up and everyday operations",
     intro: [
       "Hussain Web Solutions builds AI automation that removes repetitive work: WhatsApp enquiry handling, lead qualification, follow-up messages, invoice and document processing, and reporting that assembles itself. Chat and voice assistants are kept separate and simple, guide visitors to the right service, and hand over to a human whenever money, commitments or complaints are involved.",
@@ -122,8 +122,8 @@ export const serviceDetails = [
   },
   {
     id: "performance-optimization",
-    metaTitle: "Technical SEO, AEO and Website Speed Services | Hussain Web Solutions",
-    metaDescription: "Technical SEO, AEO, GEO and speed optimisation by Hussain Web Solutions: Core Web Vitals, structured data, sitemap and indexing, internal links and answer-engine visibility, without ranking guarantees.",
+    metaTitle: "Technical SEO & Speed Services | Hussain Web Solutions",
+    metaDescription: "Technical SEO, AEO, GEO and speed optimisation: Core Web Vitals, structured data, sitemap, indexing and internal links, without ranking guarantees.",
     heading: "Technical SEO and speed work that makes good content findable",
     intro: [
       "Hussain Web Solutions audits and fixes the technical layer that decides whether search engines and AI answer engines can crawl, understand and cite your pages: titles and metadata, canonical URLs, sitemap and robots rules, structured data, internal linking, page speed and mobile usability.",
@@ -151,8 +151,8 @@ export const serviceDetails = [
   },
   {
     id: "digital-products",
-    metaTitle: "SaaS Management System and Dashboard Development | Hussain Web Solutions",
-    metaDescription: "Custom web application development by Hussain Web Solutions: dashboards, CRM and ERP modules, booking systems, calculators and business portals with role-based access and tested releases.",
+    metaTitle: "SaaS & Dashboard Development | Hussain Web Solutions",
+    metaDescription: "Custom web applications by Hussain Web Solutions: dashboards, CRM and ERP modules, booking systems and portals with role-based access and tested releases.",
     heading: "SaaS management systems and dashboards for real business workflows",
     intro: [
       "Hussain Web Solutions builds custom web applications when spreadsheets and off-the-shelf tools stop fitting: admin dashboards, CRM and ERP modules, booking and order systems, customer portals and calculators. Scope is agreed module by module, and a module counts as complete only when it is implemented and tested, not when a screen exists.",

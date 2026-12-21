@@ -11,7 +11,7 @@ const About = () => {
   return (
     <div className="py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO 
-        title="About Hussain Web Solutions | Founder, WordPress & Shopify Developer"
+        title="About M Hussain Masood | Hussain Web Solutions"
         description="About founder M Hussain Masood and Hussain Web Solutions: WordPress, Shopify, WooCommerce, SaaS dashboards and AI automation for small businesses and agencies."
         canonical="https://hussain-web-solutions.vercel.app/about"
       />

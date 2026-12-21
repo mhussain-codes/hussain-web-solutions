@@ -12,7 +12,7 @@ const Services = () => {
   return (
     <div className="py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO 
-        title="WordPress Shopify WooCommerce SaaS AI Automation Services | Hussain Web Solutions"
+        title="Shopify & AI Automation Services | Hussain Web Solutions"
         description="WordPress, WooCommerce, Shopify, SaaS management systems, React dashboards, WhatsApp and n8n AI automation, landing pages and redesign for small businesses and agencies."
         canonical="https://hussain-web-solutions.vercel.app/services"
         jsonLd={{"@context":"https://schema.org","@type":"ItemList",name:"Hussain Web Solutions services",itemListElement:services.map((s,i)=>({"@type":"ListItem",position:i+1,item:{"@type":"Service",name:s.title,description:s.description,provider:{"@type":"ProfessionalService",name:"Hussain Web Solutions",url:"https://hussain-web-solutions.vercel.app/"},areaServed:["Pakistan","United Arab Emirates","Saudi Arabia","United Kingdom","United States","Canada","Australia","Europe"],url:`https://hussain-web-solutions.vercel.app/services/${s.id}`}}))}}

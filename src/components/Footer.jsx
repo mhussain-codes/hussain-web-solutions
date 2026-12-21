@@ -32,6 +32,29 @@ const Footer = () => {
       ],
     },
     {
+      title: 'Services',
+      data: [
+        { name: 'Custom Web Development', icon: null, link: '/services/web-development' },
+        { name: 'Shopify & WooCommerce', icon: null, link: '/services/shopify-ecommerce' },
+        { name: 'WordPress & Elementor', icon: null, link: '/services/wordpress-elementor' },
+        { name: 'AI & WhatsApp Automation', icon: null, link: '/services/automation-bots' },
+        { name: 'Technical SEO & Speed', icon: null, link: '/services/performance-optimization' },
+        { name: 'SaaS & Dashboards', icon: null, link: '/services/digital-products' },
+      ],
+    },
+    {
+      title: 'Selected Work',
+      data: [
+        { name: 'AT Brand Store', icon: null, link: '/work/at-brand' },
+        { name: 'CherryFlows', icon: null, link: '/work/cherryflows' },
+        { name: 'Rainbow Factory', icon: null, link: '/work/rainbow-factory' },
+        { name: 'Unique Match Maker', icon: null, link: '/work/unique-match-maker' },
+        { name: 'CopyPaste Chat', icon: null, link: '/work/copypaste-chat' },
+        { name: 'TimeCraft Shopify Demo', icon: null, link: '/work/timecraft-shopify-theme' },
+        { name: 'Aleeza Designer Demo', icon: null, link: '/work/aleeza-designer-demo' },
+      ],
+    },
+    {
       title: 'Explore',
       data: [
         { name: 'Services', icon: null, link: '/services' },

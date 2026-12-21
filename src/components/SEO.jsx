@@ -10,7 +10,7 @@ const SEO=({title,description,canonical,type='website',image,noindex=false,jsonL
   const set=(attr,key,content)=>{if(!content)return;let el=document.querySelector(`meta[${attr}="${key}"]`);if(!el){el=document.createElement('meta');el.setAttribute(attr,key);document.head.appendChild(el);}el.setAttribute('content',content);};
   set('name','description',description);
   set('name','robots',noindex?'noindex, follow':'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1');
-  set('property','og:title',title);set('property','og:description',description);set('property','og:url',finalCanonical);set('property','og:image',ogImage);set('property','og:type',type);set('property','og:site_name','Hussain Web Solutions');set('property','og:locale','en_GB');set('property','og:image:alt',title);
+  set('property','og:title',title);set('property','og:description',description);set('property','og:url',finalCanonical);set('property','og:image',ogImage);set('property','og:type',type);set('property','og:site_name','Hussain Web Solutions');set('property','og:locale','en_US');set('property','og:image:alt',title);
   set('name','twitter:card','summary_large_image');set('name','twitter:title',title);set('name','twitter:description',description);set('name','twitter:image',ogImage);set('name','twitter:image:alt',title);
   let link=document.querySelector('link[rel="canonical"]');if(!link){link=document.createElement('link');link.setAttribute('rel','canonical');document.head.appendChild(link);}link.setAttribute('href',finalCanonical);
  },[title,description,canonical,type,image,noindex,jsonLd,location.pathname]);

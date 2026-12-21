@@ -18,7 +18,7 @@ export const siteInfo = {
     location: "Remote / Available Globally"
   },
   seo: {
-    title: "WordPress & Shopify Developer | WooCommerce, SaaS & AI Automation | Hussain Web Solutions",
-    description: "Founder-led Hussain Web Solutions builds WordPress, Shopify and WooCommerce websites, SaaS dashboards and AI automation for small businesses and white-label agency partners."
+    title: "WordPress & Shopify Developer | Hussain Web Solutions",
+    description: "Hussain Web Solutions builds WordPress, Shopify, WooCommerce, SaaS dashboards and AI automation for small businesses and agencies."
   }
 };

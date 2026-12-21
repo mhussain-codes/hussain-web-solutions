@@ -1,0 +1,14 @@
+{
+  "name": "Hussain Web Solutions",
+  "short_name": "HWS",
+  "description": "WordPress, Shopify, WooCommerce, SaaS dashboards and AI automation for small businesses and agencies. Build. Automate. Grow.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#030014",
+  "theme_color": "#030014",
+  "icons": [
+    { "src": "/favicon-20261216.webp", "sizes": "512x512", "type": "image/webp", "purpose": "any" },
+    { "src": "/logo-20261216.webp", "sizes": "512x512", "type": "image/webp", "purpose": "any" }
+  ]
+}

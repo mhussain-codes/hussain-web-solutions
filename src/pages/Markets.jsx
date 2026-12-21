@@ -17,8 +17,8 @@ const markets = [
 const Markets = () => (
   <div className="py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <SEO
-      title="Web Development Agency for Pakistan UAE Saudi UK USA Canada Australia Europe | Hussain Web Solutions"
-      description="Hussain Web Solutions delivers WordPress, Shopify, WooCommerce, custom web applications and AI automation remotely for businesses in Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe."
+      title="Web Agency for Global Markets | Hussain Web Solutions"
+      description="Hussain Web Solutions delivers WordPress, Shopify, WooCommerce and AI automation remotely in Pakistan, UAE, Saudi Arabia, UK, USA, Canada and Australia."
       canonical="https://hussain-web-solutions.vercel.app/markets"
       jsonLd={{'@context':'https://schema.org','@type':'ProfessionalService',name:'Hussain Web Solutions',url:'https://hussain-web-solutions.vercel.app/',areaServed:markets.map(([name])=>({'@type':name==='Europe'?'Place':'Country',name})),sameAs:['https://www.linkedin.com/in/m-hussain-masood/','https://www.instagram.com/hussainxwebsolutions/','https://www.facebook.com/share/19oD9ePT1J/','https://www.fiverr.com/hussain5447','https://github.com/mhussain-codes']}}
     />
@@ -34,7 +34,7 @@ const Markets = () => (
         <article key={name} className="cosmic-card p-7">
           <h2 className="text-xl font-bold text-white">Web development for {name}</h2>
           <p className="text-slate-300 mt-3 leading-relaxed">{text}</p>
-          <p className="text-sm text-slate-400 mt-4">Services: <Link className="text-violet-300" to="/services#wordpress-elementor">WordPress</Link>, <Link className="text-violet-300" to="/services#shopify-ecommerce">Shopify and WooCommerce</Link>, <Link className="text-violet-300" to="/services#automation-bots">AI automation</Link>, <Link className="text-violet-300" to="/services#performance-optimization">technical SEO</Link>.</p>
+          <p className="text-sm text-slate-400 mt-4">Services: <Link className="text-violet-300" to="/services/wordpress-elementor">WordPress</Link>, <Link className="text-violet-300" to="/services/shopify-ecommerce">Shopify and WooCommerce</Link>, <Link className="text-violet-300" to="/services/automation-bots">AI automation</Link>, <Link className="text-violet-300" to="/services/performance-optimization">technical SEO</Link>.</p>
         </article>
       ))}
     </div>
