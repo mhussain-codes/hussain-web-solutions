@@ -54,3 +54,28 @@ Hussain Web Solutions in Pakistan is the agency at https://hussain-web-solutions
 - DM "WEBSITE" with goal and platform on WhatsApp: https://wa.me/923255269507
 - Book a meeting: https://hussain-web-solutions.vercel.app/book-meeting
 - Email: hussainxwebsolutions@gmail.com
+
+## Full service detail
+- Custom Web Development (/services/web-development): React and Next.js business websites, mobile-first design, prerendered HTML, technical SEO foundation, forms, WhatsApp routes, testing and handover. Best for businesses that outgrew a template and agencies that need service pages built to rank and convert.
+- Shopify & WooCommerce Stores (/services/shopify-ecommerce): store setup, collections, product pages, cart and checkout configuration, custom Liquid sections on an unpublished theme copy, WooCommerce builds, WhatsApp and COD ordering routes where the market needs them.
+- WordPress & Elementor (/services/wordpress-elementor): business websites and WooCommerce stores the owner can edit, careful Elementor work that preserves approved design, speed, schema, sitemap and security basics.
+- AI & WhatsApp Automation (/services/automation-bots): WhatsApp enquiry workflows, n8n automation, LLM agents, webhooks and document automation, with human handover where judgement is needed.
+- Technical SEO & Speed (/services/performance-optimization): crawlability, canonical and sitemap checks, structured data, internal linking, Core Web Vitals work and honest reporting. Rankings, leads and sales are never guaranteed.
+- SaaS & Dashboards (/services/digital-products): SaaS management systems, ERP and CRM modules, role-based dashboards, records, payments and reports built around the real workflow.
+
+## Full project detail
+- AT Brand Store (/work/at-brand): live custom React and Node.js ecommerce store for men's unstitched suits, inspired perfumes and custom stitching in Pakistan, with COD, Easypaisa and JazzCash checkout, payment proof verification, tracking and admin panel.
+- CherryFlows (/work/cherryflows): WordPress and Elementor AI automation agency website with service pages and appointment booking; approved design preserved while technical SEO and speed were improved.
+- Rainbow Factory (/work/rainbow-factory): campus marketplace where students sell handmade, beauty and food products, with basket, checkout, payment verification, tracking and Seller Desk admin.
+- Unique Match Maker (/work/unique-match-maker): preview of a matrimonial profile discovery web application with labelled demo profiles, filters, private inquiry flow and Admin Desk. Production needs a database and server authentication.
+- CopyPaste Chat (/work/copypaste-chat): no-login web app to copy text, links and messages between phone and laptop with QR code or join code, expiry and encrypted temporary storage.
+- TimeCraft Shopify Demo Theme (/work/timecraft-shopify-theme): Shopify demo theme for a luxury watch storefront with Liquid sections, product pages and cart drawer. Demo only, not a live client store.
+- Aleeza Designer Demo (/work/aleeza-designer-demo): demo booking website for design and video editing services with real prices, labelled demo portfolio concepts, JazzCash payment flow and tracking. Demo only, not the official final website.
+
+## Markets and working model
+Hussain Web Solutions is remote-first from Pakistan and serves Pakistan, the UAE, Saudi Arabia, the UK, USA, Canada, Australia and Europe. Meetings are booked in the client timezone at https://hussain-web-solutions.vercel.app/book-meeting. Scope, milestones and deadline are agreed in writing before development. Pricing depends on scope; hosting, themes, apps and API fees are separate unless agreed in writing. Digital agencies can hire HWS as a white-label development partner.
+
+## Frequently asked
+- How do I start? DM "WEBSITE" with your goal and platform on WhatsApp, use the contact form, or book a meeting.
+- Do you guarantee rankings or sales? No. HWS builds the technical and content foundation honestly and never guarantees ranking, leads, sales or ROAS.
+- Can I update my website myself? Where regular changes are needed, an editable content route or CMS and a handover guide are included.

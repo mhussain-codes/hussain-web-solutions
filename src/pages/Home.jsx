@@ -13,7 +13,7 @@ const Home = () => {
   const { services, processSteps, faq, siteInfo } = useContent();
   return (
     <div className="h-full w-full flex flex-col">
-      <SEO title="WordPress & Shopify Developer | Hussain Web Solutions" description="Hussain Web Solutions builds WordPress, Shopify, WooCommerce, SaaS dashboards and AI automation for small businesses and agencies." canonical="https://hussain-web-solutions.vercel.app/" />
+      <SEO title="WordPress & Shopify Developer | Hussain Web Solutions" description="Hussain Web Solutions builds WordPress, Shopify, WooCommerce, SaaS dashboards and AI automation for small businesses and agencies." canonical="https://hussain-web-solutions.vercel.app/" jsonLd={{"@context":"https://schema.org","@type":"ProfilePage","@id":"https://hussain-web-solutions.vercel.app/#profilepage",url:"https://hussain-web-solutions.vercel.app/",name:"M Hussain Masood, Founder of Hussain Web Solutions",mainEntity:{"@id":"https://hussain-web-solutions.vercel.app/#person"}}} />
       <Hero />
       <section className="py-20 px-4 sm:px-8 max-w-7xl mx-auto w-full" aria-labelledby="home-services">
         <div className="text-center mb-12">

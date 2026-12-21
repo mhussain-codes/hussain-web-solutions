@@ -95,7 +95,7 @@ const Contact = () => {
             Start Your Next Project
           </h1>
           <p className="text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            Share your goal below, or message on WhatsApp. A few clear details help Hussain reply with a sensible next step.
+            Share your goal below, or message on WhatsApp. A few clear details help Hussain reply with a sensible next step. Prefer to talk first? <a href="/book-meeting" className="text-violet-300 font-semibold hover:text-violet-200">Book a meeting</a> in your timezone, or compare <a href="/services" className="text-violet-300 font-semibold hover:text-violet-200">WordPress, Shopify, WooCommerce, SaaS and AI automation services</a> before you enquire.
           </p>
         </div>
       </Reveal>

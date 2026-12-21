@@ -63,6 +63,7 @@ const Footer = () => {
         { name: 'About the Agency', icon: null, link: '/about' },
         { name: 'FAQ', icon: null, link: '/faq' },
         { name: 'Contact Us', icon: null, link: '/contact' },
+        { name: 'Book a Meeting', icon: null, link: '/book-meeting' },
         { name: 'Privacy Policy', icon: null, link: '/privacy-policy' },
         { name: 'Terms', icon: null, link: '/terms' },
       ],

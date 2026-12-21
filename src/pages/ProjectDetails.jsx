@@ -142,6 +142,13 @@ const ProjectDetails = () => {
               )}
             </div>
 
+            {project.serviceLink && (
+              <div className="mt-8 pt-6 border-t border-white/[0.06]">
+                <span className="block text-xs text-slate-400 mb-2">Related service</span>
+                <Link to={project.serviceLink} className="font-semibold text-violet-300 hover:text-violet-200">{project.serviceLabel}</Link>
+              </div>
+            )}
+
             <div className="mt-8 pt-6 border-t border-white/[0.06]">
               <a 
                 href={project.url} 
@@ -177,7 +184,7 @@ const ProjectDetails = () => {
         <div className="mt-14 rounded-3xl border border-violet-500/30 bg-[#0c0f26] p-8 text-center">
           <h2 className="text-2xl font-extrabold text-white mb-3">Want something similar for your business?</h2>
           <p className="text-slate-300 mb-6">Share your goal and Hussain will suggest the right platform and next step.</p>
-          <div className="flex flex-col sm:flex-row justify-center gap-3"><Link to="/contact" className="btn-primary">Start a project</Link><Link to="/services" className="btn-secondary">View services</Link></div>
+          <div className="flex flex-col sm:flex-row justify-center gap-3"><Link to="/contact" className="btn-primary">Start a project</Link><Link to="/book-meeting" className="btn-secondary">Book a meeting</Link><Link to="/services" className="btn-secondary">View services</Link></div>
         </div>
     </article>
   );

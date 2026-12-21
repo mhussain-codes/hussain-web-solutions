@@ -1,10 +1,14 @@
 {
   "redirects": [
-    { "source": "/booking", "destination": "/book-meeting", "permanent": true }
+    {
+      "source": "/booking",
+      "destination": "/book-meeting",
+      "permanent": true
+    }
   ],
   "rewrites": [
     {
-      "source": "/((?!api/).*)",
+      "source": "/(work|services|markets|about|faq|contact|book-meeting|privacy-policy|terms|work/(cherryflows|at-brand|unique-match-maker|timecraft-shopify-theme|rainbow-factory|copypaste-chat|aleeza-designer-demo)|services/(web-development|shopify-ecommerce|wordpress-elementor|automation-bots|performance-optimization|digital-products))",
       "destination": "/index.html"
     }
   ],
@@ -12,24 +16,46 @@
     {
       "source": "/assets/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
       ]
     },
     {
       "source": "/:file(.*-20261216\\.(?:webp|jpg))",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
       ]
     },
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains; preload" },
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
       ]
     }
-  ]
+  ],
+  "trailingSlash": false
 }

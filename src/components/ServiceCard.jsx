@@ -44,11 +44,7 @@ const ServiceCard = ({ service, index = 0 }) => {
 
   return (
     <Reveal delay={index * 100}>
-      <Link
-        to={`/book-meeting?service=${encodeURIComponent(BOOKING_SERVICE[service?.id] || 'Other Project')}`}
-        aria-label={`Book a meeting about ${service?.title || 'this service'}`}
-        className="cosmic-card p-7 md:p-8 flex flex-col h-full group cursor-pointer transition-transform duration-200 hover:-translate-y-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400"
-      >
+      <div className="cosmic-card p-7 md:p-8 flex flex-col h-full group transition-transform duration-200 hover:-translate-y-1">
         {/* Top Header with Icon */}
         <div className="flex items-center justify-between mb-6">
           <div className="w-12 h-12 rounded-xl bg-violet-600/10 border border-violet-500/30 text-violet-400 flex items-center justify-center group-hover:bg-violet-600/20 group-hover:border-violet-400/50 transition-colors shadow-[0_0_15px_rgba(139,92,246,0.15)]">
@@ -63,7 +59,7 @@ const ServiceCard = ({ service, index = 0 }) => {
 
         {/* Title & Description */}
         <h3 className="text-xl font-bold text-white mb-3 group-hover:text-violet-300 transition-colors">
-          {service?.title}
+          <Link to={`/services/${service?.id}`} className="focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400 rounded">{service?.title}</Link>
         </h3>
         <p className="text-slate-300 text-sm leading-relaxed mb-6">
           {service?.description}
@@ -81,11 +77,16 @@ const ServiceCard = ({ service, index = 0 }) => {
           </div>
         )}
 
-        <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-violet-300 group-hover:text-violet-200">
-          Book this service
-          <ArrowRight size={16} aria-hidden="true" className="transition-transform group-hover:translate-x-1" />
+        <span className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-semibold">
+          <Link to={`/services/${service?.id}`} className="inline-flex items-center gap-2 text-violet-300 hover:text-violet-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400 rounded">
+            View service details
+            <ArrowRight size={16} aria-hidden="true" />
+          </Link>
+          <Link to={`/book-meeting?service=${encodeURIComponent(BOOKING_SERVICE[service?.id] || 'Other Project')}`} aria-label={`Book a meeting about ${service?.title || 'this service'}`} className="text-slate-300 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400 rounded">
+            Book this service
+          </Link>
         </span>
-      </Link>
+      </div>
     </Reveal>
   );
 };
