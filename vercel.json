@@ -6,12 +6,6 @@
       "permanent": true
     }
   ],
-  "rewrites": [
-    {
-      "source": "/(work|services|markets|about|faq|contact|book-meeting|privacy-policy|terms|work/(cherryflows|at-brand|unique-match-maker|timecraft-shopify-theme|rainbow-factory|copypaste-chat|aleeza-designer-demo)|services/(web-development|shopify-ecommerce|wordpress-elementor|automation-bots|performance-optimization|digital-products))",
-      "destination": "/index.html"
-    }
-  ],
   "headers": [
     {
       "source": "/assets/(.*)",
