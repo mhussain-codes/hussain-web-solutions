@@ -23,6 +23,19 @@ const routes = [
   ['/terms', 'Terms & Conditions | Hussain Web Solutions', 'Terms for using the Hussain Web Solutions website and agreeing web development services.'],
 ];
 
+// Per-project share image (public path + real pixel size) so social and AI
+// crawlers that read static HTML get the project screenshot, not the generic
+// agency OG image. Keep sizes honest when screenshots are replaced.
+const PROJECT_OG = {
+  'at-brand': ['/images/at-brand-20261216.webp', 772, 482],
+  'cherryflows': ['/images/cherryflows-20261216.webp', 997, 623],
+  'rainbow-factory': ['/images/rainbow-factory-20261216.webp', 1200, 750],
+  'unique-match-maker': ['/images/unique-match-maker-20261216.webp', 892, 557],
+  'copypaste-chat': ['/images/copypaste-chat-20261216.webp', 1200, 750],
+  'timecraft-shopify-theme': ['/images/timecraft-20261216.webp', 1200, 750],
+  'aleeza-designer-demo': ['/images/aleeza-designer-demo-20261216.webp', 882, 551],
+};
+
 // Project ids parsed from source (the data module imports images, so it cannot be imported directly in Node).
 const projectsSource = readFileSync(join(root, 'src/data/projects.js'), 'utf-8');
 const projectIds = [...projectsSource.matchAll(/id:\s*"([a-z0-9-]+)"/g)].map((m) => m[1]);
@@ -31,7 +44,7 @@ for (const id of projectIds) {
   const block = projectsSource.slice(projectsSource.search(new RegExp(`id:\\s*"${id}"`)));
   const metaTitle = block.match(/metaTitle:\s*"([^"]*)"/)?.[1];
   const metaDescription = block.match(/metaDescription:\s*"([^"]*)"/)?.[1];
-  routes.push([`/work/${id}`, metaTitle || `${name} | M Hussain Masood Portfolio | Hussain Web Solutions`, metaDescription || `View the ${name} project by M Hussain Masood. Professional web development by Hussain Web Solutions.`]);
+  routes.push([`/work/${id}`, metaTitle || `${name} | M Hussain Masood Portfolio | Hussain Web Solutions`, metaDescription || `View the ${name} project by M Hussain Masood. Professional web development by Hussain Web Solutions.`, PROJECT_OG[id]]);
 }
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
@@ -48,7 +61,7 @@ for (const id of serviceIds) {
 }
 
 let count = 0;
-for (const [path, title, description] of routes) {
+for (const [path, title, description, ogImage] of routes) {
   const appHtml = render(path);
   const canonical = path === '/' ? `${SITE}/` : `${SITE}${path}`;
   let html = template
@@ -64,6 +77,14 @@ for (const [path, title, description] of routes) {
     .replace(/<meta property="og:type" content="[^"]*" \/>/, `<meta property="og:type" content="${path === '/' ? 'profile' : 'website'}" />`)
     .replace(/<meta property="og:image:alt" content="[^"]*" \/>/, `<meta property="og:image:alt" content="${esc(title)}" />`)
     .replace(/<meta name="twitter:image:alt" content="[^"]*" \/>/, `<meta name="twitter:image:alt" content="${esc(title)}" />`);
+  if (ogImage) {
+    const [imgPath, imgW, imgH] = ogImage;
+    html = html
+      .replace(/<meta property="og:image" content="[^"]*" \/>/, `<meta property="og:image" content="${SITE}${imgPath}" />`)
+      .replace(/<meta property="og:image:width" content="[^"]*" \/>/, `<meta property="og:image:width" content="${imgW}" />`)
+      .replace(/<meta property="og:image:height" content="[^"]*" \/>/, `<meta property="og:image:height" content="${imgH}" />`)
+      .replace(/<meta name="twitter:image" content="[^"]*" \/>/, `<meta name="twitter:image" content="${SITE}${imgPath}" />`);
+  }
   // Replace the static fallback inside #root with the fully rendered page.
   const rootStart = html.indexOf('<div id="root">');
   const bodyEnd = html.indexOf('</body>', rootStart);

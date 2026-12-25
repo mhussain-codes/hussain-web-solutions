@@ -48,7 +48,8 @@ export const serviceDetails = [
       { title: "Cart and checkout configuration", desc: "Cart behaviour, checkout settings, payment and delivery options configured and test-ordered before launch." },
       { title: "Custom Liquid and theme work", desc: "Custom sections and theme edits on an unpublished theme copy, checked with Theme Check and tested on mobile before publishing." },
       { title: "WooCommerce builds", desc: "WordPress and WooCommerce stores with careful plugin choices, backups before edits and performance checks." },
-      { title: "WhatsApp and COD ordering routes", desc: "Where your market orders by WhatsApp or cash on delivery, those routes are built into product and cart pages clearly." }
+      { title: "COD, Easypaisa and JazzCash routes", desc: "For Pakistan stores, cash on delivery, Easypaisa and JazzCash ordering routes are set up clearly on product and cart pages, with delivery charges and payment instructions shown before the customer confirms. The exact payment method depends on your platform and gateway account, and that is agreed before build." },
+      { title: "Delivery zones and courier clarity", desc: "Delivery areas, charges, free-delivery thresholds and dispatch timing are configured and written plainly, so customers in Pakistan, the Gulf or abroad know the full cost before checkout." }
     ],
     bestFor: [
       "Sellers launching a first Shopify or WooCommerce store",
@@ -58,7 +59,9 @@ export const serviceDetails = [
     faqs: [
       { q: "Shopify or WooCommerce, which should I choose?", a: "Shopify suits sellers who want hosted reliability and fast setup. WooCommerce suits sellers who want full control and lower platform fees but accept hosting and update responsibility. Hussain Web Solutions compares total monthly cost, features and maintenance for your case before recommending." },
       { q: "Can you improve my existing store without downtime?", a: "Yes. Shopify changes are built on an unpublished theme copy and WooCommerce changes are backed up first, so the live store keeps running while work is tested." },
-      { q: "Do you write product descriptions and prices?", a: "Prices and product facts must come from you so nothing invented reaches your customers. Hussain Web Solutions structures and formats your real product information for clarity and search." }
+      { q: "Do you write product descriptions and prices?", a: "Prices and product facts must come from you so nothing invented reaches your customers. Hussain Web Solutions structures and formats your real product information for clarity and search." },
+      { q: "Can you set up COD, Easypaisa and JazzCash for a Pakistan store?", a: "Yes, where your platform and accounts support it. Hussain Web Solutions has built a live Pakistan store with cash on delivery, Easypaisa and JazzCash checkout, transaction proof and payment verification in admin. On Shopify or WooCommerce the route depends on the gateway available to your account, so the payment setup is confirmed in writing before development starts." },
+      { q: "What decides the cost of a Shopify or WooCommerce store?", a: "Product count, custom sections or features, payment and courier setup, content readiness and integrations decide the build cost. Platform plan, theme, apps, hosting and gateway fees are separate unless agreed in writing. Hussain Web Solutions gives a scoped quote after seeing your products and requirements, instead of a one-price promise that hides extra costs later." }
     ],
     relatedProjects: ["at-brand", "timecraft-shopify-theme"]
   },

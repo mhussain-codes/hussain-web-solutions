@@ -38,7 +38,7 @@ const ProjectDetails = () => {
         title={project.metaTitle || `${project.title || project.name} | M Hussain Masood Portfolio | Hussain Web Solutions`}
         description={project.metaDescription || project.description || `View the ${project.title || project.name} project details. Professional web development by M Hussain Masood.`}
         canonical={`https://hussain-web-solutions.vercel.app/work/${project.id}`}
-        image={typeof project.image === "string" ? project.image : undefined} jsonLd={{ "@context":"https://schema.org", "@type":"CreativeWork", name:project.name, description:project.description, url:`https://hussain-web-solutions.vercel.app/work/${project.id}`, author:{ "@type":"Person", name:"M Hussain Masood" } }}
+        image={typeof project.image === "string" ? project.image : undefined} jsonLd={{ "@context":"https://schema.org", "@type":"CreativeWork", name:project.name, description:project.description, url:`https://hussain-web-solutions.vercel.app/work/${project.id}`, ...(typeof project.image === "string" ? { image:`https://hussain-web-solutions.vercel.app${project.image.startsWith('/') ? project.image : `/${project.image}`}` } : {}), author:{ "@type":"Person", "@id":"https://hussain-web-solutions.vercel.app/#person", name:"M Hussain Masood" }, isPartOf:{ "@type":"WebSite", "@id":"https://hussain-web-solutions.vercel.app/#website" } }}
       />
       <Reveal>
         <Link to="/work" className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-400 hover:text-white transition-colors mb-10">
@@ -68,7 +68,10 @@ const ProjectDetails = () => {
               src={project.image} 
               alt={project.alt || `${project.name} - ${project.category} by M Hussain Masood`} 
               className="w-full h-full object-cover object-top"
-              loading="lazy"
+              width="1600"
+              height="1000"
+              loading="eager"
+              fetchPriority="high"
               decoding="async"
             />
           ) : (
