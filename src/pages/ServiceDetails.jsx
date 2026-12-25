@@ -145,9 +145,9 @@ const ServiceDetails = () => {
 
       <Reveal delay={100}>
         <div className="rounded-3xl p-10 md:p-14 text-center bg-gradient-to-b from-[#111438] to-[#0a0c20] border border-violet-500/30 shadow-[0_0_50px_rgba(139,92,246,0.15)]">
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-4">Ready to scope your {service.title.toLowerCase()} project?</h2>
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-4">Ready to start your {service.title.toLowerCase()} project?</h2>
           <p className="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto mb-8 leading-relaxed">
-            Share your pages or products, features, integrations and content readiness for a clear scoped quote. Pricing depends on scope, and hosting, themes, apps and API fees are separate unless agreed in writing.
+            Tell us your pages or products, the features you want, and whether your text and photos are ready. We will give a clear price. Hosting, themes and paid apps cost extra unless we agree otherwise in writing.
           </p>
           <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
             <WhatsAppButton />

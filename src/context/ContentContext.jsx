@@ -19,26 +19,26 @@ const defaultHeroData = {
 const defaultProcessSteps = [
   {
     step: '01',
-    title: 'Discovery & Scope',
-    desc: 'We define the core business goal, target audience, technical requirements, and milestone roadmap.',
+    title: 'Understand your goal',
+    desc: 'We talk about your business, your customers, and what the website must do for you.',
     badge: 'Stage 1'
   },
   {
     step: '02',
-    title: 'Architecture & UI',
-    desc: 'Creating clear wireframes, layout structures, and mobile-first component patterns.',
+    title: 'Design the pages',
+    desc: 'We design clear pages that look good and are easy to use on phones first.',
     badge: 'Stage 2'
   },
   {
     step: '03',
-    title: 'Clean Development',
-    desc: 'Engineering with modern React, Shopify Liquid, or WordPress. Adding custom logic and API automation.',
+    title: 'Build it',
+    desc: 'We build your WordPress, Shopify, web or SaaS project and connect the tools you need.',
     badge: 'Stage 3'
   },
   {
     step: '04',
     title: 'Testing & Launch',
-    desc: 'Mobile, browser, content and basic SEO checks before go-live.',
+    desc: 'We test on phone and computer and check Google search basics before launch.',
     badge: 'Stage 4'
   }
 ];
@@ -65,10 +65,10 @@ const defaultAboutData = {
     'Netlify & Vercel'
   ],
   principles: [
-    { title: "Business-First", desc: "Every line of code and design element serves your underlying conversion or operational goal." },
-    { title: "Performance & SEO", desc: "Checks for mobile layout and performance basics, mobile-friendly loading, and structured JSON-LD schema." },
-    { title: "Clean Architecture", desc: "Maintainable, modern code with careful dependencies and maintainable setup." },
-    { title: "Clear Communication", desc: "Transparent milestone updates across global time zones (UAE, UK, Australia, Worldwide)." }
+    { title: "Business-First", desc: "Every page and button is made to help your customers take the next step." },
+    { title: "Fast and ready for Google", desc: "Fast loading on phones and clear information for Google search." },
+    { title: "Clean and simple build", desc: "Built in a clean way, so it stays easy to update later." },
+    { title: "Clear Communication", desc: "Clear updates at every step, in your working hours, wherever you are." }
   ]
 };
 
