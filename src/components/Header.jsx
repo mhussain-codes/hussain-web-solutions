@@ -138,6 +138,9 @@ const Header = () => {
           </Link>
         </div>
 
+        <a href={`${siteInfo?.contact?.whatsappLink || 'https://wa.me/923255269507'}?text=${encodeURIComponent(siteInfo?.contact?.defaultMessage || 'Hi Hussain')}`} target="_blank" rel="noreferrer noopener" aria-label="Chat on WhatsApp" className="lg:hidden flex items-center gap-1.5 rounded-xl bg-emerald-500 px-3 py-2 text-xs font-bold text-white">
+          <FaWhatsapp className="h-4 w-4" /> WhatsApp
+        </a>
         {/* Hamburger Menu Toggle (Mobile) */}
         <button
           className="lg:hidden text-white p-2 text-2xl rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400"

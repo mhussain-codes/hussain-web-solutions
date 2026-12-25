@@ -81,21 +81,21 @@ const Contact = () => {
   return (
     <div className="py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO 
-        title="Contact Hussain Web Solutions | DM WEBSITE"
-        description="DM WEBSITE with your goal and platform for WordPress, Shopify, WooCommerce, SaaS dashboard or AI automation work."
+        title="Start a Project | Hussain Web Solutions"
+        description="Start a WordPress, Shopify, WooCommerce, SaaS or AI automation project. Message us on WhatsApp or send the simple form."
         canonical="https://hussain-web-solutions.vercel.app/contact"
       />
       <Reveal>
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-violet-400 mb-2">
             <Mail size={15} />
-            <span>Direct Inquiries</span>
+            <span>Contact us</span>
           </div>
           <h1 className="text-4xl md:text-5xl font-extrabold text-white mb-4 tracking-tight">
             Start Your Next Project
           </h1>
           <p className="text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            Share your goal below, or message on WhatsApp. A few clear details help Hussain reply with a sensible next step. Prefer to talk first? <a href="/book-meeting" className="text-violet-300 font-semibold hover:text-violet-200">Book a meeting</a> in your timezone, or compare <a href="/services" className="text-violet-300 font-semibold hover:text-violet-200">WordPress, Shopify, WooCommerce, SaaS and AI automation services</a> before you enquire.
+            The fastest way is WhatsApp. Or fill the simple form below and we will reply with the next step and a clear price. Want to talk first? <a href="/book-meeting" className="text-violet-300 font-semibold hover:text-violet-200">Book a meeting</a> in your timezone, or compare <a href="/services" className="text-violet-300 font-semibold hover:text-violet-200">WordPress, Shopify, WooCommerce, SaaS and AI automation services</a> before you start.
           </p>
         </div>
       </Reveal>
@@ -104,7 +104,7 @@ const Contact = () => {
         {/* Left Column: Direct Contact & Info */}
         <Reveal delay={100} className="lg:col-span-5 space-y-6">
           <div className="cosmic-card p-6 sm:p-8 space-y-6">
-            <h2 className="text-xl font-bold text-white">Direct Communication</h2>
+            <h2 className="text-xl font-bold text-white">Talk to us directly</h2>
             
             <div className="space-y-4">
               <a 
@@ -117,7 +117,7 @@ const Contact = () => {
                   <MessageCircle size={22} />
                 </div>
                 <div>
-                  <p className="text-xs text-slate-400">Direct WhatsApp</p>
+                  <p className="text-xs text-slate-400">Chat on WhatsApp (fastest)</p>
                   <p className="text-sm font-semibold text-white group-hover:text-emerald-300 transition-colors">
                     {siteInfo.contact.whatsapp}
                   </p>
@@ -132,7 +132,7 @@ const Contact = () => {
                   <Mail size={22} />
                 </div>
                 <div>
-                  <p className="text-xs text-slate-400">Official Email</p>
+                  <p className="text-xs text-slate-400">Email us</p>
                   <p className="text-sm font-semibold text-white group-hover:text-violet-300 transition-colors">
                     {siteInfo.contact.email}
                   </p>
@@ -204,25 +204,25 @@ const Contact = () => {
                 <div className="w-16 h-16 bg-emerald-500/20 text-emerald-400 rounded-full flex items-center justify-center mx-auto shadow-[0_0_20px_rgba(16,185,129,0.3)]">
                   <CheckCircle2 size={32} />
                 </div>
-                <h3 className="text-2xl font-bold text-white">Project Inquiry Received!</h3>
+                <h3 className="text-2xl font-bold text-white">Thank you, we got your message!</h3>
                 <p className="text-slate-300 text-sm max-w-md mx-auto">
-                  Thank you for reaching out. Your project specifications have been sent directly to {siteInfo.contact.email}. Hussain will review the details and get back to you shortly.
+                  Your details have been sent to {siteInfo.contact.email}. Hussain will read them and reply soon. Need a faster reply? Message us on WhatsApp.
                 </p>
                 <button 
                   onClick={() => setStatus('idle')} 
                   className="btn-secondary mt-4 cursor-pointer"
                 >
-                  Send another inquiry
+                  Send another message
                 </button>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-5">
-                <h3 className="text-lg font-bold text-white mb-1">Project Specification Form</h3>
-                <p className="text-xs text-slate-400 mb-4">Please fill in as much detail as you currently have available.</p>
+                <h3 className="text-lg font-bold text-white mb-1">Tell us about your project</h3>
+                <p className="text-xs text-slate-400 mb-4">Only name, email, service and a short message are needed. The rest is optional.</p>
 
                 {status === 'error' && (
                   <div role="alert" className="p-3 text-xs rounded-xl bg-rose-500/10 border border-rose-500/30 text-rose-300">
-                    Submission failed. Please email directly to {siteInfo.contact.email} or connect on WhatsApp.
+                    Sorry, the form did not send. Please message us on WhatsApp or email {siteInfo.contact.email}.
                   </div>
                 )}
 
@@ -276,7 +276,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <label htmlFor="company" className="block text-xs font-semibold text-slate-300 mb-1.5">
-                      Company / Organization
+                      Company name (optional)
                     </label>
                     <input 
                       type="text" 
@@ -292,7 +292,7 @@ const Contact = () => {
 
                 <div>
                   <label htmlFor="service" className="block text-xs font-semibold text-slate-300 mb-1.5">
-                    Service Required *
+                    What do you need? *
                   </label>
                   <select
                     id="service"
@@ -301,7 +301,7 @@ const Contact = () => {
                     onChange={handleChange}
                     className="w-full px-4 py-2.5 rounded-xl bg-[#0c0f24] border border-white/[0.1] text-white text-sm focus:outline-none focus:border-violet-400 transition-colors"
                   >
-                    <option value="" disabled>Select a service</option>
+                    <option value="" disabled>Choose one</option>
                     <option value="WordPress & WooCommerce">WordPress / WooCommerce Website</option>
                     <option value="Shopify Development">Shopify Store / Theme Development</option>
                     <option value="Custom Web Application">Custom React Web Application</option>
@@ -316,7 +316,7 @@ const Contact = () => {
 
                 <div>
                   <label htmlFor="description" className="block text-xs font-semibold text-slate-300 mb-1.5">
-                    Project Overview & Objectives *
+                    Tell us what you want *
                   </label>
                   <textarea 
                     id="description" 
@@ -326,7 +326,7 @@ const Contact = () => {
                     value={formData.description} 
                     onChange={handleChange} 
                     className="w-full px-4 py-2.5 rounded-xl bg-white/[0.04] border border-white/[0.1] text-white text-sm focus:outline-none focus:border-violet-400 transition-colors" 
-                    placeholder="Describe your goals, desired features, inspirations, or any existing website links..."
+                    placeholder="Example: I need a Shopify store for clothes with cash on delivery..."
                   />
                 </div>
 
@@ -343,10 +343,10 @@ const Contact = () => {
                   className="w-full btn-primary py-3 text-sm font-semibold justify-center cursor-pointer"
                 >
                   {status === 'loading' ? (
-                    <span>Submitting Brief...</span>
+                    <span>Sending...</span>
                   ) : (
                     <>
-                      <span>Submit Project Brief</span>
+                      <span>Send my project details</span>
                       <Send size={16} />
                     </>
                   )}

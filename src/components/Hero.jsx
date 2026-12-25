@@ -68,25 +68,25 @@ const Hero = () => {
             variants={slideInFromLeft(0.8)}
             className="text-base sm:text-lg text-[#D6D1E2] my-4 max-w-[580px] leading-relaxed font-medium"
           >
-            Websites, stores and dashboards that are easy to use, easy to manage and built around one clear customer action.
+            We make websites and online stores that are easy for your customers to use and easy for you to manage. Tell us what you need and we will guide you step by step.
           </motion.p>
 
           {/* CTA Button */}
           <motion.div variants={slideInFromLeft(1)} className="flex items-center gap-4 pt-2">
             <a
-              href="#projects"
-              onClick={handleScrollToProjects}
-              className="py-3 px-8 button-primary text-center text-white font-medium cursor-pointer rounded-lg border border-[#7042f88b] shadow-[0_0_20px_rgba(112,66,248,0.4)] hover:shadow-[0_0_30px_rgba(112,66,248,0.6)] transition-all"
-            >
-              View projects
-            </a>
-            <a
               href={`${siteInfo?.contact?.whatsappLink || 'https://wa.me/923255269507'}?text=${encodeURIComponent(siteInfo?.contact?.defaultMessage || 'Hi Hussain')}`}
               target="_blank"
               rel="noreferrer noopener"
+              className="py-3 px-8 button-primary text-center text-white font-medium cursor-pointer rounded-lg border border-[#7042f88b] shadow-[0_0_20px_rgba(112,66,248,0.4)] hover:shadow-[0_0_30px_rgba(112,66,248,0.6)] transition-all"
+            >
+              Chat on WhatsApp
+            </a>
+            <a
+              href="#projects"
+              onClick={handleScrollToProjects}
               className="py-3 px-6 text-sm text-white bg-black/55 backdrop-blur-md hover:text-white border border-white/25 hover:border-purple-300/70 rounded-lg transition-all"
             >
-              DM "WEBSITE"
+              See our work
             </a>
           </motion.div>
           <motion.ul variants={slideInFromLeft(1.1)} className="flex flex-wrap gap-2 pt-2 text-xs text-[#E5E0F0]" aria-label="Core services">

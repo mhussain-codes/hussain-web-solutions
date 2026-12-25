@@ -52,7 +52,7 @@ const About = () => {
             
             <div className="w-full space-y-3 pt-2">
               <Link to="/contact" className="btn-secondary w-full text-xs sm:text-sm py-2.5">
-                <Mail size={16} /> Get in Touch
+                <Mail size={16} /> Start a project
               </Link>
             </div>
           </div>

@@ -152,7 +152,7 @@ const ServiceDetails = () => {
           <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
             <WhatsAppButton />
             <Link to="/contact" className="btn-secondary inline-flex items-center gap-2">
-              Request a scoped quote <ArrowRight size={15} />
+              Ask for a price <ArrowRight size={15} />
             </Link>
           </div>
         </div>

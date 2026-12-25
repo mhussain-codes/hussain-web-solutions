@@ -46,14 +46,14 @@ const Services = () => {
       </section>
       <Reveal delay={100}>
         <div className="rounded-3xl p-10 md:p-16 text-center bg-gradient-to-b from-[#111438] to-[#0a0c20] border border-violet-500/30 shadow-[0_0_50px_rgba(139,92,246,0.15)] max-w-4xl mx-auto">
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-4">Uncertain which stack best fits your goals?</h2>
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-4">Not sure which service you need?</h2>
           <p className="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto mb-8 leading-relaxed">
             Tell us about your business and your customers. We will suggest the simplest option that fits your budget and can grow with you.
           </p>
           <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
             <WhatsAppButton className="w-full sm:w-auto" />
             <Link to="/contact" className="btn-secondary w-full sm:w-auto">
-              <span>Request a scoped quote</span>
+              <span>Ask for a price</span>
               <ArrowRight size={15} />
             </Link>
           </div>

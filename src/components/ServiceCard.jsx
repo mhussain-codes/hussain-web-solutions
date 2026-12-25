@@ -83,7 +83,7 @@ const ServiceCard = ({ service, index = 0 }) => {
             <ArrowRight size={16} aria-hidden="true" />
           </Link>
           <Link to={`/book-meeting?service=${encodeURIComponent(BOOKING_SERVICE[service?.id] || 'Other Project')}`} aria-label={`Book a meeting about ${service?.title || 'this service'}`} className="text-slate-300 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400 rounded">
-            Book this service
+            Talk about this service
           </Link>
         </span>
       </div>

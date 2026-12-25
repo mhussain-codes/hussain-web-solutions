@@ -25,11 +25,11 @@ export const faq = [
   },
   {
     question: "How can I start a project or get a quote?",
-    answer: "DM WEBSITE on WhatsApp with your goal and platform, email hussainxwebsolutions@gmail.com, or submit the Start a Project form. You will get the sensible next step and scoped quote process."
+    answer: "Message us on WhatsApp, email hussainxwebsolutions@gmail.com, or send the Start a Project form. Tell us what you want to make and we will reply with the next step and a clear price."
   }  ,
   {
     question: "How does pricing work?",
-    answer: "Pricing depends on the type of website or store, number of pages or products, features, integrations and whether content is ready. Share those details and Hussain will provide a scoped quote before work starts. Hosting, premium themes, apps and API fees are separate unless agreed in writing."
+    answer: "Pricing depends on the type of website or store, number of pages or products, features, integrations and whether content is ready. Share those details and Hussain will give you a clear price before work starts. Hosting, premium themes, apps and API fees are separate unless agreed in writing."
   },
   {
     question: "What do you need from me to start?",

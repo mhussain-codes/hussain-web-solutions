@@ -37,7 +37,7 @@ const Home = () => {
       <section className="py-8 px-4 sm:px-8 max-w-7xl mx-auto w-full" aria-labelledby="home-white-label">
         <div className="rounded-3xl border border-yellow-300/25 bg-[#0c0f26] p-8 sm:p-12 grid lg:grid-cols-2 gap-8 items-center">
           <div><p className="text-yellow-300 font-bold text-sm uppercase tracking-wider">For other agencies</p><h2 id="home-white-label" className="text-3xl sm:text-4xl font-extrabold text-white mt-3">Your agency sells. We build the website for you, under your name.</h2></div>
-          <div><p className="text-slate-300 leading-relaxed">We build WordPress, Shopify, SaaS and n8n automation work for other agencies. You talk to your client, we do the building, and we test everything before we hand it over.</p><a href={`${siteInfo?.contact?.whatsappLink || 'https://wa.me/923255269507'}?text=${encodeURIComponent('WEBSITE - White-label agency partner enquiry. Goal: . Platform: .')}`} target="_blank" rel="noreferrer noopener" className="btn-primary mt-6">DM "WEBSITE"</a></div>
+          <div><p className="text-slate-300 leading-relaxed">We build WordPress, Shopify, SaaS and n8n automation work for other agencies. You talk to your client, we do the building, and we test everything before we hand it over.</p><a href={`${siteInfo?.contact?.whatsappLink || 'https://wa.me/923255269507'}?text=${encodeURIComponent('WEBSITE - White-label agency partner enquiry. Goal: . Platform: .')}`} target="_blank" rel="noreferrer noopener" className="btn-primary mt-6">Talk to us on WhatsApp</a></div>
         </div>
       </section>
       <Suspense fallback={null}><Skills /><Encryption /><Projects /></Suspense>
@@ -48,9 +48,9 @@ const Home = () => {
           {(processSteps||[]).map(step=>(<li key={step.step} className="cosmic-card p-6"><span className="text-violet-400 font-extrabold">{step.step}</span><h3 className="text-white font-bold mt-2 mb-2">{step.title}</h3><p className="text-sm text-slate-300 leading-relaxed">{step.desc}</p></li>))}
         </ol>
         <div className="mt-12 rounded-3xl border border-violet-500/30 bg-[#0c0f26] p-8 sm:p-12 text-center">
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-3">DM "WEBSITE" with your goal and platform</h2>
-          <p className="text-slate-300 max-w-xl mx-auto mb-7">Tell us the goal, platform and current website if any. You will get the sensible next step and what is needed for a scoped quote.</p>
-          <div className="flex flex-col sm:flex-row justify-center gap-3"><a href={`${siteInfo?.contact?.whatsappLink || 'https://wa.me/923255269507'}?text=${encodeURIComponent('WEBSITE - Hi Hussain, my goal is: . My platform is: .')}`} target="_blank" rel="noreferrer noopener" className="btn-primary">DM "WEBSITE" on WhatsApp</a><Link to="/faq" className="btn-secondary">Read common questions</Link></div>
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-3">Start your project on WhatsApp</h2>
+          <p className="text-slate-300 max-w-xl mx-auto mb-7">Send us a message and tell us what you want to make. We will reply with the next step and what we need to give you a clear price.</p>
+          <div className="flex flex-col sm:flex-row justify-center gap-3"><a href={`${siteInfo?.contact?.whatsappLink || 'https://wa.me/923255269507'}?text=${encodeURIComponent('WEBSITE - Hi Hussain, my goal is: . My platform is: .')}`} target="_blank" rel="noreferrer noopener" className="btn-primary">Chat on WhatsApp</a><Link to="/faq" className="btn-secondary">Read common questions</Link></div>
         </div>
       </section>
       <section className="pb-20 px-4 sm:px-8 max-w-5xl mx-auto w-full" aria-labelledby="home-faq"><h2 id="home-faq" className="text-3xl sm:text-4xl font-extrabold text-white text-center mb-8">Common questions</h2><div className="space-y-4">{(faq||[]).slice(0,4).map(item=><details key={item.question} className="cosmic-card p-6"><summary className="text-white font-bold cursor-pointer">{item.question}</summary><p className="text-slate-300 mt-3 leading-relaxed">{item.answer}</p></details>)}</div><div className="text-center mt-8"><Link to="/faq" className="btn-secondary">Read all FAQs <ArrowRight size={16} aria-hidden="true" /></Link></div></section>
