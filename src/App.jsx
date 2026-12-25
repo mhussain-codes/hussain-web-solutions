@@ -1,4 +1,4 @@
-import React, { Suspense, lazy } from 'react';
+import React, { Suspense, lazy, useEffect, useState } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Layout from './components/Layout';
 import { ContentProvider } from './context/ContentContext';
@@ -27,6 +27,8 @@ const PageFallback = () => (
 );
 
 function App() {
+  const [chatReady,setChatReady]=useState(false);
+  useEffect(()=>{const load=()=>setChatReady(true);const t=setTimeout(load,3500);window.addEventListener('pointerdown',load,{once:true,passive:true});window.addEventListener('keydown',load,{once:true});return ()=>{clearTimeout(t);window.removeEventListener('pointerdown',load);window.removeEventListener('keydown',load)}},[]);
   return (
     <ContentProvider>
       <Router>
@@ -51,9 +53,7 @@ function App() {
             </Route>
           </Routes>
         </Suspense>
-        <Suspense fallback={null}>
-          <Chatbot />
-        </Suspense>
+        {chatReady && <Suspense fallback={null}><Chatbot /></Suspense>}
       </Router>
     </ContentProvider>
   );

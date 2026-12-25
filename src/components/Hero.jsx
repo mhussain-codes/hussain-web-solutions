@@ -7,7 +7,7 @@ import { slideInFromLeft, slideInFromRight, slideInFromTop } from '../lib/motion
 const Hero = () => {
   const { heroData, siteInfo } = useContent();
   const [videoReady,setVideoReady]=useState(false);
-  useEffect(()=>{const t=setTimeout(()=>{if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches) setVideoReady(true)},900);return ()=>clearTimeout(t)},[]);
+  useEffect(()=>{if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;const c=navigator.connection;if(c&&(c.saveData||/2g/.test(c.effectiveType||'')))return;let idle;const t=setTimeout(()=>{const load=()=>setVideoReady(true);if('requestIdleCallback' in window)idle=requestIdleCallback(load,{timeout:2500});else load()},1800);return ()=>{clearTimeout(t);if(idle&&'cancelIdleCallback' in window)cancelIdleCallback(idle)}},[]);
 
   const handleScrollToProjects = (e) => {
     e.preventDefault();

@@ -1,4 +1,4 @@
-import React, { Suspense, lazy } from 'react';
+import React, { Suspense, lazy, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import SEO from '../components/SEO';
@@ -9,6 +9,7 @@ const Projects=lazy(()=>import('../components/Projects'));
 import ServiceCard from '../components/ServiceCard';
 import { useContent } from '../context/ContentContext';
 
+const BelowFold=({children})=>{const ref=useRef(null);const[show,setShow]=useState(false);useEffect(()=>{const el=ref.current;if(!el||!('IntersectionObserver' in window)){setShow(true);return}const o=new IntersectionObserver(e=>{if(e[0].isIntersecting){setShow(true);o.disconnect()}},{rootMargin:'700px'});o.observe(el);return ()=>o.disconnect()},[]);return <div ref={ref}>{show?children:<div style={{minHeight:600}} aria-hidden="true" />}</div>};
 const Home = () => {
   const { services, processSteps, faq, siteInfo } = useContent();
   return (
@@ -40,7 +41,7 @@ const Home = () => {
           <div><p className="text-slate-300 leading-relaxed">We build WordPress, Shopify, SaaS and n8n automation work for other agencies. You talk to your client, we do the building, and we test everything before we hand it over.</p><a href={`${siteInfo?.contact?.whatsappLink || 'https://wa.me/923255269507'}?text=${encodeURIComponent('WEBSITE - White-label agency partner enquiry. Goal: . Platform: .')}`} target="_blank" rel="noreferrer noopener" className="btn-primary mt-6">Talk to us on WhatsApp</a></div>
         </div>
       </section>
-      <Suspense fallback={null}><Skills /><Encryption /><Projects /></Suspense>
+      <BelowFold><Suspense fallback={null}><Skills /><Encryption /><Projects /></Suspense></BelowFold>
       <section className="py-16 px-4 sm:px-8 max-w-7xl mx-auto w-full" aria-labelledby="home-markets"><div className="cosmic-card p-8 sm:p-12"><h2 id="home-markets" className="text-3xl sm:text-4xl font-extrabold text-white">We work with clients in many countries</h2><p className="text-slate-300 mt-4 max-w-3xl leading-relaxed">We work online with businesses in Pakistan, the UAE, Saudi Arabia, the UK, USA, Canada, Australia and Europe. You see the work before it goes live, we reply in your working hours, and we test everything before handover.</p><ul className="flex flex-wrap gap-2 mt-6">{['Pakistan','UAE','Saudi Arabia','United Kingdom','USA','Canada','Australia','Europe'].map(m=><li key={m} className="rounded-full border border-white/15 bg-white/[0.04] px-3 py-1.5 text-sm text-slate-200">{m}</li>)}</ul><Link to="/markets" className="btn-secondary mt-7">See the countries we work with <ArrowRight size={16} aria-hidden="true" /></Link></div></section>
       <section className="py-20 px-4 sm:px-8 max-w-7xl mx-auto w-full" aria-labelledby="home-process">
         <div className="text-center mb-12"><h2 id="home-process" className="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">A simple project process</h2><p className="text-slate-300 mt-4">You always know what is being built, what Hussain needs from you and what happens next.</p></div>
