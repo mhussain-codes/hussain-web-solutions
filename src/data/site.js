@@ -2,9 +2,9 @@ export const siteInfo = {
   businessName: "Hussain Web Solutions",
   shortName: "HWS",
   founder: "M Hussain Masood",
-  positioning: "Founder, Hussain Web Solutions | WordPress & Shopify Developer | WooCommerce, SaaS & AI Automation",
+  positioning: "Founder, Hussain Web Solutions | WordPress, Shopify, Web, SaaS & n8n Development",
   tagline: "Build. Automate. Grow.",
-  description: "Hussain Web Solutions builds WordPress, Shopify and WooCommerce websites, SaaS management systems, dashboards and AI automation for small businesses and agencies.",
+  description: "Hussain Web Solutions builds WordPress and Shopify websites and stores, custom web development, SaaS development and n8n automation for small businesses and agencies.",
   contact: {
     whatsapp: "+92 325 5269 507",
     whatsappLink: "https://wa.me/923255269507",
@@ -18,7 +18,7 @@ export const siteInfo = {
     location: "Remote / Available Globally"
   },
   seo: {
-    title: "WordPress & Shopify Developer | Hussain Web Solutions",
-    description: "Hussain Web Solutions builds WordPress, Shopify, WooCommerce, SaaS dashboards and AI automation for small businesses and agencies."
+    title: "WordPress, Shopify, n8n & SaaS Development | Hussain Web Solutions",
+    description: "Hussain Web Solutions builds WordPress and Shopify websites and stores, custom web development, SaaS development and n8n automation for small businesses and agencies."
   }
 };

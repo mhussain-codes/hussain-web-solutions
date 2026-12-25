@@ -3,50 +3,50 @@ import { Code, Globe, Workflow, ShoppingBag, Zap, Cpu } from 'lucide-react';
 export const services = [
   {
     id: "web-development",
-    title: "React Dashboard Web App",
-    category: "React Web Apps & Dashboards",
-    description: "Responsive websites built with clean semantic code, clear page structure, and structured content tailored to business objectives.",
+    title: "Custom Web Development",
+    category: "Websites and Dashboards",
+    description: "A custom website or dashboard made for your business. It works well on phones and computers and is easy for customers to understand.",
     icon: Code,
-    deliverables: ["Modern React & Vite architecture", "Mobile-first responsive design", "Custom interactive components", "Semantic HTML & accessible structure"]
+    deliverables: ["Works on phone, tablet and computer", "Fast and easy to use", "Clear pages and buttons", "Easy for everyone to read and use"]
   },
   {
     id: "shopify-ecommerce",
     title: "Shopify Store Ready To Sell",
-    category: "Storefront Engineering",
-    description: "Mobile-friendly Shopify and WooCommerce storefronts featuring clear product pages, cart setup and checkout configuration.",
+    category: "Online Stores",
+    description: "A Shopify or WooCommerce online store that is easy to shop from on a phone, with clear product pages and simple checkout.",
     icon: ShoppingBag,
-    deliverables: ["Custom Shopify Liquid sections", "Clear product page layouts", "Cart and checkout setup", "WooCommerce custom setups"]
+    deliverables: ["Shopify store setup and design", "Clear product pages with prices", "Cart and checkout setup", "WooCommerce store setup"]
   },
   {
     id: "wordpress-elementor",
     title: "WordPress & WooCommerce",
-    category: "Content Management",
-    description: "Tailored WordPress and Elementor development giving you content control with clean layouts, reliable plugin architecture, and careful plugin choices.",
+    category: "WordPress Websites",
+    description: "A WordPress website you can update yourself, with a clean design and only the tools you really need.",
     icon: Globe,
-    deliverables: ["Custom Elementor templates", "Lightweight plugin configuration", "Client-editable dynamic content", "Basic security and backup setup"]
+    deliverables: ["Design made for your business", "You can edit text and photos yourself", "Only needed tools, nothing extra", "Basic security and backup setup"]
   },
   {
     id: "automation-bots",
     title: "AI, WhatsApp & n8n Automation",
-    category: "Intelligent Systems",
-    description: "Practical digital automation for repetitive business tasks, automated customer inquiry handling via WhatsApp, and live notification dashboards.",
+    category: "Automation for Daily Work",
+    description: "Simple n8n and WhatsApp automation for work you repeat every day, like replying to customer messages and sending order updates.",
     icon: Workflow,
-    deliverables: ["WhatsApp business inquiry routing", "Custom API & webhook integrations", "Automated alert & notification systems", "Form lead dispatch to email & CRM"]
+    deliverables: ["WhatsApp replies sent to the right person", "Your apps connected to each other", "Automatic alerts and updates", "Website enquiries sent to your email"]
   },
   {
     id: "performance-optimization",
-    title: "White-label Agency Partner",
-    category: "For Digital Agencies",
-    description: "Your agency sells, Hussain Web Solutions builds quietly behind your brand with clear milestones, confidentiality and tested handover.",
+    title: "Building for Other Agencies",
+    category: "For Other Agencies",
+    description: "Your agency sells the project. We build it under your name, keep your client details private, and test it before handover.",
     icon: Zap,
-    deliverables: ["Confidential white-label delivery", "Clear milestones and staging preview", "WordPress, Shopify, SaaS and automation", "Tested handover to your agency"]
+    deliverables: ["Your client details stay private", "You see the work before it goes live", "WordPress, Shopify, SaaS and n8n work", "Tested before we hand it to you"]
   },
   {
     id: "digital-products",
-    title: "SaaS Management Systems & Dashboards",
+    title: "SaaS Development & Dashboards",
     category: "SaaS and Dashboards",
-    description: "SaaS management systems for school, hospital, shop and business teams with multi-user dashboard, reports, subscription and billing flows.",
+    description: "SaaS development for school, hospital, shop and business teams: one simple system for your users, records, payments and reports.",
     icon: Cpu,
-    deliverables: ["School, hospital and shop systems", "Multi-user dashboard and roles", "Dashboard reports and exports", "Subscription and billing flows"]
+    deliverables: ["School, hospital and shop systems", "Separate logins for your team", "Reports you can download", "Monthly plans and payments"]
   }
 ];

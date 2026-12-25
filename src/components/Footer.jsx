@@ -34,12 +34,12 @@ const Footer = () => {
     {
       title: 'Services',
       data: [
-        { name: 'Custom Web Development', icon: null, link: '/services/web-development' },
+        { name: 'Web Development', icon: null, link: '/services/web-development' },
         { name: 'Shopify & WooCommerce', icon: null, link: '/services/shopify-ecommerce' },
         { name: 'WordPress & Elementor', icon: null, link: '/services/wordpress-elementor' },
-        { name: 'AI & WhatsApp Automation', icon: null, link: '/services/automation-bots' },
+        { name: 'AI, WhatsApp & n8n Automation', icon: null, link: '/services/automation-bots' },
         { name: 'Technical SEO & Speed', icon: null, link: '/services/performance-optimization' },
-        { name: 'SaaS & Dashboards', icon: null, link: '/services/digital-products' },
+        { name: 'SaaS Development', icon: null, link: '/services/digital-products' },
       ],
     },
     {
@@ -91,7 +91,7 @@ const Footer = () => {
                 return link.startsWith('/') ? (
                   <Link key={`${column.title}-${name}`} to={link} className={cls}>{inner}</Link>
                 ) : (
-                  <a key={`${column.title}-${name}`} href={link} target="_blank" rel="noreferrer noopener" className={cls}>{inner}</a>
+                  <a key={`${column.title}-${name}`} href={link} target="_blank" rel="me noreferrer noopener" className={cls}>{inner}</a>
                 );
               })}
             </div>
@@ -99,7 +99,7 @@ const Footer = () => {
         </div>
 
         <div className="text-sm text-gray-400 text-center border-t border-white/5 pt-6 w-full">
-          &copy; {currentYear} Hussain Web Solutions. Founder-led WordPress, Shopify, WooCommerce, SaaS and AI Automation. Build. Automate. Grow.
+          &copy; {currentYear} Hussain Web Solutions. WordPress, Shopify, web development, SaaS development and n8n automation. Build. Automate. Grow.
         </div>
       </div>
     </footer>

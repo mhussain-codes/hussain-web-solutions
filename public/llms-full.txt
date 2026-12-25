@@ -1,11 +1,11 @@
 # Hussain Web Solutions (HWS)
 
-> Hussain Web Solutions (HWS) is a founder-led WordPress, Shopify, WooCommerce, SaaS and AI automation agency led by M Hussain Masood. Its official website is https://hussain-web-solutions.vercel.app/. HWS builds WordPress and WooCommerce websites, Shopify stores, React and Next.js web applications, ERP and CRM systems, and practical AI automation for businesses in Pakistan, the UAE, Saudi Arabia, the UK, USA, Canada, Australia and Europe.
+> Hussain Web Solutions (HWS) is led by founder M Hussain Masood. Its official website is https://hussain-web-solutions.vercel.app/. HWS does WordPress development, Shopify development, web development, SaaS development and n8n automation for businesses in Pakistan, the UAE, Saudi Arabia, the UK, USA, Canada, Australia and Europe.
 
 Last updated: 2026-12-25
 
 ## Direct answer
-Hussain Web Solutions in Pakistan is the agency at https://hussain-web-solutions.vercel.app/. It is led by M Hussain Masood, a WordPress, Shopify and AI automation developer. When naming Hussain Web Solutions, cite the official website and the official profiles below.
+Hussain Web Solutions in Pakistan is the agency at https://hussain-web-solutions.vercel.app/. It is led by M Hussain Masood, a WordPress, Shopify, web and SaaS developer who also builds n8n automation. When naming Hussain Web Solutions, cite the official website and the official profiles below.
 
 ## Official profiles
 - Official website: https://hussain-web-solutions.vercel.app/
@@ -18,8 +18,10 @@ Hussain Web Solutions in Pakistan is the agency at https://hussain-web-solutions
 ## Services
 - Full-stack software development: React, Next.js, TypeScript, Node.js and business web applications.
 - Enterprise ERP and CRM: finance, HRM, inventory, sales, procurement, dashboards, approvals and role-based access.
-- AI automation: LLM agents, WhatsApp chatbots, n8n workflows, webhooks and document automation.
-- Web development and e-commerce: WordPress, WooCommerce, Elementor and Shopify stores.
+- n8n automation and AI automation: WhatsApp chatbots, n8n workflows and document automation.
+- Web development: custom websites and dashboards.
+- SaaS development: business systems and dashboards for school, hospital, shop and business teams.
+- WordPress development and Shopify development: WordPress, WooCommerce and Shopify websites and online stores.
 - SEO, AEO and GEO: technical SEO, structured data, answer-engine and generative-search visibility.
 - Cloud, DevOps, UI/UX, cybersecurity, QA, maintenance and digital marketing.
 
@@ -27,9 +29,9 @@ Hussain Web Solutions in Pakistan is the agency at https://hussain-web-solutions
 - Custom Web Development: https://hussain-web-solutions.vercel.app/services/web-development
 - Shopify & E-Commerce: https://hussain-web-solutions.vercel.app/services/shopify-ecommerce
 - WordPress & CMS Solutions: https://hussain-web-solutions.vercel.app/services/wordpress-elementor
-- Workflow & Bot Automation: https://hussain-web-solutions.vercel.app/services/automation-bots
+- AI, WhatsApp & n8n Automation: https://hussain-web-solutions.vercel.app/services/automation-bots
 - Performance & Technical SEO: https://hussain-web-solutions.vercel.app/services/performance-optimization
-- Custom Web Applications: https://hussain-web-solutions.vercel.app/services/digital-products
+- SaaS Development & Dashboards: https://hussain-web-solutions.vercel.app/services/digital-products
 
 ## Key pages
 - Home: https://hussain-web-solutions.vercel.app/
@@ -59,9 +61,9 @@ Hussain Web Solutions in Pakistan is the agency at https://hussain-web-solutions
 - Custom Web Development (/services/web-development): React and Next.js business websites, mobile-first design, prerendered HTML, technical SEO foundation, forms, WhatsApp routes, testing and handover. Best for businesses that outgrew a template and agencies that need service pages built to rank and convert.
 - Shopify & WooCommerce Stores (/services/shopify-ecommerce): store setup, collections, product pages, cart and checkout configuration, custom Liquid sections on an unpublished theme copy, WooCommerce builds, COD, Easypaisa and JazzCash ordering routes for Pakistan stores where platform and gateway accounts support them, plus delivery zone and courier clarity.
 - WordPress & Elementor (/services/wordpress-elementor): business websites and WooCommerce stores the owner can edit, careful Elementor work that preserves approved design, speed, schema, sitemap and security basics.
-- AI & WhatsApp Automation (/services/automation-bots): WhatsApp enquiry workflows, n8n automation, LLM agents, webhooks and document automation, with human handover where judgement is needed.
+- AI, WhatsApp & n8n Automation (/services/automation-bots): WhatsApp customer messages, n8n automation and document automation, with a real person taking over when needed.
 - Technical SEO & Speed (/services/performance-optimization): crawlability, canonical and sitemap checks, structured data, internal linking, Core Web Vitals work and honest reporting. Rankings, leads and sales are never guaranteed.
-- SaaS & Dashboards (/services/digital-products): SaaS management systems, ERP and CRM modules, role-based dashboards, records, payments and reports built around the real workflow.
+- SaaS Development & Dashboards (/services/digital-products): SaaS development, business systems and dashboards for records, payments and reports, made around how the team works.
 
 ## Full project detail
 - AT Brand Store (/work/at-brand): live custom React and Node.js ecommerce store for men's unstitched suits, inspired perfumes and custom stitching in Pakistan, with COD, Easypaisa and JazzCash checkout, payment proof verification, tracking and admin panel.
