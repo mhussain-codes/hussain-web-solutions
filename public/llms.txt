@@ -41,6 +41,13 @@ Hussain Web Solutions in Pakistan is the agency at https://hussain-web-solutions
 - Performance & Technical SEO: https://hussain-web-solutions.vercel.app/services/performance-optimization
 - SaaS Development & Dashboards: https://hussain-web-solutions.vercel.app/services/digital-products
 
+## How a project works
+1. Understand your goal: We talk about your business, your customers, and what the website must do for you.
+2. Design the pages: We design clear pages that look good and are easy to use on phones first.
+3. Build it: We build your WordPress, Shopify, web or SaaS project and connect the tools you need.
+4. Testing & Launch: We test on phone and computer and check Google search basics before launch.
+- Process details: https://hussain-web-solutions.vercel.app/services#services-process
+
 ## Key pages
 - Home: https://hussain-web-solutions.vercel.app/
 - Services: https://hussain-web-solutions.vercel.app/services

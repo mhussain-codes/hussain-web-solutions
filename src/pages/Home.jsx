@@ -8,13 +8,14 @@ const Encryption=lazy(()=>import('../components/Encryption'));
 const Projects=lazy(()=>import('../components/Projects'));
 import ServiceCard from '../components/ServiceCard';
 import { useContent } from '../context/ContentContext';
+import { buildProcessHowTo } from '../data/processSchema';
 
 const BelowFold=({children})=>{const ref=useRef(null);const[show,setShow]=useState(false);useEffect(()=>{const el=ref.current;if(!el||!('IntersectionObserver' in window)){setShow(true);return}const o=new IntersectionObserver(e=>{if(e[0].isIntersecting){setShow(true);o.disconnect()}},{rootMargin:'700px'});o.observe(el);return ()=>o.disconnect()},[]);return <div ref={ref}>{show?children:<div style={{minHeight:600}} aria-hidden="true" />}</div>};
 const Home = () => {
   const { services, processSteps, faq, siteInfo } = useContent();
   return (
     <div className="h-full w-full flex flex-col">
-      <SEO title="WordPress, Shopify, n8n & SaaS Development | Hussain Web Solutions" description="Hussain Web Solutions builds WordPress and Shopify websites and stores, custom web development, SaaS development and n8n automation for small businesses and agencies." canonical="https://hussain-web-solutions.vercel.app/" jsonLd={{"@context":"https://schema.org","@type":"ProfilePage","@id":"https://hussain-web-solutions.vercel.app/#profilepage",url:"https://hussain-web-solutions.vercel.app/",name:"M Hussain Masood, Founder of Hussain Web Solutions",mainEntity:{"@id":"https://hussain-web-solutions.vercel.app/#person"}}} />
+      <SEO title="WordPress, Shopify, n8n & SaaS Development | Hussain Web Solutions" description="Hussain Web Solutions builds WordPress and Shopify websites and stores, custom web development, SaaS development and n8n automation for small businesses and agencies." canonical="https://hussain-web-solutions.vercel.app/" jsonLd={[{"@context":"https://schema.org","@type":"ProfilePage","@id":"https://hussain-web-solutions.vercel.app/#profilepage",url:"https://hussain-web-solutions.vercel.app/",name:"M Hussain Masood, Founder of Hussain Web Solutions",mainEntity:{"@id":"https://hussain-web-solutions.vercel.app/#person"}},buildProcessHowTo(processSteps,"https://hussain-web-solutions.vercel.app/#home-process","A simple project process with Hussain Web Solutions")]} />
       <Hero />
       <section className="py-20 px-4 sm:px-8 max-w-7xl mx-auto w-full" aria-labelledby="home-services">
         <div className="text-center mb-12">
