@@ -79,3 +79,9 @@ Hussain Web Solutions is remote-first from Pakistan and serves Pakistan, the UAE
 - How do I start? DM "WEBSITE" with your goal and platform on WhatsApp, use the contact form, or book a meeting.
 - Do you guarantee rankings or sales? No. HWS builds the technical and content foundation honestly and never guarantees ranking, leads, sales or ROAS.
 - Can I update my website myself? Where regular changes are needed, an editable content route or CMS and a handover guide are included.
+- Shopify or WooCommerce? Shopify for a hosted store that is quick to launch and easy to run; WooCommerce for full control, custom checkout or courier rules and lower recurring platform fees, with hosting and updates to manage. Both can support cash on delivery and WhatsApp ordering routes.
+- Do you work white-label for agencies? Yes. HWS builds behind your agency brand, your agency keeps the client relationship, scope and confidentiality terms are agreed in writing before client details are shared, work is previewed on staging and handover is tested.
+- Who owns the domain, hosting and accounts? The client, where practical, including analytics and Search Console, with HWS given build access and a documented handover so the client is never locked out.
+- Can a Pakistan store accept COD, Easypaisa and JazzCash? Yes, where the platform and merchant accounts support them, with clear delivery charges and WhatsApp order confirmation to reduce fake or refused orders. Gateway approval and fees stay with the payment provider.
+- What stays human in AI automation? Pricing commitments, refunds, complaints and customer promises need human approval. Automation handles common enquiries, lead qualification, routing, follow-up reminders, notifications and simple reports.
+- Full FAQ with direct answers: https://hussain-web-solutions.vercel.app/faq

@@ -18,7 +18,7 @@ const Markets = () => (
   <div className="py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <SEO
       title="Web Agency for Global Markets | Hussain Web Solutions"
-      description="Hussain Web Solutions delivers WordPress, Shopify, WooCommerce and AI automation remotely in Pakistan, UAE, Saudi Arabia, UK, USA, Canada and Australia."
+      description="Hussain Web Solutions: WordPress, Shopify, WooCommerce and AI automation for Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe, remote-first."
       canonical="https://hussain-web-solutions.vercel.app/markets"
       jsonLd={{'@context':'https://schema.org','@type':'ProfessionalService',name:'Hussain Web Solutions',url:'https://hussain-web-solutions.vercel.app/',areaServed:markets.map(([name])=>({'@type':name==='Europe'?'Place':'Country',name})),sameAs:['https://www.linkedin.com/in/m-hussain-masood/','https://www.instagram.com/hussainxwebsolutions/','https://www.facebook.com/share/19oD9ePT1J/','https://www.fiverr.com/hussain5447','https://github.com/mhussain-codes']}}
     />

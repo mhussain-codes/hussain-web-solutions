@@ -13,7 +13,7 @@ const FAQ = () => {
     <div className="py-20 md:py-28 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO 
         title="Frequently Asked Questions | Hussain Web Solutions"
-        description="Common questions about working with Hussain Web Solutions: web development, Shopify and WordPress timelines, pricing, AI automation and support."
+        description="Direct answers from Hussain Web Solutions: Shopify or WooCommerce, white-label agency work, pricing, timelines, ownership, COD payments and AI automation."
         canonical="https://hussain-web-solutions.vercel.app/faq" jsonLd={{ "@context":"https://schema.org", "@type":"FAQPage", mainEntity: faq.map(item=>({ "@type":"Question", name:item.question, acceptedAnswer:{ "@type":"Answer", text:item.answer } })) }}
       />
       <Reveal>
@@ -50,7 +50,7 @@ const FAQ = () => {
                   </span>
                 </button>
                 <div 
-                  id={`faq-panel-${index}`} role="region" aria-labelledby={`faq-button-${index}`} hidden={!isOpen} className={`px-6 overflow-hidden transition-all duration-300 ease-in-out ${
+                  id={`faq-panel-${index}`} role="region" aria-labelledby={`faq-button-${index}`} className={`px-6 overflow-hidden transition-all duration-300 ease-in-out ${
                     isOpen ? 'max-h-96 pb-5 opacity-100' : 'max-h-0 opacity-0'
                   }`}
                 >
@@ -63,6 +63,14 @@ const FAQ = () => {
           );
         })}
       </div>
+
+      <nav aria-label="Related pages" className="flex flex-wrap justify-center gap-x-6 gap-y-3 mb-16 text-sm">
+        <Link to="/services" className="text-violet-300 hover:text-white underline underline-offset-4">All services</Link>
+        <Link to="/services/shopify-ecommerce" className="text-violet-300 hover:text-white underline underline-offset-4">Shopify and WooCommerce stores</Link>
+        <Link to="/services/automation-bots" className="text-violet-300 hover:text-white underline underline-offset-4">AI and WhatsApp automation</Link>
+        <Link to="/markets" className="text-violet-300 hover:text-white underline underline-offset-4">Markets we serve</Link>
+        <Link to="/book-meeting" className="text-violet-300 hover:text-white underline underline-offset-4">Book a meeting</Link>
+      </nav>
 
       <Reveal delay={200}>
         <div className="cosmic-card p-8 md:p-10 text-center max-w-2xl mx-auto">
