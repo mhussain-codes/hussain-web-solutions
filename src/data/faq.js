@@ -5,11 +5,11 @@ export const faq = [
   },
   {
     question: "How do you handle remote collaboration across different time zones?",
-    answer: "We work with clients across Pakistan, the UAE, Saudi Arabia, the UK, the USA, Canada, Australia and Europe. We maintain clear asynchronous communication via WhatsApp, email, and scheduled video calls, providing transparent milestone updates, staging previews, and regular updates."
+    answer: "We work with clients in Pakistan, the UAE, Saudi Arabia, the UK, USA, Canada, Australia and Europe. We talk on WhatsApp and email, book video calls in your time, and show you the work before launch."
   },
   {
     question: "Do you build custom Shopify themes or use pre-made templates?",
-    answer: "We build both bespoke custom Shopify sections from scratch (Liquid, CSS, JavaScript) and customize premium themes to align strictly with your brand identity and conversion goals, ensuring careful app choices."
+    answer: "Both. We can make custom Shopify sections for your store, or improve a good theme to match your brand. We only add apps your store really needs, so it stays fast and easy to run."
   },
   {
     question: "Can you develop custom web applications beyond standard CMS websites?",
@@ -17,11 +17,11 @@ export const faq = [
   },
   {
     question: "How is website speed, mobile responsiveness, and SEO addressed?",
-    answer: "Every website is engineered mobile-first with clean semantic HTML, optimized asset loading, and structured JSON-LD schema. We test across real device resolutions to ensure performance, accessibility and basic SEO."
+    answer: "Every website is made phone first, loads fast, and has clear pages Google can read. We test it on phone and computer before launch and set up the basic search settings."
   },
   {
     question: "What is your typical project timeline?",
-    answer: "Standard corporate websites and specialized landing pages typically take 1 to 2 weeks. Custom Shopify stores, multi-page platforms, or web applications with custom logic take 2 to 4 weeks depending on the exact scope and integrations. Timelines are established clearly before work begins."
+    answer: "A simple business website usually takes 1 to 2 weeks. A Shopify store or a bigger website with special features usually takes 2 to 4 weeks. We agree the time clearly before work starts."
   },
   {
     question: "How can I start a project or get a quote?",
@@ -67,5 +67,14 @@ export const faq = [
   {
     question: "What can WhatsApp and AI automation do, and what stays human?",
     answer: "WhatsApp and AI automation can answer common enquiries, qualify leads, route messages to the right person, send follow-up reminders, notify your team about new orders or forms, and assemble simple reports. Pricing commitments, refunds, complaints and anything involving money or a customer promise stay with a human for approval, so automation saves time without making decisions it should not make."
+  }
+  ,
+  {
+    question: "Can you build a SaaS dashboard for my business?",
+    answer: "Yes. Hussain Web Solutions builds simple SaaS dashboards and business systems for records, users, payments, orders and reports, for example for a school, hospital, shop or agency team. We start with the parts you need most, test with sample data first, and keep real customer data separate and safe."
+  },
+  {
+    question: "What is n8n automation in simple words?",
+    answer: "n8n automation connects the tools you already use so repeated work happens by itself. For example, a new website form can send you a WhatsApp message, save the lead in a sheet, and remind your team to follow up. Hussain Web Solutions checks your tools first and tells you honestly what can be connected."
   }
 ];

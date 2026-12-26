@@ -18,7 +18,7 @@ export const siteInfo = {
     location: "Remote / Available Globally"
   },
   seo: {
-    title: "WordPress, Shopify, n8n & SaaS Development | Hussain Web Solutions",
-    description: "Hussain Web Solutions builds WordPress and Shopify websites and stores, custom web development, SaaS development and n8n automation for small businesses and agencies."
+    title: "WordPress, Shopify, n8n & SaaS | Hussain Web Solutions",
+    description: "Hussain Web Solutions builds WordPress, Shopify, web, SaaS and n8n automation work for small businesses and agencies. DM WEBSITE to start."
   }
 };

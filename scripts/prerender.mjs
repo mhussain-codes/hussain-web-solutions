@@ -11,10 +11,10 @@ const template = readFileSync(join(root, 'dist/index.html'), 'utf-8');
 const SITE = 'https://hussain-web-solutions.vercel.app';
 
 const routes = [
-  ['/', 'WordPress, Shopify, n8n & SaaS Development | Hussain Web Solutions', 'Hussain Web Solutions builds WordPress and Shopify websites and stores, custom web development, SaaS development and n8n automation for small businesses and agencies.'],
+  ['/', 'WordPress, Shopify, n8n & SaaS | Hussain Web Solutions', 'Hussain Web Solutions builds WordPress, Shopify, web, SaaS and n8n automation work for small businesses and agencies. DM WEBSITE to start.'],
   ['/work', 'Selected Web Development Work | Hussain Web Solutions', 'Selected work: TimeCraft Shopify demo theme, AT Brand, CherryFlows, Unique Match Maker, Rainbow Factory, CopyPaste Chat and Aleeza demo.'],
-  ['/services', 'WordPress, Shopify, n8n & SaaS Services | Hussain Web Solutions', 'WordPress development, Shopify development, web development, SaaS development and n8n automation services for small businesses and agencies.'],
-  ['/markets', 'Web Agency for Global Markets | Hussain Web Solutions', 'Hussain Web Solutions: WordPress, Shopify, web development, SaaS development and n8n automation for Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe.'],
+  ['/services', 'WordPress, Shopify & SaaS Services | Hussain Web Solutions', 'WordPress development, Shopify development, web development, SaaS development and n8n automation services for small businesses and agencies.'],
+  ['/markets', 'Web Agency for Global Markets | Hussain Web Solutions', 'Hussain Web Solutions serves Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe with WordPress, Shopify, SaaS and n8n work.'],
   ['/about', 'About M Hussain Masood | Hussain Web Solutions', 'About founder M Hussain Masood and Hussain Web Solutions: WordPress, Shopify, web development, SaaS development and n8n automation.'],
   ['/faq', 'Frequently Asked Questions | Hussain Web Solutions', 'Direct answers from Hussain Web Solutions: Shopify or WooCommerce, white-label agency work, pricing, timelines, ownership, COD payments and AI automation.'],
   ['/contact', 'Contact Hussain Web Solutions | DM WEBSITE', 'Message WEBSITE with your goal for WordPress, Shopify, web development, SaaS development or n8n automation work.'],
