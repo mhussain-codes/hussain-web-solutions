@@ -12,7 +12,7 @@ const SITE = 'https://hussain-web-solutions.vercel.app';
 
 const routes = [
   ['/', 'WordPress, Shopify, n8n & SaaS | Hussain Web Solutions', 'Hussain Web Solutions builds WordPress, Shopify, web, SaaS and n8n automation work for small businesses and agencies. DM WEBSITE to start.'],
-  ['/work', 'Selected Web Development Work | Hussain Web Solutions', 'Selected work: TimeCraft Shopify demo theme, AT Brand, CherryFlows, Unique Match Maker, Rainbow Factory, CopyPaste Chat and Aleeza demo.'],
+  ['/work', 'Selected Web Development Work | Hussain Web Solutions', 'Selected work: AT Brand, CherryFlows, GarbTogs Industry, Rainbow Factory, Unique Match Maker, CopyPaste Chat, TimeCraft Shopify demo and Aleeza demo.'],
   ['/services', 'WordPress, Shopify & SaaS Services | Hussain Web Solutions', 'WordPress development, Shopify development, web development, SaaS development and n8n automation services for small businesses and agencies.'],
   ['/markets', 'Web Agency for Global Markets | Hussain Web Solutions', 'Hussain Web Solutions serves Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe with WordPress, Shopify, SaaS and n8n work.'],
   ['/about', 'About M Hussain Masood | Hussain Web Solutions', 'About founder M Hussain Masood and Hussain Web Solutions: WordPress, Shopify, web development, SaaS development and n8n automation.'],
@@ -34,6 +34,7 @@ const PROJECT_OG = {
   'copypaste-chat': ['/images/copypaste-chat-20261216.webp', 1200, 750],
   'timecraft-shopify-theme': ['/images/timecraft-20261216.webp', 1200, 750],
   'aleeza-designer-demo': ['/images/aleeza-designer-demo-20261216.webp', 882, 551],
+  'garbtogs-industry': ['/images/garbtogs-industry-custom-apparel-manufacturer-website-sialkot.webp', 1200, 750],
 };
 
 // Project ids parsed from source (the data module imports images, so it cannot be imported directly in Node).

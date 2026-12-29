@@ -31,7 +31,7 @@ export const serviceDetails = [
       { q: "Will I be able to update the website myself?", a: "Yes. Where you need regular content changes, the build includes an editable content route or CMS, plus a short handover guide. Where content rarely changes, a fast static site with agency support can be the cheaper option, and we explain the tradeoff before you choose." },
       { q: "Do you work with clients outside Pakistan?", a: "Yes. Hussain Web Solutions is remote-first and serves clients in Pakistan, the UAE, Saudi Arabia, the UK, USA, Canada, Australia and Europe, with meetings booked in your timezone." }
     ],
-    relatedProjects: ["cherryflows", "aleeza-designer-demo", "copypaste-chat"]
+    relatedProjects: ["garbtogs-industry", "cherryflows", "aleeza-designer-demo"]
   },
   {
     id: "shopify-ecommerce",

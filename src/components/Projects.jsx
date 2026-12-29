@@ -10,7 +10,7 @@ const resolveImage = (img, id) => {
   if (id === 'timecraft-shopify-theme') return timecraftFullImg;
   if (id === 'unique-match-maker') return uniqueMatchFullImg;
   if (typeof img === 'string' && (img.startsWith('http') || img.startsWith('data:') || img.startsWith('/'))) return img;
-  const fallbackMap = {'at-brand':'/images/at-brand-20261216.webp','cherryflows':'/images/cherryflows-20261216.webp','rainbow-factory':'/images/rainbow-factory-20261216.webp','copypaste-chat':'/images/copypaste-chat-20261216.webp','aleeza-designer-demo':'/images/aleeza-designer-demo-20261216.webp'};
+  const fallbackMap = {'at-brand':'/images/at-brand-20261216.webp','cherryflows':'/images/cherryflows-20261216.webp','rainbow-factory':'/images/rainbow-factory-20261216.webp','copypaste-chat':'/images/copypaste-chat-20261216.webp','aleeza-designer-demo':'/images/aleeza-designer-demo-20261216.webp','garbtogs-industry':'/images/garbtogs-industry-custom-apparel-manufacturer-website-sialkot.webp'};
   return fallbackMap[id] || '/images/at-brand-20261216.webp';
 };
 
@@ -22,7 +22,7 @@ const Projects = () => {
   // Predefined high-fidelity outlines matching the style in the user's sample image
   const projectOutlines = {};
 
-  // All 7 projects with resolved images and comprehensive outlines
+  // All 8 projects with resolved images and comprehensive outlines
   const rawProjects = (projects && projects.length > 0 ? projects : []);
 
   const sortedProjects = [...rawProjects];
@@ -36,7 +36,7 @@ const Projects = () => {
   // Top 2 Recent Featured Projects (Showcased in Staggered Frosted-Glass Hero Style)
   const topTwoProjects = allProjects.slice(0, 2);
 
-  // The remaining 5 projects (Showcased in the interactive Compact Section)
+  // The remaining projects (Showcased in the interactive Compact Section)
   const remainingProjects = allProjects.slice(2);
 
   const filteredRemaining = filter === 'All' 

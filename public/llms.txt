@@ -66,6 +66,7 @@ Hussain Web Solutions in Pakistan is the agency at https://hussain-web-solutions
 ## Projects
 - CherryFlows: https://hussain-web-solutions.vercel.app/work/cherryflows
 - At Brand: https://hussain-web-solutions.vercel.app/work/at-brand
+- GarbTogs Industry: https://hussain-web-solutions.vercel.app/work/garbtogs-industry
 - Unique Match Maker: https://hussain-web-solutions.vercel.app/work/unique-match-maker
 - TimeCraft Shopify Demo Theme: https://hussain-web-solutions.vercel.app/work/timecraft-shopify-theme
 - Rainbow Factory: https://hussain-web-solutions.vercel.app/work/rainbow-factory

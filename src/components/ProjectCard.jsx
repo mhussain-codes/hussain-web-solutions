@@ -15,6 +15,7 @@ const resolveImage = (img, id) => {
     'timecraft-shopify-theme': '/images/timecraft-20261216.webp',
     'timecraft': '/images/timecraft-20261216.webp',
     'cherryflows': '/images/cherryflows-20261216.webp',
+    'garbtogs-industry': '/images/garbtogs-industry-custom-apparel-manufacturer-website-sialkot.webp',
     'skillpathhub': '/images/skillpathhub.webp',
     'aqua-life': '/images/aqua-life.webp',
   };

@@ -46,6 +46,7 @@ Hussain Web Solutions in Pakistan is the agency at https://hussain-web-solutions
 ## Projects
 - CherryFlows: https://hussain-web-solutions.vercel.app/work/cherryflows
 - At Brand: https://hussain-web-solutions.vercel.app/work/at-brand
+- GarbTogs Industry: https://hussain-web-solutions.vercel.app/work/garbtogs-industry
 - Unique Match Maker: https://hussain-web-solutions.vercel.app/work/unique-match-maker
 - TimeCraft Shopify Demo Theme: https://hussain-web-solutions.vercel.app/work/timecraft-shopify-theme
 - Rainbow Factory: https://hussain-web-solutions.vercel.app/work/rainbow-factory
@@ -67,6 +68,7 @@ Hussain Web Solutions in Pakistan is the agency at https://hussain-web-solutions
 
 ## Full project detail
 - AT Brand Store (/work/at-brand): live custom React and Node.js ecommerce store for men's unstitched suits, inspired perfumes and custom stitching in Pakistan, with COD, Easypaisa and JazzCash checkout, payment proof verification, tracking and admin panel.
+- GarbTogs Industry (/work/garbtogs-industry): custom apparel manufacturer website for a Sialkot business with product categories, featured products, manufacturing solutions, FAQs and a WhatsApp quote form. Live at https://garbtogsindustry.vercel.app/
 - CherryFlows (/work/cherryflows): WordPress and Elementor AI automation agency website with service pages and appointment booking; approved design preserved while technical SEO and speed were improved.
 - Rainbow Factory (/work/rainbow-factory): campus marketplace where students sell handmade, beauty and food products, with basket, checkout, payment verification, tracking and Seller Desk admin.
 - Unique Match Maker (/work/unique-match-maker): preview of a matrimonial profile discovery web application with labelled demo profiles, filters, private inquiry flow and Admin Desk. Production needs a database and server authentication.

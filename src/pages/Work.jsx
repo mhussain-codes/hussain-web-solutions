@@ -14,7 +14,7 @@ const Work = () => {
     <div className="py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO 
         title="Selected Web Development Work | Hussain Web Solutions"
-        description="Selected work: TimeCraft Shopify demo theme, AT Brand, CherryFlows, Unique Match Maker, Rainbow Factory, CopyPaste Chat and Aleeza demo."
+        description="Selected work: AT Brand, CherryFlows, GarbTogs Industry, Rainbow Factory, Unique Match Maker, CopyPaste Chat, TimeCraft Shopify demo and Aleeza demo."
         canonical="https://hussain-web-solutions.vercel.app/work"
       />
       

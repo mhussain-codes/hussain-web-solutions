@@ -13,6 +13,7 @@
     <priority>0.9</priority>
     <image:image><image:loc>https://hussain-web-solutions.vercel.app/images/at-brand-20261216.webp</image:loc></image:image>
     <image:image><image:loc>https://hussain-web-solutions.vercel.app/images/cherryflows-20261216.webp</image:loc></image:image>
+    <image:image><image:loc>https://hussain-web-solutions.vercel.app/images/garbtogs-industry-custom-apparel-manufacturer-website-sialkot.webp</image:loc></image:image>
     <image:image><image:loc>https://hussain-web-solutions.vercel.app/images/timecraft-20261216.webp</image:loc></image:image>
     <image:image><image:loc>https://hussain-web-solutions.vercel.app/images/rainbow-factory-20261216.webp</image:loc></image:image>
     <image:image><image:loc>https://hussain-web-solutions.vercel.app/images/unique-match-maker-20261216.webp</image:loc></image:image>
@@ -82,5 +83,6 @@
   <url><loc>https://hussain-web-solutions.vercel.app/services/digital-products</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hussain-web-solutions.vercel.app/work/rainbow-factory</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority><image:image><image:loc>https://hussain-web-solutions.vercel.app/images/rainbow-factory-20261216.webp</image:loc></image:image></url>
   <url><loc>https://hussain-web-solutions.vercel.app/work/copypaste-chat</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority><image:image><image:loc>https://hussain-web-solutions.vercel.app/images/copypaste-chat-20261216.webp</image:loc></image:image></url>
+  <url><loc>https://hussain-web-solutions.vercel.app/work/garbtogs-industry</loc><lastmod>2026-12-29</lastmod><priority>0.7</priority><image:image><image:loc>https://hussain-web-solutions.vercel.app/images/garbtogs-industry-custom-apparel-manufacturer-website-sialkot.webp</image:loc></image:image></url>
   <url><loc>https://hussain-web-solutions.vercel.app/work/aleeza-designer-demo</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority><image:image><image:loc>https://hussain-web-solutions.vercel.app/images/aleeza-designer-demo-20261216.webp</image:loc></image:image></url>
 </urlset>

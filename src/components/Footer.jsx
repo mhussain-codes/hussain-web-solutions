@@ -47,6 +47,7 @@ const Footer = () => {
       data: [
         { name: 'AT Brand Store', icon: null, link: '/work/at-brand' },
         { name: 'CherryFlows', icon: null, link: '/work/cherryflows' },
+        { name: 'GarbTogs Industry', icon: null, link: '/work/garbtogs-industry' },
         { name: 'Rainbow Factory', icon: null, link: '/work/rainbow-factory' },
         { name: 'Unique Match Maker', icon: null, link: '/work/unique-match-maker' },
         { name: 'CopyPaste Chat', icon: null, link: '/work/copypaste-chat' },
