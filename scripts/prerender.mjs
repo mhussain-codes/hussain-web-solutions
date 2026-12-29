@@ -17,8 +17,8 @@ const routes = [
   ['/markets', 'Web Agency for Global Markets | Hussain Web Solutions', 'Hussain Web Solutions serves Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe with WordPress, Shopify, SaaS and n8n work.'],
   ['/about', 'About M Hussain Masood | Hussain Web Solutions', 'About founder M Hussain Masood and Hussain Web Solutions: WordPress, Shopify, web development, SaaS development and n8n automation.'],
   ['/faq', 'Frequently Asked Questions | Hussain Web Solutions', 'Direct answers from Hussain Web Solutions: Shopify or WooCommerce, white-label agency work, pricing, timelines, ownership, COD payments and AI automation.'],
-  ['/contact', 'Contact Hussain Web Solutions | DM WEBSITE', 'Message WEBSITE with your goal for WordPress, Shopify, web development, SaaS development or n8n automation work.'],
-  ['/book-meeting', 'Book a Meeting with M Hussain Masood | Hussain Web Solutions', 'Book a meeting with M Hussain Masood for WordPress, Shopify, web development, SaaS development or n8n automation work.'],
+  ['/contact', 'Start a Project | Hussain Web Solutions', 'Message WEBSITE with your goal for WordPress, Shopify, web development, SaaS development or n8n automation work.'],
+  ['/book-meeting', 'Book a Meeting | Hussain Web Solutions', 'Book a meeting with M Hussain Masood for WordPress, Shopify, web development, SaaS development or n8n automation work.'],
   ['/privacy-policy', 'Privacy Policy | Hussain Web Solutions', 'How Hussain Web Solutions handles contact form and portfolio assistant information.'],
   ['/terms', 'Terms & Conditions | Hussain Web Solutions', 'Terms for using the Hussain Web Solutions website and agreeing web development services.'],
 ];

@@ -82,7 +82,7 @@ const Contact = () => {
     <div className="py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <SEO 
         title="Start a Project | Hussain Web Solutions"
-        description="Start a WordPress, Shopify, WooCommerce, SaaS or AI automation project. Message us on WhatsApp or send the simple form."
+        description="Message WEBSITE with your goal for WordPress, Shopify, web development, SaaS development or n8n automation work."
         canonical="https://hussain-web-solutions.vercel.app/contact"
       />
       <Reveal>
