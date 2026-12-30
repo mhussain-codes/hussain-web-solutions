@@ -37,8 +37,8 @@ const ProjectDetails = () => {
       <SEO 
         title={project.metaTitle || `${project.title || project.name} | M Hussain Masood Portfolio | Hussain Web Solutions`}
         description={project.metaDescription || project.description || `View the ${project.title || project.name} project details. Professional web development by M Hussain Masood.`}
-        canonical={`https://hussain-web-solutions-gamma.vercel.app/work/${project.id}`}
-        image={typeof project.image === "string" ? project.image : undefined} jsonLd={{ "@context":"https://schema.org", "@type":"CreativeWork", name:project.name, description:project.description, url:`https://hussain-web-solutions-gamma.vercel.app/work/${project.id}`, ...(typeof project.image === "string" ? { image:`https://hussain-web-solutions-gamma.vercel.app${project.image.startsWith('/') ? project.image : `/${project.image}`}` } : {}), author:{ "@type":"Person", "@id":"https://hussain-web-solutions-gamma.vercel.app/#person", name:"M Hussain Masood" }, isPartOf:{ "@type":"WebSite", "@id":"https://hussain-web-solutions-gamma.vercel.app/#website" } }}
+        canonical={`https://hussain-web-solutions.vercel.app/work/${project.id}`}
+        image={typeof project.image === "string" ? project.image : undefined} jsonLd={{ "@context":"https://schema.org", "@type":"CreativeWork", name:project.name, description:project.description, url:`https://hussain-web-solutions.vercel.app/work/${project.id}`, ...(typeof project.image === "string" ? { image:`https://hussain-web-solutions.vercel.app${project.image.startsWith('/') ? project.image : `/${project.image}`}` } : {}), author:{ "@type":"Person", "@id":"https://hussain-web-solutions.vercel.app/#person", name:"M Hussain Masood" }, isPartOf:{ "@type":"WebSite", "@id":"https://hussain-web-solutions.vercel.app/#website" } }}
       />
       <Reveal>
         <Link to="/work" className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-400 hover:text-white transition-colors mb-10">

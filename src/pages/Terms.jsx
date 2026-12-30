@@ -2,7 +2,7 @@ import React from 'react';
 import SEO from '../components/SEO';
 const Terms=()=>(
  <div className="py-20 md:py-28 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-  <SEO title="Terms & Conditions | Hussain Web Solutions" description="Terms for using the Hussain Web Solutions website and agreeing web development services." canonical="https://hussain-web-solutions-gamma.vercel.app/terms" />
+  <SEO title="Terms & Conditions | Hussain Web Solutions" description="Terms for using the Hussain Web Solutions website and agreeing web development services." canonical="https://hussain-web-solutions.vercel.app/terms" />
   <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-8 tracking-tight">Terms &amp; Conditions</h1>
   <div className="cosmic-card p-8 md:p-10 space-y-6 text-slate-300 text-sm leading-relaxed">
    <p className="text-xs text-slate-400">Last updated: 10 December 2026</p>

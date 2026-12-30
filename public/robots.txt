@@ -31,4 +31,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://hussain-web-solutions-gamma.vercel.app/sitemap.xml
+Sitemap: https://hussain-web-solutions.vercel.app/sitemap.xml

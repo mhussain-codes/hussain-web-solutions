@@ -83,7 +83,7 @@ const Contact = () => {
       <SEO 
         title="Start a Project | Hussain Web Solutions"
         description="Message WEBSITE with your goal for WordPress, Shopify, web development, SaaS development or n8n automation work."
-        canonical="https://hussain-web-solutions-gamma.vercel.app/contact"
+        canonical="https://hussain-web-solutions.vercel.app/contact"
       />
       <Reveal>
         <div className="text-center mb-16">

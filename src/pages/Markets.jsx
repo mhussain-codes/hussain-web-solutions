@@ -19,8 +19,8 @@ const Markets = () => (
     <SEO
       title="Web Agency for Global Markets | Hussain Web Solutions"
       description="Hussain Web Solutions serves Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe with WordPress, Shopify, SaaS and n8n work."
-      canonical="https://hussain-web-solutions-gamma.vercel.app/markets"
-      jsonLd={{'@context':'https://schema.org','@type':'ProfessionalService',name:'Hussain Web Solutions',url:'https://hussain-web-solutions-gamma.vercel.app/',areaServed:markets.map(([name])=>({'@type':name==='Europe'?'Place':'Country',name})),sameAs:['https://www.linkedin.com/in/m-hussain-masood/','https://www.instagram.com/hussainxwebsolutions/','https://www.facebook.com/share/19oD9ePT1J/','https://www.fiverr.com/hussain5447','https://github.com/mhussain-codes']}}
+      canonical="https://hussain-web-solutions.vercel.app/markets"
+      jsonLd={{'@context':'https://schema.org','@type':'ProfessionalService',name:'Hussain Web Solutions',url:'https://hussain-web-solutions.vercel.app/',areaServed:markets.map(([name])=>({'@type':name==='Europe'?'Place':'Country',name})),sameAs:['https://www.linkedin.com/in/m-hussain-masood/','https://www.instagram.com/hussainxwebsolutions/','https://www.facebook.com/share/19oD9ePT1J/','https://www.fiverr.com/hussain5447','https://github.com/mhussain-codes']}}
     />
     <Reveal>
       <div className="text-center mb-14">

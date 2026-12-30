@@ -14,7 +14,7 @@ const FAQ = () => {
       <SEO 
         title="Frequently Asked Questions | Hussain Web Solutions"
         description="Direct answers from Hussain Web Solutions: Shopify or WooCommerce, white-label agency work, pricing, timelines, ownership, COD payments and AI automation."
-        canonical="https://hussain-web-solutions-gamma.vercel.app/faq" jsonLd={{ "@context":"https://schema.org", "@type":"FAQPage", mainEntity: faq.map(item=>({ "@type":"Question", name:item.question, acceptedAnswer:{ "@type":"Answer", text:item.answer } })) }}
+        canonical="https://hussain-web-solutions.vercel.app/faq" jsonLd={{ "@context":"https://schema.org", "@type":"FAQPage", mainEntity: faq.map(item=>({ "@type":"Question", name:item.question, acceptedAnswer:{ "@type":"Answer", text:item.answer } })) }}
       />
       <Reveal>
         <div className="text-center mb-16">

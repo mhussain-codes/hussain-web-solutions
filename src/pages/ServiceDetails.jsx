@@ -8,7 +8,7 @@ import { services } from '../data/services';
 import { serviceDetails } from '../data/serviceDetails';
 import { projects } from '../data/projects';
 
-const SITE = 'https://hussain-web-solutions-gamma.vercel.app';
+const SITE = 'https://hussain-web-solutions.vercel.app';
 const AREAS = ['Pakistan', 'United Arab Emirates', 'Saudi Arabia', 'United Kingdom', 'United States', 'Canada', 'Australia', 'Europe'];
 
 const ServiceDetails = () => {
