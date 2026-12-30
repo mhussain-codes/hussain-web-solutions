@@ -19,8 +19,8 @@ const Markets = () => (
     <SEO
       title="Web Agency for Global Markets | Hussain Web Solutions"
       description="Hussain Web Solutions serves Pakistan, UAE, Saudi Arabia, UK, USA, Canada, Australia and Europe with WordPress, Shopify, SaaS and n8n work."
-      canonical="https://hussain-web-solutions.vercel.app/markets"
-      jsonLd={{'@context':'https://schema.org','@type':'ProfessionalService',name:'Hussain Web Solutions',url:'https://hussain-web-solutions.vercel.app/',areaServed:markets.map(([name])=>({'@type':name==='Europe'?'Place':'Country',name})),sameAs:['https://www.linkedin.com/in/m-hussain-masood/','https://www.instagram.com/hussainxwebsolutions/','https://www.facebook.com/share/19oD9ePT1J/','https://www.fiverr.com/hussain5447','https://github.com/mhussain-codes']}}
+      canonical="https://hussain-web-solutions-gamma.vercel.app/markets"
+      jsonLd={{'@context':'https://schema.org','@type':'ProfessionalService',name:'Hussain Web Solutions',url:'https://hussain-web-solutions-gamma.vercel.app/',areaServed:markets.map(([name])=>({'@type':name==='Europe'?'Place':'Country',name})),sameAs:['https://www.linkedin.com/in/m-hussain-masood/','https://www.instagram.com/hussainxwebsolutions/','https://www.facebook.com/share/19oD9ePT1J/','https://www.fiverr.com/hussain5447','https://github.com/mhussain-codes']}}
     />
     <Reveal>
       <div className="text-center mb-14">
@@ -34,7 +34,7 @@ const Markets = () => (
         <article key={name} className="cosmic-card p-7">
           <h2 className="text-xl font-bold text-white">Web development for {name}</h2>
           <p className="text-slate-300 mt-3 leading-relaxed">{text}</p>
-          <p className="text-sm text-slate-400 mt-4">Services: <Link className="text-violet-300" to="/services/wordpress-elementor">WordPress</Link>, <Link className="text-violet-300" to="/services/shopify-ecommerce">Shopify and WooCommerce</Link>, <Link className="text-violet-300" to="/services/automation-bots">AI automation</Link>, <Link className="text-violet-300" to="/services/performance-optimization">technical SEO</Link>.</p>
+          <p className="text-sm text-slate-400 mt-4">Services: <Link className="text-violet-300" to="/services/wordpress-elementor">WordPress development</Link>, <Link className="text-violet-300" to="/services/shopify-ecommerce">Shopify and WooCommerce</Link>, <Link className="text-violet-300" to="/services/web-development">web development</Link>, <Link className="text-violet-300" to="/services/digital-products">SaaS development</Link>, <Link className="text-violet-300" to="/services/automation-bots">AI, WhatsApp and n8n automation</Link>, <Link className="text-violet-300" to="/services/performance-optimization">technical SEO</Link>.</p>
         </article>
       ))}
     </div>

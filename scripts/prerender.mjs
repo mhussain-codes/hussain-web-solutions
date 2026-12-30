@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const { render } = await import(join(root, 'dist-server/entry-server.js'));
 const template = readFileSync(join(root, 'dist/index.html'), 'utf-8');
-const SITE = 'https://hussain-web-solutions.vercel.app';
+const SITE = 'https://hussain-web-solutions-gamma.vercel.app';
 
 const routes = [
   ['/', 'WordPress, Shopify, n8n & SaaS | Hussain Web Solutions', 'Hussain Web Solutions builds WordPress, Shopify, web, SaaS and n8n automation work for small businesses and agencies. DM WEBSITE to start.'],

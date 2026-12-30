@@ -15,7 +15,7 @@ const Work = () => {
       <SEO 
         title="Selected Web Development Work | Hussain Web Solutions"
         description="Selected work: AT Brand, CherryFlows, GarbTogs Industry, Rainbow Factory, Unique Match Maker, CopyPaste Chat, TimeCraft Shopify demo and Aleeza demo."
-        canonical="https://hussain-web-solutions.vercel.app/work"
+        canonical="https://hussain-web-solutions-gamma.vercel.app/work"
       />
       
       <Reveal>

@@ -2,7 +2,7 @@ import React from 'react';
 import SEO from '../components/SEO';
 const PrivacyPolicy=()=>(
  <div className="py-20 md:py-28 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-  <SEO title="Privacy Policy | Hussain Web Solutions" description="How Hussain Web Solutions handles contact form and portfolio assistant information." canonical="https://hussain-web-solutions.vercel.app/privacy-policy" />
+  <SEO title="Privacy Policy | Hussain Web Solutions" description="How Hussain Web Solutions handles contact form and portfolio assistant information." canonical="https://hussain-web-solutions-gamma.vercel.app/privacy-policy" />
   <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-8 tracking-tight">Privacy Policy</h1>
   <div className="cosmic-card p-8 md:p-10 space-y-6 text-slate-300 text-sm leading-relaxed">
    <p className="text-xs text-slate-400">Last updated: 10 December 2026</p>

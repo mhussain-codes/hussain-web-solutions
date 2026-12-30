@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-const SITE='https://hussain-web-solutions.vercel.app';
+const SITE='https://hussain-web-solutions-gamma.vercel.app';
 const SEO=({title,description,canonical,type='website',image,noindex=false,jsonLd})=>{
  const location=useLocation();
  useEffect(()=>{

@@ -13,7 +13,7 @@ const About = () => {
       <SEO 
         title="About M Hussain Masood | Hussain Web Solutions"
         description="About founder M Hussain Masood and Hussain Web Solutions: WordPress, Shopify, web development, SaaS development and n8n automation."
-        canonical="https://hussain-web-solutions.vercel.app/about"
+        canonical="https://hussain-web-solutions-gamma.vercel.app/about"
       />
       <Reveal>
         <div className="text-center mb-16">

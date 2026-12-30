@@ -148,7 +148,7 @@ const Booking = () => {
       <SEO
         title="Book a Meeting | Hussain Web Solutions"
         description="Book a meeting with M Hussain Masood for WordPress, Shopify, web development, SaaS development or n8n automation work."
-        canonical="https://hussain-web-solutions.vercel.app/book-meeting"
+        canonical="https://hussain-web-solutions-gamma.vercel.app/book-meeting"
       />
       <Reveal>
         <div className="text-center mb-14">

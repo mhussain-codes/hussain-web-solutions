@@ -62,7 +62,7 @@ function buildLinks(booking, start, end) {
   const ics = [
     'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Hussain Web Solutions//Meeting Booking//EN',
     'CALSCALE:GREGORIAN', 'METHOD:REQUEST', 'BEGIN:VEVENT',
-    `UID:${Date.now()}-${booking.email}@hussain-web-solutions.vercel.app`,
+    `UID:${Date.now()}-${booking.email}@hussain-web-solutions-gamma.vercel.app`,
     `DTSTAMP:${stamp(new Date())}`, `DTSTART:${stamp(start)}`, `DTEND:${stamp(end)}`,
     `SUMMARY:${icsEscape(title)}`, `DESCRIPTION:${icsEscape(details)}`,
     `ORGANIZER;CN=Hussain Web Solutions:mailto:${OWNER_EMAIL}`,
@@ -172,7 +172,7 @@ function formSubmitPayload(booking, start) {
 async function sendFormSubmit(booking, start) {
   const response = await fetch(`https://formsubmit.co/ajax/${OWNER_EMAIL}`, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json', Accept: 'application/json', Origin: 'https://hussain-web-solutions.vercel.app', Referer: 'https://hussain-web-solutions.vercel.app/book-meeting' },
+    headers: { 'Content-Type': 'application/json', Accept: 'application/json', Origin: 'https://hussain-web-solutions-gamma.vercel.app', Referer: 'https://hussain-web-solutions-gamma.vercel.app/book-meeting' },
     signal: AbortSignal.timeout(15000),
     body: JSON.stringify({
       _subject: `Meeting request: ${booking.service} - ${booking.date} ${booking.time} ${booking.timezone}`,

@@ -18,7 +18,7 @@ export const VERIFIED_PROJECTS = [
   { name:"AT Brand", url:"https://atbrand.store/", route:"/work/at-brand", type:"Custom e-commerce store", desc:"Men's clothing e-commerce store built with React and Node.js, with product categories, custom stitching, WhatsApp ordering and an admin panel." },
   { name:"GarbTogs Industry", url:"https://garbtogsindustry.vercel.app/", route:"/work/garbtogs-industry", type:"Manufacturer website", desc:"Custom apparel manufacturer website for a Sialkot business, with product categories, featured products, manufacturing solutions and a WhatsApp quote form." },
   { name:"Rainbow Factory", url:"https://rainbowfactory.vercel.app/", route:"/work/rainbow-factory", type:"Marketplace website", desc:"Marketplace with basket, checkout, payment verification, tracking and Seller Desk." },
-  { name:"CopyPaste Chat", url:"https://copypastechat.vercel.app/", route:"/work/copypaste-chat", type:"Web application", desc:"No-login copy and paste web app for phone and laptop." },
+  { name:"CopyPaste Chat", url:"https://copypastechat-seven.vercel.app/", route:"/work/copypaste-chat", type:"Web application", desc:"No-login copy and paste web app for phone and laptop." },
   { name:"Aleeza Designer Demo", url:"https://aleeza-designer-demo.vercel.app/", route:"/work/aleeza-designer-demo", type:"Demo booking website", desc:"Demo booking website, not official final, with services, portfolio, payment flow and tracking." }
 ];
 export const VERIFIED_SERVICES = [

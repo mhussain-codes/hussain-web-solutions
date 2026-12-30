@@ -15,8 +15,8 @@ const Services = () => {
       <SEO 
         title="WordPress, Shopify & SaaS Services | Hussain Web Solutions"
         description="WordPress development, Shopify development, web development, SaaS development and n8n automation services for small businesses and agencies."
-        canonical="https://hussain-web-solutions.vercel.app/services"
-        jsonLd={[{"@context":"https://schema.org","@type":"ItemList",name:"Hussain Web Solutions services",itemListElement:services.map((s,i)=>({"@type":"ListItem",position:i+1,item:{"@type":"Service",name:s.title,description:s.description,provider:{"@type":"ProfessionalService",name:"Hussain Web Solutions",url:"https://hussain-web-solutions.vercel.app/"},areaServed:["Pakistan","United Arab Emirates","Saudi Arabia","United Kingdom","United States","Canada","Australia","Europe"],url:`https://hussain-web-solutions.vercel.app/services/${s.id}`}}))},buildProcessHowTo(processSteps,"https://hussain-web-solutions.vercel.app/services#services-process","How a project works with Hussain Web Solutions")]}
+        canonical="https://hussain-web-solutions-gamma.vercel.app/services"
+        jsonLd={[{"@context":"https://schema.org","@type":"ItemList",name:"Hussain Web Solutions services",itemListElement:services.map((s,i)=>({"@type":"ListItem",position:i+1,item:{"@type":"Service",name:s.title,description:s.description,provider:{"@type":"ProfessionalService",name:"Hussain Web Solutions",url:"https://hussain-web-solutions-gamma.vercel.app/"},areaServed:["Pakistan","United Arab Emirates","Saudi Arabia","United Kingdom","United States","Canada","Australia","Europe"],url:`https://hussain-web-solutions-gamma.vercel.app/services/${s.id}`}}))},buildProcessHowTo(processSteps,"https://hussain-web-solutions-gamma.vercel.app/services#services-process","How a project works with Hussain Web Solutions")]}
       />
       <Reveal>
         <div className="text-center mb-16">
