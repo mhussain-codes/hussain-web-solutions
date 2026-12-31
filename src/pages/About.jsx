@@ -73,6 +73,19 @@ const About = () => {
             </div>
           </Reveal>
 
+          <Reveal delay={175}>
+            <div className="cosmic-card p-6 sm:p-8 min-w-0 overflow-hidden">
+              <h2 className="text-xl font-bold text-white mb-4">Credentials</h2>
+              <div className="flex items-start gap-3">
+                <ShieldCheck size={18} className="text-violet-400 shrink-0 mt-1" />
+                <div>
+                  <strong className="text-white block text-sm">Introduction to Generative AI, Completion Badge</strong>
+                  <span className="text-xs text-slate-400">Google Cloud, December 2026</span>
+                </div>
+              </div>
+            </div>
+          </Reveal>
+
           <Reveal delay={200}>
             <div className="cosmic-card p-6 sm:p-8 min-w-0 overflow-hidden">
               <h2 className="text-xl font-bold text-white mb-6">Core Delivery Principles</h2>

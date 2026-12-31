@@ -89,3 +89,6 @@ Hussain Web Solutions is remote-first from Pakistan and serves Pakistan, the UAE
 - Can a Pakistan store accept COD, Easypaisa and JazzCash? Yes, where the platform and merchant accounts support them, with clear delivery charges and WhatsApp order confirmation to reduce fake or refused orders. Gateway approval and fees stay with the payment provider.
 - What stays human in AI automation? Pricing commitments, refunds, complaints and customer promises need human approval. Automation handles common enquiries, lead qualification, routing, follow-up reminders, notifications and simple reports.
 - Full FAQ with direct answers: https://hussain-web-solutions.vercel.app/faq
+
+## Credentials
+- Introduction to Generative AI, Completion Badge, Google Cloud, December 2026
