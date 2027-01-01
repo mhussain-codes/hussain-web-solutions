@@ -1,0 +1,265 @@
+[
+ {
+  "sha1": "00c1a06a6edea8fd467729456031ee15eec2c5e9",
+  "size": 757186,
+  "parts": [
+   "00c1a06a6ede-000.part.b64",
+   "00c1a06a6ede-001.part.b64",
+   "00c1a06a6ede-002.part.b64",
+   "00c1a06a6ede-003.part.b64",
+   "00c1a06a6ede-004.part.b64",
+   "00c1a06a6ede-005.part.b64",
+   "00c1a06a6ede-006.part.b64",
+   "00c1a06a6ede-007.part.b64",
+   "00c1a06a6ede-008.part.b64",
+   "00c1a06a6ede-009.part.b64",
+   "00c1a06a6ede-010.part.b64",
+   "00c1a06a6ede-011.part.b64",
+   "00c1a06a6ede-012.part.b64"
+  ],
+  "targets": [
+   "public/videos/blackhole.webm"
+  ]
+ },
+ {
+  "sha1": "02f1761767c6ea855df2a2b450d90dd6308d1861",
+  "size": 181413,
+  "parts": [
+   "02f1761767c6-000.part.b64",
+   "02f1761767c6-001.part.b64",
+   "02f1761767c6-002.part.b64",
+   "02f1761767c6-003.part.b64"
+  ],
+  "targets": [
+   "public/images/aqua-life.png",
+   "src/assets/images/aqua-life.png"
+  ]
+ },
+ {
+  "sha1": "1a82e704799f12989e72143ac09a10a4e692e0bb",
+  "size": 831877,
+  "parts": [
+   "1a82e704799f-000.part.b64",
+   "1a82e704799f-001.part.b64",
+   "1a82e704799f-002.part.b64",
+   "1a82e704799f-003.part.b64",
+   "1a82e704799f-004.part.b64",
+   "1a82e704799f-005.part.b64",
+   "1a82e704799f-006.part.b64",
+   "1a82e704799f-007.part.b64",
+   "1a82e704799f-008.part.b64",
+   "1a82e704799f-009.part.b64",
+   "1a82e704799f-010.part.b64",
+   "1a82e704799f-011.part.b64",
+   "1a82e704799f-012.part.b64",
+   "1a82e704799f-013.part.b64"
+  ],
+  "targets": [
+   "public/videos/encryption-bg.webm"
+  ]
+ },
+ {
+  "sha1": "33da5896c2fc2b92f0c17af6bec8915c0e45d0ca",
+  "size": 194535,
+  "parts": [
+   "33da5896c2fc-000.part.b64",
+   "33da5896c2fc-001.part.b64",
+   "33da5896c2fc-002.part.b64",
+   "33da5896c2fc-003.part.b64"
+  ],
+  "targets": [
+   "public/images/skillpathhub.png",
+   "src/assets/images/skillpathhub.png"
+  ]
+ },
+ {
+  "sha1": "3954a5e5d03fe73b5b1709c32b6f612096848183",
+  "size": 1867351,
+  "parts": [
+   "3954a5e5d03f-000.part.b64",
+   "3954a5e5d03f-001.part.b64",
+   "3954a5e5d03f-002.part.b64",
+   "3954a5e5d03f-003.part.b64",
+   "3954a5e5d03f-004.part.b64",
+   "3954a5e5d03f-005.part.b64",
+   "3954a5e5d03f-006.part.b64",
+   "3954a5e5d03f-007.part.b64",
+   "3954a5e5d03f-008.part.b64",
+   "3954a5e5d03f-009.part.b64",
+   "3954a5e5d03f-010.part.b64",
+   "3954a5e5d03f-011.part.b64",
+   "3954a5e5d03f-012.part.b64",
+   "3954a5e5d03f-013.part.b64",
+   "3954a5e5d03f-014.part.b64",
+   "3954a5e5d03f-015.part.b64",
+   "3954a5e5d03f-016.part.b64",
+   "3954a5e5d03f-017.part.b64",
+   "3954a5e5d03f-018.part.b64",
+   "3954a5e5d03f-019.part.b64",
+   "3954a5e5d03f-020.part.b64",
+   "3954a5e5d03f-021.part.b64",
+   "3954a5e5d03f-022.part.b64",
+   "3954a5e5d03f-023.part.b64",
+   "3954a5e5d03f-024.part.b64",
+   "3954a5e5d03f-025.part.b64",
+   "3954a5e5d03f-026.part.b64",
+   "3954a5e5d03f-027.part.b64",
+   "3954a5e5d03f-028.part.b64",
+   "3954a5e5d03f-029.part.b64",
+   "3954a5e5d03f-030.part.b64",
+   "3954a5e5d03f-031.part.b64"
+  ],
+  "targets": [
+   "public/images/timecraft-full.png",
+   "public/images/timecraft.png",
+   "src/assets/images/timecraft-full.png",
+   "src/assets/images/timecraft.png"
+  ]
+ },
+ {
+  "sha1": "4efc05af55bc3732b648a751c4026b7f92536b67",
+  "size": 98468,
+  "parts": [
+   "4efc05af55bc-000.part.b64",
+   "4efc05af55bc-001.part.b64"
+  ],
+  "targets": [
+   "public/og-image-20261216.jpg"
+  ]
+ },
+ {
+  "sha1": "584843620decebac929986103023e16373178bfb",
+  "size": 121601,
+  "parts": [
+   "584843620dec-000.part.b64",
+   "584843620dec-001.part.b64",
+   "584843620dec-002.part.b64"
+  ],
+  "targets": [
+   "public/images/cherryflows.png",
+   "src/assets/images/cherryflows.png"
+  ]
+ },
+ {
+  "sha1": "5c794e16dcf7aa9fa1dd9f98cc03b0ede1b9cf58",
+  "size": 116400,
+  "parts": [
+   "5c794e16dcf7-000.part.b64",
+   "5c794e16dcf7-001.part.b64"
+  ],
+  "targets": [
+   "public/og-image.jpg"
+  ]
+ },
+ {
+  "sha1": "6a972efa6dffa7d2d6a722db3dac8ca8a194e6bd",
+  "size": 211535,
+  "parts": [
+   "6a972efa6dff-000.part.b64",
+   "6a972efa6dff-001.part.b64",
+   "6a972efa6dff-002.part.b64",
+   "6a972efa6dff-003.part.b64"
+  ],
+  "targets": [
+   "public/images/at-brand.png",
+   "src/assets/images/at-brand.png"
+  ]
+ },
+ {
+  "sha1": "aed4a890906e313fbe2275696dde58f15d667435",
+  "size": 653233,
+  "parts": [
+   "aed4a890906e-000.part.b64",
+   "aed4a890906e-001.part.b64",
+   "aed4a890906e-002.part.b64",
+   "aed4a890906e-003.part.b64",
+   "aed4a890906e-004.part.b64",
+   "aed4a890906e-005.part.b64",
+   "aed4a890906e-006.part.b64",
+   "aed4a890906e-007.part.b64",
+   "aed4a890906e-008.part.b64",
+   "aed4a890906e-009.part.b64",
+   "aed4a890906e-010.part.b64"
+  ],
+  "targets": [
+   "public/videos/skills-bg.webm"
+  ]
+ },
+ {
+  "sha1": "b66369c61ef7c4905fcc1e6f5ea1800ce40af6dc",
+  "size": 1608857,
+  "parts": [
+   "b66369c61ef7-000.part.b64",
+   "b66369c61ef7-001.part.b64",
+   "b66369c61ef7-002.part.b64",
+   "b66369c61ef7-003.part.b64",
+   "b66369c61ef7-004.part.b64",
+   "b66369c61ef7-005.part.b64",
+   "b66369c61ef7-006.part.b64",
+   "b66369c61ef7-007.part.b64",
+   "b66369c61ef7-008.part.b64",
+   "b66369c61ef7-009.part.b64",
+   "b66369c61ef7-010.part.b64",
+   "b66369c61ef7-011.part.b64",
+   "b66369c61ef7-012.part.b64",
+   "b66369c61ef7-013.part.b64",
+   "b66369c61ef7-014.part.b64",
+   "b66369c61ef7-015.part.b64",
+   "b66369c61ef7-016.part.b64",
+   "b66369c61ef7-017.part.b64",
+   "b66369c61ef7-018.part.b64",
+   "b66369c61ef7-019.part.b64",
+   "b66369c61ef7-020.part.b64",
+   "b66369c61ef7-021.part.b64",
+   "b66369c61ef7-022.part.b64",
+   "b66369c61ef7-023.part.b64",
+   "b66369c61ef7-024.part.b64",
+   "b66369c61ef7-025.part.b64",
+   "b66369c61ef7-026.part.b64"
+  ],
+  "targets": [
+   "public/images/unique-match-maker-full.png",
+   "public/images/unique-match-maker.png",
+   "src/assets/images/unique-match-maker-full.png",
+   "src/assets/images/unique-match-maker.png"
+  ]
+ },
+ {
+  "sha1": "bbeb66b992242ee0fcee3584d7c2a13b50a07fea",
+  "size": 224155,
+  "parts": [
+   "bbeb66b99224-000.part.b64",
+   "bbeb66b99224-001.part.b64",
+   "bbeb66b99224-002.part.b64",
+   "bbeb66b99224-003.part.b64"
+  ],
+  "targets": [
+   "public/logo-footer.png"
+  ]
+ },
+ {
+  "sha1": "caa581ae8929a6b330b1b251ff53a51d6aad2f35",
+  "size": 158265,
+  "parts": [
+   "caa581ae8929-000.part.b64",
+   "caa581ae8929-001.part.b64",
+   "caa581ae8929-002.part.b64"
+  ],
+  "targets": [
+   "public/favicon.png",
+   "public/logo.png"
+  ]
+ },
+ {
+  "sha1": "eb61a653a9aa372e19bb4f07ebfb9b24746e7bf6",
+  "size": 140450,
+  "parts": [
+   "eb61a653a9aa-000.part.b64",
+   "eb61a653a9aa-001.part.b64",
+   "eb61a653a9aa-002.part.b64"
+  ],
+  "targets": [
+   "public/logo-header.png"
+  ]
+ }
+]
