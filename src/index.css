@@ -320,3 +320,27 @@ button:disabled, [aria-disabled="true"] { opacity: 0.75 !important; }
 .text-indigo-300, .text-indigo-400, .text-blue-300, .text-blue-400 {
   color: var(--text-label) !important;
 }
+
+/* Live 3D blog hero: tilt, parallax layers, floating glass chips, shine.
+   Daily blog images use this same live 3D style, never a flat static card. */
+.blog3d { position: relative; border-radius: 1.25rem; overflow: visible; }
+.blog3d-stage { position: relative; border-radius: 1.25rem; overflow: hidden; transform-style: preserve-3d; transition: transform .35s cubic-bezier(.2,.8,.2,1); box-shadow: 0 30px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.09), 0 18px 50px rgba(124,58,237,.28); aspect-ratio: 1200/630; background: #0b1030; }
+.blog3d-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .35s cubic-bezier(.2,.8,.2,1); will-change: transform; }
+.blog3d-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(3,0,20,.05), rgba(3,0,20,.18)); }
+.blog3d-shine { position: absolute; inset: 0; mix-blend-mode: screen; pointer-events: none; transition: background .2s ease-out; }
+.blog3d-chip { position: absolute; padding: .45rem .8rem; border-radius: 999px; font-size: clamp(.68rem, 1.6vw, .85rem); font-weight: 800; color: #fff; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.35); backdrop-filter: blur(10px); box-shadow: 0 14px 30px rgba(0,0,0,.4); transition: transform .35s cubic-bezier(.2,.8,.2,1); animation: blog3d-float 5s ease-in-out infinite; white-space: nowrap; }
+.blog3d-chip-a { top: 5%; right: 6%; }
+.blog3d-chip-b { bottom: 8%; right: 6%; animation-delay: -1.6s; }
+.blog3d-chip-c { top: 42%; right: 4%; animation-delay: -3.1s; background: rgba(34,211,238,.22); }
+@keyframes blog3d-float { 0%,100% { margin-top: 0; } 50% { margin-top: -9px; } }
+.blog3d-title { position: absolute; left: 5%; right: 5%; bottom: 6%; transition: transform .35s cubic-bezier(.2,.8,.2,1); text-shadow: 0 4px 24px rgba(0,0,0,.75); }
+.blog3d-title-big { display: block; font-family: Poppins, Inter, sans-serif; font-weight: 800; color: #fff; line-height: 1.02; letter-spacing: -.02em; font-size: clamp(1.9rem, 5.6vw, 3.9rem); }
+.blog3d-title-card { display: block; font-family: Poppins, Inter, sans-serif; font-weight: 800; color: #fff; line-height: 1.05; letter-spacing: -.02em; font-size: clamp(1.35rem, 3.4vw, 2.2rem); }
+.blog3d-brand { display: block; margin-top: .55rem; font-size: clamp(.68rem, 1.7vw, .9rem); font-weight: 800; color: #fff; letter-spacing: .04em; }
+.blog3d-brand em { font-style: normal; color: #22d3ee; font-weight: 600; }
+.blog3d-brand b { color: #facc15; font-weight: 700; }
+@media (hover: none) { .blog3d-stage { animation: blog3d-sway 7s ease-in-out infinite; } }
+@keyframes blog3d-sway { 0%,100% { transform: rotateY(-2.5deg) rotateX(1deg); } 50% { transform: rotateY(2.5deg) rotateX(-1deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .blog3d-stage, .blog3d-img, .blog3d-chip, .blog3d-title { animation: none !important; transition: none !important; transform: none !important; }
+}

@@ -11,6 +11,8 @@ const Services = lazy(() => import('./pages/Services'));
 const ServiceDetails = lazy(() => import('./pages/ServiceDetails'));
 const About = lazy(() => import('./pages/About'));
 const FAQ = lazy(() => import('./pages/FAQ'));
+const Blog = lazy(() => import('./pages/Blog'));
+const BlogPost = lazy(() => import('./pages/BlogPost'));
 const Contact = lazy(() => import('./pages/Contact'));
 const Booking = lazy(() => import('./pages/Booking'));
 const Markets = lazy(() => import('./pages/Markets'));
@@ -44,6 +46,8 @@ function App() {
               <Route path="markets" element={<Markets />} />
               <Route path="about" element={<About />} />
               <Route path="faq" element={<FAQ />} />
+              <Route path="blog" element={<Blog />} />
+              <Route path="blog/:slug" element={<BlogPost />} />
               <Route path="contact" element={<Contact />} />
               <Route path="book-meeting" element={<Booking />} />
               <Route path="booking" element={<Booking />} />

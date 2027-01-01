@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/restore-large-assets.mjs && node scripts/decode-garbtogs-image.mjs && vite build && vite build --ssr src/entry-server.jsx --outDir dist-server && node scripts/prerender.mjs",
+    "build": "node scripts/restore-large-assets.mjs && node scripts/decode-garbtogs-image.mjs && node scripts/decode-blog-images.mjs && vite build && vite build --ssr src/entry-server.jsx --outDir dist-server && node scripts/prerender.mjs",
     "lint": "oxlint",
     "preview": "vite preview"
   },

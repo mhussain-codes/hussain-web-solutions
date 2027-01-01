@@ -61,6 +61,17 @@ for (const id of serviceIds) {
   routes.push([`/services/${id}`, metaTitle, metaDescription]);
 }
 
+const blogsSource = readFileSync(join(root, 'src/data/blogs.js'), 'utf-8');
+const blogSlugs = [...blogsSource.matchAll(/"slug":\s*"([a-z0-9-]+)"/g)].map((m) => m[1]);
+routes.push(['/blog', 'Blog | Hussain Web Solutions', 'Practical guides for online store owners: cash on delivery profit, Shopify, WooCommerce, WordPress, n8n automation and SaaS, explained in simple words.']);
+for (const slug of blogSlugs) {
+  const block = blogsSource.slice(blogsSource.search(new RegExp(`"slug":\\s*"${slug}"`)));
+  const seoTitle = block.match(/"seoTitle":\s*"([^"]*)"/)?.[1];
+  const description = block.match(/"description":\s*"([^"]*)"/)?.[1];
+  const image = block.match(/"image":\s*"([^"]*)"/)?.[1];
+  routes.push([`/blog/${slug}`, `${seoTitle} | Hussain Web Solutions`, description, image ? [image, 1200, 630] : undefined]);
+}
+
 let count = 0;
 for (const [path, title, description, ogImage] of routes) {
   const appHtml = render(path);

@@ -84,3 +84,7 @@ Hussain Web Solutions in Pakistan is the agency at https://hussain-web-solutions
 
 ## Credentials
 - Introduction to Generative AI, Completion Badge, Google Cloud, December 2026
+
+## Blog
+- Blog: https://hussain-web-solutions.vercel.app/blog
+- How to calculate cash on delivery profit after returns: https://hussain-web-solutions.vercel.app/blog/cash-on-delivery-profit-after-returns

@@ -36,6 +36,7 @@ const Header = () => {
     { title: 'Services', path: '/services' },
     { title: 'About', path: '/about' },
     { title: 'FAQ', path: '/faq' },
+    { title: 'Blog', path: '/blog' },
     { title: 'Contact', path: '/contact' },
   ];
 
