@@ -45,8 +45,8 @@ export default function BlogHero3D({ post, large = false }) {
         <img
           src={post.image}
           alt={post.imageAlt}
-          width={1200}
-          height={630}
+          width={1600}
+          height={900}
           loading={large ? 'eager' : 'lazy'}
           className="blog3d-img"
           style={{ transform: `scale(1.04) translate(${(tilt.px - 50) * -0.18}px, ${(tilt.py - 50) * -0.12}px)` }}

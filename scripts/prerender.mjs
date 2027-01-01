@@ -69,7 +69,7 @@ for (const slug of blogSlugs) {
   const seoTitle = block.match(/"seoTitle":\s*"([^"]*)"/)?.[1];
   const description = block.match(/"description":\s*"([^"]*)"/)?.[1];
   const image = block.match(/"image":\s*"([^"]*)"/)?.[1];
-  routes.push([`/blog/${slug}`, `${seoTitle} | Hussain Web Solutions`, description, image ? [image, 1200, 630] : undefined]);
+  routes.push([`/blog/${slug}`, `${seoTitle} | Hussain Web Solutions`, description, image ? [image, 1600, 900] : undefined]);
 }
 
 let count = 0;
