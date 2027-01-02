@@ -1,7 +1,7 @@
 // Build-time prerender: renders every public route to static HTML in dist/
 // so search engines and AI crawlers that do not run JavaScript see full content.
 // Runs after `vite build` (client) and `vite build --ssr` (server bundle).
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -61,7 +61,9 @@ for (const id of serviceIds) {
   routes.push([`/services/${id}`, metaTitle, metaDescription]);
 }
 
-const blogsSource = readFileSync(join(root, 'src/data/blogs.js'), 'utf-8');
+let blogsSource = readFileSync(join(root, 'src/data/blogs.js'), 'utf-8');
+const postsDir = join(root, 'src/data/blogPosts');
+if (existsSync(postsDir)) for (const f of readdirSync(postsDir)) blogsSource += '\n' + readFileSync(join(postsDir, f), 'utf-8');
 const blogSlugs = [...blogsSource.matchAll(/"slug":\s*"([a-z0-9-]+)"/g)].map((m) => m[1]);
 routes.push(['/blog', 'Blog | Hussain Web Solutions', 'Practical guides for online store owners: cash on delivery profit, Shopify, WooCommerce, WordPress, n8n automation and SaaS, explained in simple words.']);
 for (const slug of blogSlugs) {
