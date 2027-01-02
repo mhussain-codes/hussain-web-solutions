@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04122e"/><stop offset="1" stop-color="#0a2a5e"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<text x="80" y="120" font-family="Poppins,Arial,sans-serif" font-size="64" font-weight="800" fill="#ffffff">4 Closet Zones</text>
+<text x="80" y="180" font-family="Poppins,Arial,sans-serif" font-size="34" fill="#22d3ee">One crowded rail becomes a system</text>
+<rect x="80" y="240" width="680" height="250" rx="28" fill="#ffffff" fill-opacity="0.08" stroke="#22d3ee" stroke-opacity="0.5"/>
+<circle cx="150" cy="315" r="42" fill="#22d3ee"/><text x="150" y="332" text-anchor="middle" font-family="Poppins,Arial" font-size="44" font-weight="800" fill="#04122e">1</text>
+<text x="220" y="332" font-family="Poppins,Arial" font-size="42" font-weight="700" fill="#ffffff">Double Hanging</text>
+<text x="130" y="405" font-family="Poppins,Arial" font-size="32" fill="#cbd5e1">Two rails for shirts, tops and</text>
+<text x="130" y="449" font-family="Poppins,Arial" font-size="32" fill="#cbd5e1">trousers</text>
+<rect x="820" y="240" width="680" height="250" rx="28" fill="#ffffff" fill-opacity="0.08" stroke="#22d3ee" stroke-opacity="0.5"/>
+<circle cx="890" cy="315" r="42" fill="#22d3ee"/><text x="890" y="332" text-anchor="middle" font-family="Poppins,Arial" font-size="44" font-weight="800" fill="#04122e">2</text>
+<text x="960" y="332" font-family="Poppins,Arial" font-size="42" font-weight="700" fill="#ffffff">Long Section</text>
+<text x="870" y="405" font-family="Poppins,Arial" font-size="32" fill="#cbd5e1">One high rail for dresses and coats</text>
+<rect x="80" y="530" width="680" height="250" rx="28" fill="#ffffff" fill-opacity="0.08" stroke="#22d3ee" stroke-opacity="0.5"/>
+<circle cx="150" cy="605" r="42" fill="#22d3ee"/><text x="150" y="622" text-anchor="middle" font-family="Poppins,Arial" font-size="44" font-weight="800" fill="#04122e">3</text>
+<text x="220" y="622" font-family="Poppins,Arial" font-size="42" font-weight="700" fill="#ffffff">Clear Boxes</text>
+<text x="130" y="695" font-family="Poppins,Arial" font-size="32" fill="#cbd5e1">Labeled shelves for monthly items</text>
+<rect x="820" y="530" width="680" height="250" rx="28" fill="#ffffff" fill-opacity="0.08" stroke="#22d3ee" stroke-opacity="0.5"/>
+<circle cx="890" cy="605" r="42" fill="#22d3ee"/><text x="890" y="622" text-anchor="middle" font-family="Poppins,Arial" font-size="44" font-weight="800" fill="#04122e">4</text>
+<text x="960" y="622" font-family="Poppins,Arial" font-size="42" font-weight="700" fill="#ffffff">Divided Drawers</text>
+<text x="870" y="695" font-family="Poppins,Arial" font-size="32" fill="#cbd5e1">Lanes for socks, belts and small</text>
+<text x="870" y="739" font-family="Poppins,Arial" font-size="32" fill="#cbd5e1">things</text>
+<text x="80" y="855" font-family="Poppins,Arial" font-size="30" font-weight="800" fill="#ffffff">HWS</text><text x="160" y="855" font-family="Poppins,Arial" font-size="26" fill="#22d3ee">HUSSAIN WEB SOLUTIONS</text><text x="560" y="855" font-family="Poppins,Arial" font-size="26" fill="#facc15">Build. Automate. Grow.</text></svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Start Small, Finish It">
+<rect width="1200" height="675" fill="#2b1055"/>
+<circle cx="1120" cy="40" r="230" fill="#fb7185" opacity="0.22"/><circle cx="40" cy="660" r="200" fill="#fb7185" opacity="0.16"/>
+<text x="60" y="105" font-size="54" font-weight="800" fill="#ffffff" font-family="Poppins,Arial,sans-serif">Start Small, Finish It</text>
+<text x="60" y="160" font-size="29" fill="#e8eef7" font-family="Poppins,Arial,sans-serif">One spot at a time in a small home</text>
+<rect x="60" y="250" width="330" height="300" rx="28" fill="#ffffff" opacity="0.96"/>
+<circle cx="225" cy="330" r="42" fill="#fb7185"/><text x="225" y="348" font-size="44" font-weight="800" fill="#ffffff" text-anchor="middle" font-family="Poppins,Arial,sans-serif">1</text>
+<text x="225" y="430" font-size="34" font-weight="800" fill="#14213d" text-anchor="middle" font-family="Poppins,Arial,sans-serif">Pick one spot</text>
+<text x="225" y="478" font-size="25" fill="#44546a" text-anchor="middle" font-family="Poppins,Arial,sans-serif">The drawer or shelf</text>
+<text x="225" y="512" font-size="25" fill="#44546a" text-anchor="middle" font-family="Poppins,Arial,sans-serif">that annoys you</text><text x="410" y="415" font-size="52" font-weight="800" fill="#fb7185" text-anchor="middle" font-family="Arial,sans-serif">&#8594;</text><rect x="430" y="250" width="330" height="300" rx="28" fill="#ffffff" opacity="0.96"/>
+<circle cx="595" cy="330" r="42" fill="#fb7185"/><text x="595" y="348" font-size="44" font-weight="800" fill="#ffffff" text-anchor="middle" font-family="Poppins,Arial,sans-serif">2</text>
+<text x="595" y="430" font-size="34" font-weight="800" fill="#14213d" text-anchor="middle" font-family="Poppins,Arial,sans-serif">20 minutes</text>
+<text x="595" y="478" font-size="25" fill="#44546a" text-anchor="middle" font-family="Poppins,Arial,sans-serif">Timer on, sort fast</text>
+<text x="595" y="512" font-size="25" fill="#44546a" text-anchor="middle" font-family="Poppins,Arial,sans-serif">stop when it rings</text><text x="780" y="415" font-size="52" font-weight="800" fill="#fb7185" text-anchor="middle" font-family="Arial,sans-serif">&#8594;</text><rect x="800" y="250" width="330" height="300" rx="28" fill="#ffffff" opacity="0.96"/>
+<circle cx="965" cy="330" r="42" fill="#fb7185"/><text x="965" y="348" font-size="44" font-weight="800" fill="#ffffff" text-anchor="middle" font-family="Poppins,Arial,sans-serif">3</text>
+<text x="965" y="430" font-size="34" font-weight="800" fill="#14213d" text-anchor="middle" font-family="Poppins,Arial,sans-serif">Bag it out</text>
+<text x="965" y="478" font-size="25" fill="#44546a" text-anchor="middle" font-family="Poppins,Arial,sans-serif">Donations leave</text>
+<text x="965" y="512" font-size="25" fill="#44546a" text-anchor="middle" font-family="Poppins,Arial,sans-serif">the same day</text>
+<text x="60" y="625" font-size="24" font-weight="700" fill="#ffffff" font-family="Poppins,Arial,sans-serif">Small Space Sorted · Hussain Web Solutions</text>
+</svg>

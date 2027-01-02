@@ -57,13 +57,13 @@ export default function BlogHero3D({ post, large = false }) {
           style={{ background: `radial-gradient(circle at ${tilt.px}% ${tilt.py}%, rgba(255,255,255,.28), transparent 42%)` }}
         />
         <div className="blog3d-chip blog3d-chip-a" style={{ transform: `translateZ(70px) translate(${(tilt.px - 50) * 0.35}px, ${(tilt.py - 50) * 0.25}px)` }}>
-          Delivered profit
+          {post.chips?.[0] || 'Delivered profit'}
         </div>
         <div className="blog3d-chip blog3d-chip-b" style={{ transform: `translateZ(90px) translate(${(tilt.px - 50) * -0.3}px, ${(tilt.py - 50) * -0.2}px)` }}>
-          Minus return loss
+          {post.chips?.[1] || 'Minus return loss'}
         </div>
         <div className="blog3d-chip blog3d-chip-c" style={{ transform: `translateZ(55px) translate(${(tilt.px - 50) * 0.2}px, ${(tilt.py - 50) * -0.3}px)` }}>
-          Real profit
+          {post.chips?.[2] || 'Real profit'}
         </div>
       </div>
     </div>
