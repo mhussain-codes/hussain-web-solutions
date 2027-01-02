@@ -90,7 +90,7 @@ const Hero = () => {
             </a>
           </motion.div>
           <motion.ul variants={slideInFromLeft(1.1)} className="flex flex-wrap gap-2 pt-2 text-xs text-[#E5E0F0]" aria-label="Core services">
-            {['WordPress websites','Shopify stores','Web development','SaaS development','n8n automation'].map(s => <li key={s} className="rounded-full border border-white/20 bg-black/55 backdrop-blur-md px-3 py-1.5 text-[#E5E0F0]">{s}</li>)}
+            {[['WordPress websites','/services/wordpress-elementor'],['Shopify stores','/services/shopify-ecommerce'],['Web development','/services/web-development'],['SaaS development','/services/digital-products'],['n8n automation','/services/automation-bots']].map(([s,href]) => <li key={s}><a href={href} className="inline-block rounded-full border border-white/20 bg-black/55 backdrop-blur-md px-3 py-1.5 text-[#E5E0F0] hover:border-violet-400">{s}</a></li>)}
           </motion.ul>
         </div>
 

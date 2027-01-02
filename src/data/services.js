@@ -35,11 +35,11 @@ export const services = [
   },
   {
     id: "performance-optimization",
-    title: "Building for Other Agencies",
-    category: "For Other Agencies",
-    description: "Your agency sells the project. We build it under your name, keep your client details private, and test it before handover.",
+    title: "Technical SEO & Speed",
+    category: "Technical SEO & Speed",
+    description: "Titles and metadata, sitemap, schema, internal linking, speed and AEO/GEO work so Google and AI assistants can find and cite your pages. No ranking guarantee.",
     icon: Zap,
-    deliverables: ["Your client details stay private", "You see the work before it goes live", "WordPress, Shopify, SaaS and n8n work", "Tested before we hand it to you"]
+    deliverables: ["Technical SEO audit and fix list", "Sitemap, schema and internal links", "Speed and Core Web Vitals fixes", "AEO and GEO answer content"]
   },
   {
     id: "digital-products",
