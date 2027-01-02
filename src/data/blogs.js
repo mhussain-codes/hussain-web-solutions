@@ -7,6 +7,7 @@ import post4 from './blogPosts/small-apartment-organization-ideas.js';
 import post5 from './blogPosts/decluttering-tips-for-small-homes.js';
 import post6 from './blogPosts/cozy-small-living-room-ideas.js';
 import post7 from './blogPosts/small-pantry-organization-ideas.js';
+import postWhatsApp from './blogPosts/whatsapp-order-confirmation-message-cash-on-delivery.js';
 export const blogs = [
 post0,
 post1,
@@ -16,6 +17,7 @@ post4,
 post5,
 post6,
 post7,
+postWhatsApp,
 {
     "slug": "cash-on-delivery-profit-after-returns",
     "title": "How to Calculate Cash on Delivery Profit After Returns",
@@ -285,7 +287,7 @@ post7,
       },
       {
         "t": "p",
-        "x": "Confirm cash on delivery orders before dispatch. A short WhatsApp message with the order total and address can catch wrong numbers, duplicate orders, and customers who changed their mind. Ship confirmed orders first. Hold orders with no reply instead of sending them and hoping."
+        "x": "Confirm cash on delivery orders before dispatch. A short WhatsApp message with the order total and address can catch wrong numbers, duplicate orders, and customers who changed their mind. Ship confirmed orders first. Hold orders with no reply instead of sending them and hoping. Our copy-paste [WhatsApp order confirmation messages](https://hussain-web-solutions.vercel.app/blog/whatsapp-order-confirmation-message-cash-on-delivery) show exactly what to send."
       },
       {
         "t": "p",

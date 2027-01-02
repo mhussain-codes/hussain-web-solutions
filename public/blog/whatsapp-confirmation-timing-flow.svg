@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#04101f"/>
+<circle cx="1050" cy="90" r="220" fill="#22d3ee" opacity="0.16"/><circle cx="90" cy="610" r="200" fill="#22d3ee" opacity="0.12"/>
+<text x="60" y="120" font-family="Poppins, Arial, sans-serif" font-size="58" font-weight="800" fill="#ffffff">Confirm early, hold silent</text>
+<text x="62" y="175" font-family="Poppins, Arial, sans-serif" font-size="28" fill="#22d3ee">Hussain Web Solutions</text>
+<g><rect x="60" y="250" width="330" height="300" rx="28" fill="#0b1f33" stroke="#22d3ee" stroke-width="3"/>
+<text x="225" y="380" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="52" font-weight="800" fill="#ffffff">30 min</text>
+<text x="225" y="445" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="30" fill="#bfe9ff">first message</text></g><text x="420" y="420" text-anchor="middle" font-family="Arial" font-size="64" font-weight="800" fill="#22d3ee">+</text><g><rect x="450" y="250" width="330" height="300" rx="28" fill="#0b1f33" stroke="#22d3ee" stroke-width="3"/>
+<text x="615" y="380" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="52" font-weight="800" fill="#ffffff">Same day</text>
+<text x="615" y="445" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="30" fill="#bfe9ff">one reminder</text></g><text x="810" y="420" text-anchor="middle" font-family="Arial" font-size="64" font-weight="800" fill="#22d3ee">+</text><g><rect x="840" y="250" width="330" height="300" rx="28" fill="#0b1f33" stroke="#22d3ee" stroke-width="3"/>
+<text x="1005" y="380" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="52" font-weight="800" fill="#ffffff">24-48 h</text>
+<text x="1005" y="445" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="30" fill="#bfe9ff">hold or cancel</text></g>
+</svg>

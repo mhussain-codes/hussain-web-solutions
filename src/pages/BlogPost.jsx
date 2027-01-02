@@ -84,6 +84,7 @@ export default function BlogPost() {
             </React.Fragment>
           );
           if (b.t === 'img') return (<figure key={i}><img src={b.src} alt={b.alt} width={1200} height={675} loading="lazy" className="rounded-2xl w-full" /><figcaption className="text-sm text-slate-400 mt-2">{b.caption}</figcaption></figure>);
+          if (b.t === 'table') return (<div key={i} className="overflow-x-auto py-4"><h3 className="text-xl font-bold text-white mb-3">{b.title}</h3><table className="w-full text-left border-collapse"><thead><tr className="border-b border-white/15 text-white">{b.head.map((h) => <th key={h} className="py-3 pr-4">{h}</th>)}</tr></thead><tbody>{b.rows.map((row, ri) => <tr key={ri} className="border-b border-white/10">{row.map((cell, ci) => <td key={ci} className="py-3 pr-4">{cell}</td>)}</tr>)}</tbody></table><p className="text-sm text-slate-400 mt-2">{b.note}</p></div>);
           if (b.t === 'h3') return <h3 key={i} className="text-xl font-bold text-white pt-5">{b.x||b.text}</h3>;
           if (b.t === 'ul') return (
             <ul key={i} className="list-disc pl-6 space-y-2 marker:text-cyan-300">
