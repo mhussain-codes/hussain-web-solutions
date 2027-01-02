@@ -8,6 +8,8 @@ import post5 from './blogPosts/decluttering-tips-for-small-homes.js';
 import post6 from './blogPosts/cozy-small-living-room-ideas.js';
 import post7 from './blogPosts/small-pantry-organization-ideas.js';
 import postWhatsApp from './blogPosts/whatsapp-order-confirmation-message-cash-on-delivery.js';
+import postPantry14 from './blogPosts/small-pantry-organization-ideas-14-storage-fixes-for-tiny-kitchens.js';
+import postReset7 from './blogPosts/7-day-small-space-reset-checklist-declutter-one-zone-a-day.js';
 export const blogs = [
 post0,
 post1,
@@ -17,6 +19,8 @@ post4,
 post5,
 post6,
 post7,
+postPantry14,
+postReset7,
 postWhatsApp,
 {
     "slug": "cash-on-delivery-profit-after-returns",
