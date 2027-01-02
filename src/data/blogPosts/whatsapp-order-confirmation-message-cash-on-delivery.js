@@ -1,4 +1,49 @@
 export default {
+  "slug": "whatsapp-order-confirmation-message-cash-on-delivery",
+  "title": "WhatsApp Order Confirmation Message for Cash on Delivery Orders",
+  "seoTitle": "WhatsApp Order Confirmation Message for COD Orders",
+  "description": "Copy-paste WhatsApp order confirmation messages for cash on delivery orders, with the right timing, address check, and no-reply follow-up steps.",
+  "date": "2027-01-02",
+  "image": "/blog/whatsapp-order-confirmation-message-cash-on-delivery.webp",
+  "imageAlt": "WhatsApp order confirmation message for cash on delivery orders by Hussain Web Solutions",
+  "keyword": "whatsapp order confirmation message",
+  "category": "Ecommerce guides",
+  "readTime": "6 min read",
+  "chips": [
+    "Confirm before dispatch",
+    "Reply YES",
+    "Fewer refused parcels"
+  ],
+  "directAnswer": "Send one short WhatsApp message soon after the order arrives. Repeat the product, total amount to pay, and delivery address, then ask the customer to reply YES to confirm or NO to cancel. Ship only confirmed orders, and hold orders with no reply instead of sending them and hoping.",
+  "takeaways": [
+    "Confirm every cash on delivery order on WhatsApp before you dispatch it.",
+    "Show the full amount to pay, including delivery, so there is no surprise at the door.",
+    "Repeat the address in the message so the customer can correct it early.",
+    "One YES or NO reply is enough. Long messages get ignored.",
+    "No reply means hold the order. Do not ship unconfirmed parcels."
+  ],
+  "faq": [
+    {
+      "answer": "It should repeat the product, quantity, total amount to pay including delivery, and the delivery address, then ask the customer to reply YES to confirm or NO to cancel. Keep it short enough to read in ten seconds.",
+      "question": "What should a WhatsApp order confirmation message say?"
+    },
+    {
+      "answer": "As soon as you can, ideally within 30 minutes while the customer still remembers ordering. A same-day reminder and one short call the next morning cover most silent orders.",
+      "question": "How soon should I confirm a cash on delivery order?"
+    },
+    {
+      "answer": "No. An unconfirmed cash on delivery order is the parcel most likely to come back. Hold it, send one reminder, try one call, and cancel it if there is still no answer after 24 to 48 hours.",
+      "question": "Should I ship an order if the customer does not reply?"
+    },
+    {
+      "answer": "Yes. Shopify, WooCommerce, and custom stores can send the confirmation automatically when an order is placed, using WhatsApp Business tools or n8n automation, and flag orders that stay unconfirmed.",
+      "question": "Can I automate WhatsApp order confirmation?"
+    },
+    {
+      "answer": "It removes the orders that were never real: wrong numbers, duplicates, wrong addresses, and customers who changed their mind. Those parcels never travel, so you never pay delivery and return charges on them.",
+      "question": "Does confirming orders really reduce returns?"
+    }
+  ],
   "blocks": [
     {
       "t": "p",
@@ -293,50 +338,5 @@ export default {
       "t": "p",
       "x": "It removes the orders that were never real: wrong numbers, duplicates, wrong addresses, and customers who changed their mind. Those parcels never travel, so you never pay delivery and return charges on them."
     }
-  ],
-  "category": "Ecommerce guides",
-  "chips": [
-    "Confirm before dispatch",
-    "Reply YES",
-    "Fewer refused parcels"
-  ],
-  "date": "2027-01-02",
-  "description": "Copy-paste WhatsApp order confirmation messages for cash on delivery orders, with the right timing, address check, and no-reply follow-up steps.",
-  "directAnswer": "Send one short WhatsApp message soon after the order arrives. Repeat the product, total amount to pay, and delivery address, then ask the customer to reply YES to confirm or NO to cancel. Ship only confirmed orders, and hold orders with no reply instead of sending them and hoping.",
-  "faq": [
-    {
-      "answer": "It should repeat the product, quantity, total amount to pay including delivery, and the delivery address, then ask the customer to reply YES to confirm or NO to cancel. Keep it short enough to read in ten seconds.",
-      "question": "What should a WhatsApp order confirmation message say?"
-    },
-    {
-      "answer": "As soon as you can, ideally within 30 minutes while the customer still remembers ordering. A same-day reminder and one short call the next morning cover most silent orders.",
-      "question": "How soon should I confirm a cash on delivery order?"
-    },
-    {
-      "answer": "No. An unconfirmed cash on delivery order is the parcel most likely to come back. Hold it, send one reminder, try one call, and cancel it if there is still no answer after 24 to 48 hours.",
-      "question": "Should I ship an order if the customer does not reply?"
-    },
-    {
-      "answer": "Yes. Shopify, WooCommerce, and custom stores can send the confirmation automatically when an order is placed, using WhatsApp Business tools or n8n automation, and flag orders that stay unconfirmed.",
-      "question": "Can I automate WhatsApp order confirmation?"
-    },
-    {
-      "answer": "It removes the orders that were never real: wrong numbers, duplicates, wrong addresses, and customers who changed their mind. Those parcels never travel, so you never pay delivery and return charges on them.",
-      "question": "Does confirming orders really reduce returns?"
-    }
-  ],
-  "image": "/blog/whatsapp-order-confirmation-message-cash-on-delivery.webp",
-  "imageAlt": "WhatsApp order confirmation message for cash on delivery orders by Hussain Web Solutions",
-  "keyword": "whatsapp order confirmation message",
-  "readTime": "6 min read",
-  "seoTitle": "WhatsApp Order Confirmation Message for COD Orders",
-  "slug": "whatsapp-order-confirmation-message-cash-on-delivery",
-  "takeaways": [
-    "Confirm every cash on delivery order on WhatsApp before you dispatch it.",
-    "Show the full amount to pay, including delivery, so there is no surprise at the door.",
-    "Repeat the address in the message so the customer can correct it early.",
-    "One YES or NO reply is enough. Long messages get ignored.",
-    "No reply means hold the order. Do not ship unconfirmed parcels."
-  ],
-  "title": "WhatsApp Order Confirmation Message for Cash on Delivery Orders"
+  ]
 };
